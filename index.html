@@ -94,7 +94,7 @@
   .cat-go{font-weight:700; color:var(--teal); font-size:.92rem; white-space:nowrap}
   .live-badge{
     display:inline-block; background:var(--teal); color:#fff;
-    font-size:.8rem; font-weight:700; padding:3px 11px; border-radius:999px; white-space:nowrap;
+    font-size:.8rem; font-weight:700; padding:3px 11px; border-radius:999px; white-space:normal; max-width:100%; line-height:1.5;
   }
   @media (prefers-color-scheme: dark){ .live-badge{color:#06231f} }
   h2 .live-badge{white-space:normal; line-height:1.5}
@@ -292,6 +292,7 @@
   #scienceExam{margin-top:24px}
   #scienceExam2,#scienceExam3,#scienceExam4{margin-top:24px}
   #banglaExam,#banglaExam2,#banglaExam3{margin-top:24px}
+  #englishExam,#englishExam2,#englishExam3,#englishExam4,#englishExam5{margin-top:24px}
   .sci-nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:24px;font-weight:700;color:var(--teal-deep)}
   .sci-nav a{background:var(--surface);border:1.5px solid var(--line);color:var(--teal-deep);text-decoration:none;font-weight:700;font-size:.95rem;padding:9px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
   .sci-nav a:hover{border-color:var(--teal);background:var(--teal-soft)}
@@ -350,6 +351,8 @@
   .review-ans .your-bad{color:var(--coral);font-weight:600}
   .review-ans .your-blank{color:var(--amber);font-weight:600}
   .review-ans .right{color:var(--teal-deep);font-weight:700}
+  .review-ans .explain{display:block;margin-top:6px;background:var(--teal-soft);color:var(--ink);border-radius:12px;padding:10px 13px;line-height:1.6}
+  .review-ans .explain b{color:var(--teal-deep)}
   .mt-modal-back{position:fixed;inset:0;background:rgba(4,32,28,.55);z-index:80;display:grid;place-items:center;padding:18px}
   .mt-modal{background:var(--surface);color:var(--ink);border-radius:22px;padding:28px;max-width:440px;width:100%;box-shadow:var(--shadow)}
   .mt-modal h3{font-size:1.35rem;margin-bottom:8px}
@@ -438,7 +441,7 @@
             নার্সিং ভর্তি, <strong>SSC ও HSC</strong> বোর্ড পরীক্ষা, বিশ্ববিদ্যালয় ভর্তি এবং সরকারি জব প্রস্তুতি —
             সব ক্যাটাগরির জন্যই এখানে বিষয় ও অধ্যায়ভিত্তিক পরীক্ষা, পূর্ণাঙ্গ মডেল টেস্ট,
             PDF নোট, ক্লাস আর দরকারি পোস্ট সাজানো হচ্ছে।
-            Diploma in Nursing-এর Model Test 1, বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এবং বাংলা বিষয়ের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এখনই দেওয়া যাচ্ছে; বাকি ক্যাটাগরিগুলো ধাপে ধাপে যোগ হবে।
+            Diploma in Nursing-এর Model Test 1, বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলা বিষয়ের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এবং English বিষয়ের পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, উত্তরের ব্যাখ্যাসহ) এখনই দেওয়া যাচ্ছে; বাকি ক্যাটাগরিগুলো ধাপে ধাপে যোগ হবে।
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#categories">সব ক্যাটাগরি দেখুন</a>
@@ -509,7 +512,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>বিষয়ভিত্তিক প্রস্তুতি</h2>
-        <p>প্রতিটি বিষয়ের জন্য বিষয়ভিত্তিক পরীক্ষা ও PDF নোটের আলাদা জায়গা রাখা হয়েছে। Diploma in Nursing-এর বিজ্ঞান বিষয়ে চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এবং বাংলা বিষয়ে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এখনই দেওয়া যাচ্ছে; বাকি বিষয়ের প্রশ্ন ও নোট ধাপে ধাপে যোগ করা হবে।</p>
+        <p>প্রতিটি বিষয়ের জন্য বিষয়ভিত্তিক পরীক্ষা ও PDF নোটের আলাদা জায়গা রাখা হয়েছে। Diploma in Nursing-এর বিজ্ঞান বিষয়ে চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলা বিষয়ে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এবং English বিষয়ে পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, জমা দেওয়ার পর উত্তরের ব্যাখ্যাসহ রিভিউ) এখনই দেওয়া যাচ্ছে; বাকি বিষয়ের প্রশ্ন ও নোট ধাপে ধাপে যোগ করা হবে।</p>
       </div>
       <div class="selected-line">
         <span>নির্বাচিত কোর্স:</span> <b id="selectedCourseName">—</b>
@@ -1177,6 +1180,472 @@
           </div>
         </div>
       </div>
+
+      <nav class="sci-nav" id="englishNav" aria-label="English মডেল টেস্টসমূহ">
+        <span>English মডেল টেস্ট:</span>
+        <a href="#englishExam">মডেল টেস্ট ১</a>
+        <a href="#englishExam2">মডেল টেস্ট ২</a>
+        <a href="#englishExam3">মডেল টেস্ট ৩</a>
+        <a href="#englishExam4">মডেল টেস্ট ৪</a>
+        <a href="#englishExam5">মডেল টেস্ট ৫</a>
+        <span class="sci-nav-note">প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · উত্তরের ব্যাখ্যাসহ</span>
+      </nav>
+
+      <div class="mt-shell" id="englishExam">
+        <!-- english test 1 start screen -->
+        <div id="enStart">
+          <span class="mt-kicker">Diploma in Nursing · English · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>English মডেল টেস্ট ১ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় English-এ <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>English</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর বা ব্যাখ্যা দেখানো হবে না; জমা দিলেই ফলাফল এবং প্রতিটি উত্তরের <strong>ব্যাখ্যাসহ</strong> রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>English প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="enStartBtn">English মডেল টেস্ট ১ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- english test 1 exam screen -->
+        <div id="enExam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>English মডেল টেস্ট ১ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="enTimer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="enProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="enProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="enQNo"></span><span class="q-subject" id="enQSubject"></span></div>
+              <p class="q-text" id="enQText"></p>
+              <div class="opt-list" id="enOptions" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="enPrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="enClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="enNextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="enSubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="enPalette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- english test 1 result screen -->
+        <div id="enResult" class="mt-hidden">
+          <span class="mt-kicker">English মডেল টেস্ট ১ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="enScore"></div>
+            <p id="enResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="enCorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="enWrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="enBlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="enTimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="enSubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="enRetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="enBackBtn">English মডেল টেস্ট ১-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর, সঠিক উত্তর ও ব্যাখ্যা</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="enReview"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="enRetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
+      <div class="mt-shell" id="englishExam2">
+        <!-- english test 2 start screen -->
+        <div id="en2Start">
+          <span class="mt-kicker">Diploma in Nursing · English · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>English মডেল টেস্ট ২ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় English-এ <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>English</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর বা ব্যাখ্যা দেখানো হবে না; জমা দিলেই ফলাফল এবং প্রতিটি উত্তরের <strong>ব্যাখ্যাসহ</strong> রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>English প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="en2StartBtn">English মডেল টেস্ট ২ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- english test 2 exam screen -->
+        <div id="en2Exam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>English মডেল টেস্ট ২ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="en2Timer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="en2ProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="en2ProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="en2QNo"></span><span class="q-subject" id="en2QSubject"></span></div>
+              <p class="q-text" id="en2QText"></p>
+              <div class="opt-list" id="en2Options" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="en2PrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="en2ClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="en2NextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="en2SubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="en2Palette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- english test 2 result screen -->
+        <div id="en2Result" class="mt-hidden">
+          <span class="mt-kicker">English মডেল টেস্ট ২ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="en2Score"></div>
+            <p id="en2ResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="en2CorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="en2WrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="en2BlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="en2TimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="en2SubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en2RetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="en2BackBtn">English মডেল টেস্ট ২-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর, সঠিক উত্তর ও ব্যাখ্যা</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="en2Review"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en2RetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
+      <div class="mt-shell" id="englishExam3">
+        <!-- english test 3 start screen -->
+        <div id="en3Start">
+          <span class="mt-kicker">Diploma in Nursing · English · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>English মডেল টেস্ট ৩ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় English-এ <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>English</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর বা ব্যাখ্যা দেখানো হবে না; জমা দিলেই ফলাফল এবং প্রতিটি উত্তরের <strong>ব্যাখ্যাসহ</strong> রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>English প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="en3StartBtn">English মডেল টেস্ট ৩ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- english test 3 exam screen -->
+        <div id="en3Exam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>English মডেল টেস্ট ৩ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="en3Timer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="en3ProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="en3ProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="en3QNo"></span><span class="q-subject" id="en3QSubject"></span></div>
+              <p class="q-text" id="en3QText"></p>
+              <div class="opt-list" id="en3Options" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="en3PrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="en3ClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="en3NextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="en3SubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="en3Palette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- english test 3 result screen -->
+        <div id="en3Result" class="mt-hidden">
+          <span class="mt-kicker">English মডেল টেস্ট ৩ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="en3Score"></div>
+            <p id="en3ResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="en3CorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="en3WrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="en3BlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="en3TimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="en3SubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en3RetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="en3BackBtn">English মডেল টেস্ট ৩-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর, সঠিক উত্তর ও ব্যাখ্যা</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="en3Review"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en3RetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
+      <div class="mt-shell" id="englishExam4">
+        <!-- english test 4 start screen -->
+        <div id="en4Start">
+          <span class="mt-kicker">Diploma in Nursing · English · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>English মডেল টেস্ট ৪ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় English-এ <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>English</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর বা ব্যাখ্যা দেখানো হবে না; জমা দিলেই ফলাফল এবং প্রতিটি উত্তরের <strong>ব্যাখ্যাসহ</strong> রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>English প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="en4StartBtn">English মডেল টেস্ট ৪ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- english test 4 exam screen -->
+        <div id="en4Exam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>English মডেল টেস্ট ৪ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="en4Timer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="en4ProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="en4ProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="en4QNo"></span><span class="q-subject" id="en4QSubject"></span></div>
+              <p class="q-text" id="en4QText"></p>
+              <div class="opt-list" id="en4Options" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="en4PrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="en4ClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="en4NextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="en4SubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="en4Palette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- english test 4 result screen -->
+        <div id="en4Result" class="mt-hidden">
+          <span class="mt-kicker">English মডেল টেস্ট ৪ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="en4Score"></div>
+            <p id="en4ResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="en4CorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="en4WrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="en4BlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="en4TimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="en4SubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en4RetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="en4BackBtn">English মডেল টেস্ট ৪-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর, সঠিক উত্তর ও ব্যাখ্যা</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="en4Review"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en4RetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
+      <div class="mt-shell" id="englishExam5">
+        <!-- english test 5 start screen -->
+        <div id="en5Start">
+          <span class="mt-kicker">Diploma in Nursing · English · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>English মডেল টেস্ট ৫ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় English-এ <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>English</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর বা ব্যাখ্যা দেখানো হবে না; জমা দিলেই ফলাফল এবং প্রতিটি উত্তরের <strong>ব্যাখ্যাসহ</strong> রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>English প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="en5StartBtn">English মডেল টেস্ট ৫ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- english test 5 exam screen -->
+        <div id="en5Exam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>English মডেল টেস্ট ৫ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="en5Timer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="en5ProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="en5ProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="en5QNo"></span><span class="q-subject" id="en5QSubject"></span></div>
+              <p class="q-text" id="en5QText"></p>
+              <div class="opt-list" id="en5Options" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="en5PrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="en5ClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="en5NextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="en5SubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="en5Palette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- english test 5 result screen -->
+        <div id="en5Result" class="mt-hidden">
+          <span class="mt-kicker">English মডেল টেস্ট ৫ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="en5Score"></div>
+            <p id="en5ResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="en5CorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="en5WrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="en5BlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="en5TimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="en5SubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en5RetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="en5BackBtn">English মডেল টেস্ট ৫-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর, সঠিক উত্তর ও ব্যাখ্যা</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="en5Review"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="en5RetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1227,8 +1696,8 @@
   <section class="block" id="exam">
     <div class="wrap">
       <div class="sec-head">
-        <h2>অনলাইন পরীক্ষা <span class="live-badge">Model Test 1, বিজ্ঞান মডেল টেস্ট ১–৪ ও বাংলা মডেল টেস্ট ১–৩ চালু</span></h2>
-        <p>Diploma in Nursing-এর জন্য পূর্ণাঙ্গ Model Test 1 (১০০ প্রশ্ন, ৬০ মিনিট) প্রকাশ করা হয়েছে, আর বিষয়ভিত্তিক অংশে বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) ও বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) রয়েছে — আসল পরীক্ষার মতোই উত্তর জমা দেওয়ার আগে সঠিক উত্তর দেখানো হবে না। জমা দিলেই নম্বর ও উত্তরসহ রিভিউ দেখা যাবে।</p>
+        <h2>অনলাইন পরীক্ষা <span class="live-badge">Model Test 1, বিজ্ঞান মডেল টেস্ট ১–৪, বাংলা মডেল টেস্ট ১–৩ ও English মডেল টেস্ট ১–৫ চালু</span></h2>
+        <p>Diploma in Nursing-এর জন্য পূর্ণাঙ্গ Model Test 1 (১০০ প্রশ্ন, ৬০ মিনিট) প্রকাশ করা হয়েছে, আর বিষয়ভিত্তিক অংশে বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) ও English-এর পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) রয়েছে — আসল পরীক্ষার মতোই উত্তর জমা দেওয়ার আগে সঠিক উত্তর দেখানো হবে না। জমা দিলেই নম্বর ও উত্তরসহ রিভিউ দেখা যাবে।</p>
       </div>
 
       <div class="exam-types">
@@ -1237,9 +1706,10 @@
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           </div>
           <h3>বিষয়ভিত্তিক পরীক্ষা</h3>
-          <p>বিজ্ঞান, বাংলা, English, গণিত ও সাধারণ জ্ঞান — প্রতিটি বিষয়ের আলাদা পরীক্ষা, দুর্বল বিষয়ে বেশি অনুশীলনের জন্য। বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এবং বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এখনই দেওয়া যাচ্ছে।</p>
+          <p>বিজ্ঞান, বাংলা, English, গণিত ও সাধারণ জ্ঞান — প্রতিটি বিষয়ের আলাদা পরীক্ষা, দুর্বল বিষয়ে বেশি অনুশীলনের জন্য। বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এবং English-এর পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, উত্তরের ব্যাখ্যাসহ) এখনই দেওয়া যাচ্ছে।</p>
           <a class="live-badge" href="#scienceExam">বিজ্ঞান মডেল টেস্ট ১–৪ · প্রতিটি ৫০ প্রশ্ন · এখনই দিন ↑</a>
           <a class="live-badge" href="#banglaExam">বাংলা মডেল টেস্ট ১–৩ · প্রতিটি ২০ প্রশ্ন · এখনই দিন ↑</a>
+          <a class="live-badge" href="#englishExam">English মডেল টেস্ট ১–৫ · প্রতিটি ২০ প্রশ্ন · এখনই দিন ↑</a>
         </div>
         <div class="exam-type">
           <div class="course-icon" aria-hidden="true">
@@ -1468,7 +1938,7 @@
       </details>
       <details class="faq">
         <summary>Learn English with Biplob-এ পরীক্ষা কবে থেকে দেওয়া যাবে?</summary>
-        <p>Diploma in Nursing-এর Model Test 1 (১০০ MCQ, ৬০ মিনিট) পরীক্ষার অংশ থেকে এবং বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) ও বাংলা বিষয়ের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) বিষয়ভিত্তিক অংশ থেকে এখনই দেওয়া যাচ্ছে — জমা দিলেই সঙ্গে সঙ্গে ফলাফল ও উত্তর রিভিউ দেখা যাবে। বাকি বিষয়ের পরীক্ষা, আরও মডেল টেস্ট, PDF নোট এবং পোস্ট ধাপে ধাপে যোগ করা হবে।</p>
+        <p>Diploma in Nursing-এর Model Test 1 (১০০ MCQ, ৬০ মিনিট) পরীক্ষার অংশ থেকে এবং বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলা বিষয়ের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) ও English বিষয়ের পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, উত্তরের ব্যাখ্যাসহ) বিষয়ভিত্তিক অংশ থেকে এখনই দেওয়া যাচ্ছে — জমা দিলেই সঙ্গে সঙ্গে ফলাফল ও উত্তর রিভিউ দেখা যাবে। বাকি বিষয়ের পরীক্ষা, আরও মডেল টেস্ট, PDF নোট এবং পোস্ট ধাপে ধাপে যোগ করা হবে।</p>
       </details>
     </div>
   </section>
@@ -1611,6 +2081,7 @@
     c.subjects.forEach(function(s){
       var isScienceExam = state.course === "diploma" && s.key === "science";
       var isBanglaExam = state.course === "diploma" && s.key === "bangla";
+      var isEnglishExam = state.course === "diploma" && s.key === "english";
       var card = document.createElement("div");
       card.className = "subject-card";
       card.innerHTML =
@@ -1619,11 +2090,14 @@
         '<div class="topics">' + s.topics.map(function(t){ return '<span class="topic">' + t + "</span>"; }).join("") + '</div>' +
         (isScienceExam ? '<div><span class="live-badge">বিজ্ঞান মডেল টেস্ট ১–৪ চালু · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</span></div>' : '') +
         (isBanglaExam ? '<div><span class="live-badge">বাংলা মডেল টেস্ট ১–৩ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</span></div>' : '') +
+        (isEnglishExam ? '<div><span class="live-badge">English মডেল টেস্ট ১–৫ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></div>' : '') +
         '<div class="subject-actions">' +
           (isScienceExam
             ? '<button type="button" class="mini-btn primary" data-act="exam">বিজ্ঞান মডেল টেস্ট ১–৪ দিন · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</button>'
             : isBanglaExam
             ? '<button type="button" class="mini-btn primary" data-act="exam">বাংলা মডেল টেস্ট ১–৩ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</button>'
+            : isEnglishExam
+            ? '<button type="button" class="mini-btn primary" data-act="exam">English মডেল টেস্ট ১–৫ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</button>'
             : '<button type="button" class="mini-btn" data-act="exam">অধ্যায়ভিত্তিক পরীক্ষা · শীঘ্রই</button>') +
           '<button type="button" class="mini-btn" data-act="pdf">PDF নোট · শীঘ্রই</button>' +
         '</div>';
@@ -1632,6 +2106,8 @@
           document.getElementById("scienceExam").scrollIntoView({ behavior: "smooth", block: "start" });
         } else if (isBanglaExam){
           document.getElementById("banglaNav").scrollIntoView({ behavior: "smooth", block: "start" });
+        } else if (isEnglishExam){
+          document.getElementById("englishNav").scrollIntoView({ behavior: "smooth", block: "start" });
         } else {
           toast(s.name + " বিষয়ের প্রশ্ন এখনো যোগ করা হয়নি — শীঘ্রই আসছে।");
         }
@@ -1643,7 +2119,7 @@
       });
       grid.appendChild(card);
     });
-    ["scienceNav","scienceExam","scienceExam2","scienceExam3","scienceExam4","banglaNav","banglaExam","banglaExam2","banglaExam3"].forEach(function(id){
+    ["scienceNav","scienceExam","scienceExam2","scienceExam3","scienceExam4","banglaNav","banglaExam","banglaExam2","banglaExam3","englishNav","englishExam","englishExam2","englishExam3","englishExam4","englishExam5"].forEach(function(id){
       document.getElementById(id).classList.toggle("mt-hidden", state.course !== "diploma");
     });
   }
@@ -1730,7 +2206,8 @@
 
   /* ---- Exams (Diploma in Nursing): exam-based, answers revealed only after submit.
          Model Test 1: 100 MCQ, 60-minute countdown. Science: 50 MCQ, 30-minute countdown.
-         Bangla: 20 MCQ, 15-minute countdown.
+         Bangla: 20 MCQ, 15-minute countdown. English: 20 MCQ, 15-minute countdown,
+         with a Bangla explanation (q.e) shown under the correct answer in the post-submit review only.
          Both auto-submit when the countdown reaches zero. No negative marking. ---- */
   var EXAM_SUBJECTS = {
     "Science": "বিজ্ঞান", "English": "English", "Bangla": "বাংলা",
@@ -1745,6 +2222,11 @@
   var BANGLA1_QUESTIONS = [{"s":"Bangla","q":"‘অন্ধের যষ্টি’ বাগধারার অর্থ—","o":["অন্ধকার","কাজ না করা","বোকামি","একমাত্র অবলম্বন"],"a":3},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["ষোড়ষ","ষোড়শ","ষোলশ","সোড়শ"],"a":1},{"s":"Bangla","q":"‘যা সহজে লাভ করা যায় না’—","o":["দুর্লভ","অসাধ্য","দুঃসাধ্য","সুলভ"],"a":0},{"s":"Bangla","q":"‘চোখের বালি’ বাগধারার অর্থ—","o":["অতি প্রিয়","চোখের রোগ","চক্ষুশূল","বন্ধু"],"a":2},{"s":"Bangla","q":"‘মনমাঝি’ এর ব্যাসবাক্য কোনটি?","o":["মান যে মাঝি","মন মাঝির ন্যায়","মনরূপ মাঝি","মন ও মাঝি"],"a":2},{"s":"Bangla","q":"কোনটি দেশি শব্দ?","o":["চুলা","তোষক","মুসেফ","কলম"],"a":0},{"s":"Bangla","q":"‘নিশা’ শব্দের সমার্থক কোনটি?","o":["প্রভাত","দিবস","সকাল","রজনী"],"a":3},{"s":"Bangla","q":"‘বিহঙ্গ’ শব্দের সমার্থক—","o":["ফুল","সাপ","মাছ","পাখি"],"a":3},{"s":"Bangla","q":"‘সূর্য’-এর সমার্থক শব্দ নয় কোনটি?","o":["অবনী","সবিতা","মিহির","আদিত্য"],"a":0},{"s":"Bangla","q":"‘যার অক্ষরজ্ঞান নেই’—","o":["দরিদ্র","বর্ণহীন","অজ্ঞ","নিরক্ষর"],"a":3},{"s":"Bangla","q":"‘ঋজু’ শব্দের বিপরীত কোনটি?","o":["সোজা","কঠিন","বক্র","সরল"],"a":2},{"s":"Bangla","q":"‘কারাগারের রোজনামচা’ বইটি কার রচিত?","o":["কাজী নজরুল ইসলাম","বঙ্গবন্ধু শেখ মুজিবুর রহমান","মওলানা আবদুল হামিদ খান ভাসানী","তাজউদ্দীন আহমেদ"],"a":1},{"s":"Bangla","q":"‘উন্নতি’ শব্দের বিপরীত—","o":["বিকাশ","প্রগতি","উন্নয়ন","অবনতি"],"a":3},{"s":"Bangla","q":"‘স্থাবর’ শব্দের বিপরীত কোনটি?","o":["জঙ্গম","অচল","ধ্রুব","স্থির"],"a":0},{"s":"Bangla","q":"বাংলা কাব্যে অমিত্রাক্ষর ছন্দের প্রবর্তন করেন কে?","o":["নির্মলেন্দু গুণ","মাইকেল মধুসূদন দত্ত","জ্যোতিরিন্দ্রনাথ ঠাকুর","সুকান্ত ভট্টাচার্য"],"a":1},{"s":"Bangla","q":"‘যা পূর্বে ঘটেনি’ এক কথায়—","o":["অদৃষ্টপূর্ব","অভূতপূর্ব","অবিস্মরণীয়","অনাগত"],"a":1},{"s":"Bangla","q":"‘অরণ্যে রোদন’ বাগধারার অর্থ—","o":["নিষ্ফল আবেদন","গভীর দুঃখ","শান্ত পরিবেশ","বনে বসবাস"],"a":0},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["উর্দ্ধ","ঊর্ধ্ব","উর্ধ্ব","ঊর্দ্ধ"],"a":1},{"s":"Bangla","q":"‘অর্ণব’ শব্দের সমার্থক কোনটি?","o":["নদী","পাহাড়","সমুদ্র","মেঘ"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["পীপীলিকা","পিপিলিকা","পিপীলিকা","পিপিলীকা"],"a":2}];
   var BANGLA2_QUESTIONS = [{"s":"Bangla","q":"‘সমুদ্র হতে হিমালয় পর্যন্ত’ এক কথায়—","o":["আসমুদ্রহিমাচল","আসমুদ্রহিমালয়","হিমালয়সাগর","সমুদ্রহিমাচল"],"a":0},{"s":"Bangla","q":"‘উদয়’ শব্দের বিপরীত কোনটি?","o":["শেষ","প্রদোষ","অস্ত","সন্ধ্যা"],"a":2},{"s":"Bangla","q":"‘ধরণী’ শব্দের সমার্থক কোনটি?","o":["পৃথিবী","সাগর","বন","আকাশ"],"a":0},{"s":"Bangla","q":"বৈচিত্র্যময় ধ্বনি উচ্চারণের জন্য প্রধান ভূমিকা পালন করে কোনটি?","o":["তালু","জিহ্বা","দন্ত","ওষ্ঠ"],"a":1},{"s":"Bangla","q":"‘যার স্ত্রী মারা গেছে’—","o":["বিবাহিত","সপত্নীক","বিধবা","বিপত্নীক"],"a":3},{"s":"Bangla","q":"‘চশমা’ কোন ভাষার শব্দ?","o":["বাংলা","আরবি","পর্তুগিজ","ফারসি"],"a":3},{"s":"Bangla","q":"‘যা বলা হয়নি’ এক কথায়—","o":["অব্যক্ত","অনুক্ত","অকথ্য","উক্ত"],"a":1},{"s":"Bangla","q":"সঠিক বিপরীত শব্দযুগল কোনটি?","o":["অনন্ত-অন্ত","আবাহন-বিসর্জন","রাগ-অনুরাগ","অর্পণ-সমর্পণ"],"a":1},{"s":"Bangla","q":"‘আবির্ভাব’ শব্দের বিপরীত কোনটি?","o":["জন্ম","প্রকাশ","উদ্ভব","তিরোভাব"],"a":3},{"s":"Bangla","q":"কাজী নজরুল ইসলাম কী হিসেবে সাহিত্যে স্থায়ী আসন লাভ করেছেন?","o":["প্রেমের কবি","গীতি কবি","বিদ্রোহী কবি","সর্বহারা কবি"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["নিসীথিনী","নিশিথিনী","নিশীথীনি","নিশীথিনী"],"a":3},{"s":"Bangla","q":"‘ঘরের শত্রু বিভীষণ’ বলতে বোঝায়—","o":["সৎ ভাই","বিশ্বাসঘাতক আত্মীয়","ঘরের কাজ","রাক্ষস"],"a":1},{"s":"Bangla","q":"‘কুসুম’ শব্দের সমার্থক—","o":["ফুল","ফল","পাতা","কাঁটা"],"a":0},{"s":"Bangla","q":"‘নিন্দা’ শব্দের বিপরীত শব্দ—","o":["গ্লানি","অপবাদ","প্রশংসা","ঘৃণা"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["ক্রিতজ্ঞ","কৃতোজ্ঞ","কৃতজ্ঞ","কৃতগ্য"],"a":2},{"s":"Bangla","q":"‘শাঁখের করাত’ বাগধারার অর্থ কী?","o":["উভয় সংকট","সুখের সময়","খুব ধারালো","সহজ কাজ"],"a":0},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["মনিষী","মণীষী","মনীষী","মনিষি"],"a":2},{"s":"Bangla","q":"‘অনল’ শব্দের সমার্থক শব্দ—","o":["বায়ু","আগুন","জল","আকাশ"],"a":1},{"s":"Bangla","q":"‘তালপাতার সেপাই’ বলতে বোঝায়—","o":["কর্মঠ","অতি চালাক","বীর যোদ্ধা","অতিশয় দুর্বল"],"a":3},{"s":"Bangla","q":"‘বায়ান্নর দিনগুলো’ রচনায় ১৯৫২ সনে বঙ্গবন্ধুর কোন জীবনের কথা বিবৃত হয়েছে?","o":["জেল","রাজনৈতিক","পারিবারিক","সামাজিক"],"a":0}];
   var BANGLA3_QUESTIONS = [{"s":"Bangla","q":"‘যিনি সব জানেন’—","o":["সর্বত্যাগী","সর্বভুক","সর্বগ্রাসী","সর্বজ্ঞ"],"a":3},{"s":"Bangla","q":"‘অসীম’ শব্দের বিপরীত—","o":["অনন্ত","বিশাল","সসীম","সীমাহীন"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["আপাদমস্তক","আপাদমস্থক","অপাদমস্তক","আপদমস্তক"],"a":0},{"s":"Bangla","q":"‘সুলভ’ শব্দের বিপরীত—","o":["দুর্লভ","সস্তা","সহজ","মূল্যবান"],"a":0},{"s":"Bangla","q":"‘পটল তোলা’ বাগধারার অর্থ কী?","o":["ব্যবসা করা","সবজি তোলা","মারা যাওয়া","হাসা"],"a":2},{"s":"Bangla","q":"‘রাষ্ট্রপতি’ কোন লিঙ্গ?","o":["উভয় লিঙ্গ","স্ত্রীলিঙ্গ","পুংলিঙ্গ","নিত্যলিঙ্গ"],"a":3},{"s":"Bangla","q":"কোনটি অকর্মক ক্রিয়ার উদাহরণ?","o":["আমি ভাত খেয়ে ঘুমাব","তারা ভাত খায়","বাবা মেয়েকে চাঁদ দেখাচ্ছেন","সে খায়"],"a":3},{"s":"Bangla","q":"‘যে ঈশ্বর মানে না’—","o":["দার্শনিক","নাস্তিক","আস্তিক","ধার্মিক"],"a":1},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["সমিচিন","সমিচীন","সমীচীন","সমীচিন"],"a":2},{"s":"Bangla","q":"‘গোঁফ খেজুরে’ কথাটির অর্থ—","o":["ধনী","অলস","ভীতু","পরিশ্রমী"],"a":1},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["বৃহষ্পতি","ব্রিহস্পতি","বৃহস্পতী","বৃহস্পতি"],"a":3},{"s":"Bangla","q":"‘রক্ষকই ভক্ষক’ বাক্যটি কোন জাতীয় বাক্য?","o":["মিশ্র বাক্য","সরল বাক্য","যৌগিক বাক্য","জটিল বাক্য"],"a":1},{"s":"Bangla","q":"‘উদার’ শব্দের বিপরীতার্থক শব্দ?","o":["সংকীর্ণ","সাবলীল","মহান","অসৎ"],"a":0},{"s":"Bangla","q":"‘তটিনী’ শব্দের অর্থ কী?","o":["সমুদ্র","নদী","পর্বত","আকাশ"],"a":1},{"s":"Bangla","q":"‘চন্দ্র’ শব্দের সমার্থক কোনটি?","o":["শশী","রবি","হিরণ","মিহির"],"a":0},{"s":"Bangla","q":"‘ডুমুরের ফুল’ বাগধারার অর্থ—","o":["দুর্লভ বস্তু","সুগন্ধি","সস্তা জিনিস","সুন্দর বস্তু"],"a":0},{"s":"Bangla","q":"‘নাটিকা’ কোন অর্থে স্ত্রীবাচক?","o":["বৃহদার্থে","সমার্থে","ক্ষুদ্রার্থে","বিপরীতার্থে"],"a":2},{"s":"Bangla","q":"‘মধুরতা’ কোন ধরনের শব্দ?","o":["সর্বনাম","বিশেষণ","অব্যয়","গুণবাচক বিশেষ্য"],"a":3},{"s":"Bangla","q":"‘গজ’ শব্দের অর্থ—","o":["ঘোড়া","হাতি","সিংহ","হরিণ"],"a":1},{"s":"Bangla","q":"‘যে উপকারীর অপকার করে’—","o":["অকৃতজ্ঞ","উপকারী","কৃতঘ্ন","কৃতজ্ঞ"],"a":2}];
+  var ENGLISH1_QUESTIONS = [{"s":"English","q":"\"You will be helped by me.\" — Change into active voice.","o":["I should help you.","I shall help you.","I must help you.","I shall have helped you."],"a":1,"e":"Passive বাক্যটি future simple tense-এ আছে, তাই active-এ will/shall + মূল verb বসবে। agent 'me' subject হয়ে 'I' হবে, তাই 'I shall help you' সঠিক।"},{"s":"English","q":"Complete the sentence: No man can ___ alone.","o":["live","living","lives","lived"],"a":0,"e":"Modal verb 'can'-এর পরে সবসময় verb-এর মূল রূপ (base form) বসে। তাই 'can live' সঠিক।"},{"s":"English","q":"Which one is an abstract noun?","o":["Honest","Honesty","Honorary","Honestly"],"a":1,"e":"যে noun গুণ, ভাব বা অবস্থা বোঝায় এবং চোখে দেখা যায় না, তা abstract noun। 'Honesty' (সততা) একটি গুণ, তাই এটি abstract noun।"},{"s":"English","q":"Choose the correct sentence .","o":["Man are mortal.","Men are mortals.","Man is mortal.","The man are mortal."],"a":2,"e":"'Man is mortal' একটি সাধারণ সত্য বোঝায়, যেখানে Man পুরো মানবজাতিকে বোঝায়। তাই singular verb 'is' বসেছে।"},{"s":"English","q":"She is interested ___ nursing.","o":["on","for","at","in"],"a":3,"e":"'Interested'-এর পরে নির্দিষ্ট preposition 'in' বসে। তাই সঠিক হলো 'interested in nursing'।"},{"s":"English","q":"If he comes, I ___ him.","o":["would met","met","meet","will meet"],"a":3,"e":"First conditional-এ If-এর পরে present simple এবং মূল অংশে will + মূল verb বসে। তাই 'will meet' সঠিক।"},{"s":"English","q":"The girl ___ father is a nurse is my friend.","o":["whom","which","who","whose"],"a":3,"e":"মালিকানা বোঝাতে 'whose' ব্যবহৃত হয়। মেয়েটির বাবা বোঝাতে 'whose father' বলতে হবে।"},{"s":"English","q":"Choose the correct spelling.","o":["Commitee","Committie","Committee","Comittee"],"a":2,"e":"সঠিক বানান 'Committee' — এতে double m, double t ও double e আছে।"},{"s":"English","q":"Choose the synonym of \"brave.\"","o":["Lazy","Courageous","Silent","Cowardly"],"a":1,"e":"'Brave' মানে সাহসী, আর 'courageous' মানেও সাহসী। তাই এটি synonym।"},{"s":"English","q":"Choose the antonym of \"victory.\"","o":["Triumph","Success","Defeat","Prize"],"a":2,"e":"'Victory' মানে বিজয়, এর বিপরীত শব্দ 'defeat' মানে পরাজয়।"},{"s":"English","q":"Choose the comparative form of \"beautiful.\"","o":["Beautifuler","Beautifulest","More beautiful","Most beautiful"],"a":2,"e":"লম্বা adjective-এর comparative করতে 'more' যোগ করতে হয়। তাই 'more beautiful' সঠিক; 'most beautiful' হলো superlative।"},{"s":"English","q":"\"He is too weak to walk.\" Choose the equivalent sentence.","o":["He is not weak enough to walk.","He is very weak and walks.","He is so weak that he cannot walk.","He is weak but can walk."],"a":2,"e":"'Too...to' গঠনকে 'so...that...cannot' দিয়ে বদলানো যায়, অর্থ একই থাকে। সে এত দুর্বল যে হাঁটতে পারে না।"},{"s":"English","q":"If I were rich, I ___ help the poor.","o":["will","shall","can","would"],"a":3,"e":"Second conditional-এ If-এর পরে past simple (were) এবং মূল অংশে would + মূল verb বসে। তাই 'would' সঠিক।"},{"s":"English","q":"She is fond ___ music.","o":["of","for","at","with"],"a":0,"e":"'Fond'-এর পরে নির্দিষ্ট preposition 'of' বসে। তাই 'fond of music' সঠিক।"},{"s":"English","q":"A government by the people is called—","o":["Dictatorship","Autocracy","Monarchy","Democracy"],"a":3,"e":"জনগণের দ্বারা পরিচালিত সরকারকে 'democracy' বা গণতন্ত্র বলা হয়।"},{"s":"English","q":"Choose the correct sentence.","o":["One of my friend is a nurse.","One of my friends is a nurse.","One of my friend are a nurse.","One of my friends are a nurse."],"a":1,"e":"'One of'-এর পরে plural noun (friends) বসে, কিন্তু মূল subject 'One' singular বলে verb 'is' হয়।"},{"s":"English","q":"In \"She sings beautifully,\" \"sings\" is a—","o":["Noun","Verb","Adverb","Adjective"],"a":1,"e":"'Sings' দিয়ে কাজ বোঝাচ্ছে, তাই এটি verb।"},{"s":"English","q":"What is the singular of \"criteria\"?","o":["Criterion","Criterium","Criterias","Criteriae"],"a":0,"e":"'Criteria' হলো plural, এর singular রূপ 'criterion'।"},{"s":"English","q":"Choose the correct form: Make him ___ the work.","o":["do","done","doing","to do"],"a":0,"e":"Active voice-এ 'make + object'-এর পরে মূল verb বসে, 'to' বসে না। তাই 'Make him do' সঠিক।"},{"s":"English","q":"‘Every mother loves her child.’ – Negative form of the sentence is–","o":["There is no mother but loves her child","Every mother do not love her child","No mother does not love her child","No mother loves her child"],"a":0,"e":"সব মা-ই সন্তানকে ভালোবাসেন — এই অর্থ negative করে বলা হয় 'There is no mother but loves her child'। এখানে 'but' মানে 'যে ... না'।"}];
+  var ENGLISH2_QUESTIONS = [{"s":"English","q":"Change the verb \"lose\" into a noun.","o":["Loss","Loose","Lost","Losing"],"a":0,"e":"'Lose' verb-এর noun রূপ হলো 'loss' (ক্ষতি)। 'Lost' হলো past form, আর 'loose' একটি adjective।"},{"s":"English","q":"\"We can do the work.\" — Its interrogative form is—","o":["Can we do the work?","Can do we the work?","Do we can the work?","We can do the work?"],"a":0,"e":"Modal verb দিয়ে প্রশ্ন করতে modal-টি subject-এর আগে বসে। তাই 'Can we do the work?' সঠিক।"},{"s":"English","q":"What is the past participle of \"cost\"?","o":["Costed","Costing","Cost","Costen"],"a":2,"e":"'Cost' একটি irregular verb, এর তিনটি রূপই এক: cost–cost–cost। তাই past participle হলো 'cost'।"},{"s":"English","q":"Change into passive voice: \"They are eating mangoes.\"","o":["Mangoes are being eaten by them.","Mangoes are going to be eaten by them.","Mangoes can be eaten by them.","They have eaten mangoes."],"a":0,"e":"Present continuous tense-এর passive হয় am/is/are + being + past participle দিয়ে। তাই 'Mangoes are being eaten by them' সঠিক।"},{"s":"English","q":"He is afraid ___ snakes.","o":["at","from","of","with"],"a":2,"e":"'Afraid'-এর পরে নির্দিষ্ট preposition 'of' বসে। তাই 'afraid of snakes' সঠিক।"},{"s":"English","q":"Each of the students ___ a book.","o":["have","are","were","has"],"a":3,"e":"'Each' সবসময় singular, তাই এর পরে singular verb 'has' বসবে।"},{"s":"English","q":"The noun form of \"strong\" is—","o":["strengthen","strength","strongness","strongly"],"a":1,"e":"'Strong' adjective-এর noun রূপ 'strength' (শক্তি)। 'Strongly' adverb এবং 'strengthen' verb।"},{"s":"English","q":"Choose the correct spelling.","o":["Accommodtion","Accomodation","Acommodation","Accommodation"],"a":3,"e":"সঠিক বানান 'Accommodation' — এতে double c ও double m আছে।"},{"s":"English","q":"Choose the synonym of \"begin.\"","o":["Close","Start","End","Stop"],"a":1,"e":"'Begin' মানে শুরু করা, 'start' মানেও শুরু করা। তাই এটি synonym।"},{"s":"English","q":"Choose the antonym of \"scarce.\"","o":["Small","Limited","Rare","Abundant"],"a":3,"e":"'Scarce' মানে দুর্লভ বা কম, এর বিপরীত 'abundant' মানে প্রচুর।"},{"s":"English","q":"Change into passive voice: \"He writes a letter.\"","o":["A letter has written by him.","A letter is written by him.","A letter was written by him.","A letter is writing by him."],"a":1,"e":"Present simple tense-এর passive হয় am/is/are + past participle দিয়ে। তাই 'A letter is written by him' সঠিক।"},{"s":"English","q":"\"As soon as he arrived, it started raining.\" Choose the equivalent.","o":["He never arrived when it rained.","No sooner did he arrive than it started raining.","He arrived although it was raining.","He arrived after the rain stopped."],"a":1,"e":"'As soon as' দিয়ে শুরু বাক্যকে 'No sooner...than' দিয়ে বদলানো যায়, অর্থ একই থাকে। সে পৌঁছানো মাত্রই বৃষ্টি শুরু হলো।"},{"s":"English","q":"If you work hard, you ___ succeed.","o":["would have","would","had","will"],"a":3,"e":"First conditional-এ If-এর পরে present simple এবং মূল অংশে will + মূল verb বসে। তাই 'will succeed' সঠিক।"},{"s":"English","q":"He is capable ___ doing the work.","o":["to","with","of","for"],"a":2,"e":"'Capable'-এর পরে 'of' বসে এবং তার পরে verb-এর সঙ্গে -ing যোগ হয়। তাই 'capable of doing' সঠিক।"},{"s":"English","q":"\"At sixes and sevens\" means—","o":["In confusion","Very early","In order","Very happy"],"a":0,"e":"'At sixes and sevens' idiom-এর অর্থ বিশৃঙ্খল বা এলোমেলো অবস্থা।"},{"s":"English","q":"Choose the correct sentence.","o":["The sceneries are beautiful.","The scenery are beautiful.","The scenery is beautiful.","The sceneries is beautiful."],"a":2,"e":"'Scenery' uncountable noun, এর plural হয় না এবং এর পরে singular verb বসে। তাই 'The scenery is beautiful' সঠিক।"},{"s":"English","q":"In \"They arrived after lunch,\" \"after\" is a—","o":["Verb","Preposition","Pronoun","Adjective"],"a":1,"e":"এখানে 'after' সময়ের সম্পর্ক বোঝাচ্ছে এবং 'lunch' noun-এর আগে বসেছে, তাই এটি preposition।"},{"s":"English","q":"What is the singular of \"data\" in traditional usage?","o":["Datum","Datas","Date","Datus"],"a":0,"e":"প্রচলিত ব্যাকরণে 'data' plural এবং এর singular রূপ 'datum'।"},{"s":"English","q":"Choose the correct form: He made me ___ the truth.","o":["telling","told","to tell","tell"],"a":3,"e":"'Made + object'-এর পরে active voice-এ মূল verb বসে, 'to' বসে না। তাই 'made me tell' সঠিক।"},{"s":"English","q":"Translate: \"ধনীরা সবসময় সুখী নয়।\"","o":["Rich is not always happy.","The rich is not always happy.","The rich are not always happy.","Rich people is not happy."],"a":2,"e":"'The + adjective' দিয়ে এক শ্রেণির মানুষ বোঝায় এবং তা plural ধরা হয়, তাই 'The rich are' হবে।"}];
+  var ENGLISH3_QUESTIONS = [{"s":"English","q":"\"Both are honest.\" — Transform into negative.","o":["Both are dishonest.","Neither is honest.","Neither is dishonest.","Both are not honest."],"a":2,"e":"'Both are honest' মানে দুজনেই সৎ; negative করলে হয় 'Neither is dishonest', অর্থাৎ কেউই অসৎ নয়। এতে অর্থ একই থাকে।"},{"s":"English","q":"Which one is the correct spelling?","o":["Synonimous","Sinonymous","Synonymus","Synonymous"],"a":3,"e":"সঠিক বানান 'Synonymous' — শেষে '-ous' বসে, '-us' নয়।"},{"s":"English","q":"Fill in the blank: The thief broke ___ the house.","o":["in","up","into","at"],"a":2,"e":"'Break into' মানে জোর করে ভিতরে প্রবেশ করা। চোর ঘরে ঢুকেছিল বোঝাতে 'broke into' সঠিক।"},{"s":"English","q":"\"All flowers are nice to look at.\" Here \"nice\" is—","o":["Noun","Adjective","Pronoun","Adverb"],"a":1,"e":"'Nice' শব্দটি ফুলগুলো কেমন তা বোঝাচ্ছে, অর্থাৎ noun-কে describe করছে। তাই এটি adjective।"},{"s":"English","q":"We are proud ___ our country.","o":["with","for","at","of"],"a":3,"e":"'Proud'-এর পরে নির্দিষ্ট preposition 'of' বসে। তাই 'proud of our country' সঠিক।"},{"s":"English","q":"Neither of the answers ___ correct.","o":["were","is","are","have"],"a":1,"e":"'Neither of'-এর পরে formal ব্যাকরণে singular verb বসে। তাই 'is correct' সঠিক।"},{"s":"English","q":"The noun form of \"decide\" is—","o":["decision","decisive","deciding","decided"],"a":0,"e":"'Decide' verb-এর noun রূপ 'decision' (সিদ্ধান্ত)। 'Decisive' একটি adjective।"},{"s":"English","q":"Choose the correct spelling.","o":["Neccessary","Neccesary","Necessary","Necesary"],"a":2,"e":"সঠিক বানান 'Necessary' — এতে একটি c ও দুটি s আছে।"},{"s":"English","q":"Choose the synonym of \"assist.\"","o":["Help","Harm","Refuse","Avoid"],"a":0,"e":"'Assist' মানে সাহায্য করা, 'help' মানেও সাহায্য করা। তাই এটি synonym।"},{"s":"English","q":"Choose the antonym of \"permit.\"","o":["Allow","Forbid","Accept","Approve"],"a":1,"e":"'Permit' মানে অনুমতি দেওয়া, এর বিপরীত 'forbid' মানে নিষেধ করা।"},{"s":"English","q":"Change into passive voice: \"She is reading a book.\"","o":["A book was being read by her.","A book has been read by her.","A book is read by her.","A book is being read by her."],"a":3,"e":"Present continuous tense-এর passive হয় am/is/are + being + past participle দিয়ে। তাই 'A book is being read by her' সঠিক।"},{"s":"English","q":"\"He is a very honest man.\" Choose the exclamatory form.","o":["What an honest man he is!","How a man is honest!","How honest man he is!","What honest he is!"],"a":0,"e":"Singular noun থাকলে exclamatory বাক্য হয় 'What a/an + adjective + noun + subject + verb' গঠনে। 'Honest'-এর h উচ্চারিত হয় না, তাই 'an' বসেছে।"},{"s":"English","q":"If I had known, I ___ you.","o":["would have told","will tell","would tell","told"],"a":0,"e":"Third conditional-এ If-এর পরে past perfect এবং মূল অংশে would have + past participle বসে। তাই 'would have told' সঠিক।"},{"s":"English","q":"I look forward ___ hearing from you.","o":["to","at","with","for"],"a":0,"e":"'Look forward to'-এর পরে verb-এর সঙ্গে -ing যোগ হয়, এখানে 'to' একটি preposition। তাই 'to hearing' সঠিক।"},{"s":"English","q":"\"A blessing in disguise\" means—","o":["A visible danger","A false promise","A hidden benefit","A serious illness"],"a":2,"e":"যা প্রথমে খারাপ মনে হলেও পরে উপকারী প্রমাণিত হয়, তাকে 'a blessing in disguise' বলে। অর্থাৎ এটি একটি গোপন উপকার।"},{"s":"English","q":"Choose the correct sentence.","o":["He discussed about the matter.","He discussed the matter.","He discussed on the matter.","He discussed for the matter."],"a":1,"e":"'Discuss' একটি transitive verb, এর পরে সরাসরি object বসে, 'about' বসে না। তাই 'He discussed the matter' সঠিক।"},{"s":"English","q":"In \"He and I are friends,\" \"and\" is a—","o":["Adverb","Adjective","Noun","Conjunction"],"a":3,"e":"'And' দুটি শব্দকে যুক্ত করে, তাই এটি conjunction।"},{"s":"English","q":"Which noun is generally uncountable?","o":["Apple","Information","Book","Chair"],"a":1,"e":"'Information' uncountable noun, তাই এর plural হয় না। গুনতে হলে 'a piece of information' বলতে হয়।"},{"s":"English","q":"She is ___ than her sister.","o":["tall","more tall","taller","tallest"],"a":2,"e":"'Than' থাকলে দুজনের মধ্যে তুলনা হয়, তাই comparative degree 'taller' বসবে।"},{"s":"English","q":"‘They came home after the rain ——.’ Fill in the blank from below.","o":["stopped","stop","has stopped","had stopped"],"a":3,"e":"অতীতের দুটি কাজের মধ্যে যেটি আগে ঘটেছে, সেটিতে past perfect tense বসে। বৃষ্টি থামার পর তারা বাড়ি এলো, তাই 'had stopped' সঠিক।"}];
+  var ENGLISH4_QUESTIONS = [{"s":"English","q":"Which one is the correct spelling?","o":["Numonia","Pneumonia","Newmonia","Pnumonia"],"a":1,"e":"Pneumonia সঠিক বানান; শুরুর P উচ্চারণ হয় না, শব্দটি ‘নিউমোনিয়া’ শোনায়।"},{"s":"English","q":"What is the plural form of \"louse\"?","o":["Lice","Louse","Lices","Louses"],"a":0,"e":"Louse-এর অনিয়মিত বহুবচন lice; এতে শুধু s যোগ হয় না।"},{"s":"English","q":"Fill in the blank: I have no appetite ___ food.","o":["about","at","for","in"],"a":2,"e":"Appetite-এর পরে for বসে; appetite for food মানে খাবারের প্রতি ক্ষুধা বা আগ্রহ।"},{"s":"English","q":"Fill in the blank: Mr. Sarwar is ___ M.A.","o":["the","an","a","and"],"a":1,"e":"M.A.-এর উচ্চারণ ‘এম’ দিয়ে শুরু হয়, যা vowel ধ্বনি, তাই an বসে।"},{"s":"English","q":"He is senior ___ me.","o":["than","to","with","from"],"a":1,"e":"Senior-এর মতো Latin comparative-এর পরে than নয়, to বসে।"},{"s":"English","q":"The news ___ true.","o":["is","were","have","are"],"a":0,"e":"News দেখতে plural হলেও singular uncountable noun, তাই is বসে।"},{"s":"English","q":"The noun form of \"beautiful\" is—","o":["beautician","beautifully","beauty","beautify"],"a":2,"e":"Beautiful adjective-এর noun form হলো beauty, যার অর্থ সৌন্দর্য।"},{"s":"English","q":"Choose the correct spelling.","o":["Separate","Seperete","Separete","Seperate"],"a":0,"e":"Separate সঠিক বানান; মাঝখানে sep-a-rate অনুযায়ী a আছে।"},{"s":"English","q":"Choose the synonym of \"ancient.\"","o":["Old","Future","Modern","Recent"],"a":0,"e":"Ancient মানে প্রাচীন বা পুরোনো, তাই synonym হলো old।"},{"s":"English","q":"Choose the antonym of \"optimistic.\"","o":["Cheerful","Positive","Pessimistic","Hopeful"],"a":2,"e":"Optimistic মানে আশাবাদী; এর বিপরীত শব্দ pessimistic, অর্থাৎ নিরাশাবাদী।"},{"s":"English","q":"Change into passive voice: \"They have completed the work.\"","o":["The work is completed by them.","The work was completed by them.","The work has completed by them.","The work has been completed by them."],"a":3,"e":"Present perfect-এর passive হয় has/have been + verb-এর past participle, তাই has been completed।"},{"s":"English","q":"\"Only Rahim can solve the problem.\" Choose the negative form with the same meaning.","o":["Everyone can solve the problem.","No one can solve the problem.","Rahim cannot solve the problem.","No one but Rahim can solve the problem."],"a":3,"e":"Only Rahim মানে রহিম ছাড়া আর কেউ নয়, তাই No one but Rahim একই অর্থ দেয়।"},{"s":"English","q":"You ___ obey the rules.","o":["might","could","must","would"],"a":2,"e":"নিয়ম মানার শক্ত বাধ্যবাধকতা বোঝাতে must ব্যবহার হয়।"},{"s":"English","q":"He insisted ___ going there.","o":["with","for","on","at"],"a":2,"e":"Insist-এর পরে নির্দিষ্ট preposition on বসে: insist on going।"},{"s":"English","q":"\"Once in a blue moon\" means—","o":["Very often","Very rarely","Every day","Immediately"],"a":1,"e":"Once in a blue moon মানে খুব কদাচিৎ বা অনেক দিনে একবার।"},{"s":"English","q":"Choose the correct sentence.","o":["Return back again to me.","Return again back to me.","Return back to me.","Return to me."],"a":3,"e":"Return মানেই ফিরে আসা, তাই এর সঙ্গে back যোগ করা অপ্রয়োজনীয়।"},{"s":"English","q":"In \"This is my book,\" \"my\" is a—","o":["Conjunction","Possessive determiner","Adverb","Verb"],"a":1,"e":"My মালিকানা বোঝায় এবং book noun-এর আগে বসেছে, তাই এটি possessive determiner।"},{"s":"English","q":"Identify the gerund: \"Swimming is good exercise.\"","o":["is","good","exercise","Swimming"],"a":3,"e":"Swimming এখানে বাক্যের subject হয়ে noun-এর কাজ করছে, তাই এটি gerund।"},{"s":"English","q":"Mount Everest is the ___ mountain in the world.","o":["high","more high","higher","highest"],"a":3,"e":"সবার মধ্যে সর্বোচ্চ বোঝাতে the highest superlative ব্যবহার হয়।"},{"s":"English","q":"‘The man died —— over-eating.’ Fill in the blank with appropriate word.","o":["from","for","by","of"],"a":0,"e":"অতিরিক্ত খাওয়ার কারণে মৃত্যু বোঝাতে died from over-eating বলা হয়।"}];
+  var ENGLISH5_QUESTIONS = [{"s":"English","q":"Fill in the blank: He ___ here yesterday.","o":["comes","came","coming","come"],"a":1,"e":"Yesterday অতীত বোঝায়, তাই come-এর past form came বসে।"},{"s":"English","q":"Fill in the blank: This is ___ unique case.","o":["a","the","an","no article"],"a":0,"e":"Unique-এর উচ্চারণ ‘ইউ’ ধ্বনি দিয়ে শুরু হয়, যা consonant ধ্বনি, তাই a বসে।"},{"s":"English","q":"Fill in the blank: He has given ___ smoking.","o":["up","against","away","by"],"a":0,"e":"Give up মানে কোনো অভ্যাস ত্যাগ করা; তাই given up smoking সঠিক।"},{"s":"English","q":"Choose the correct article: He is ___ honest man.","o":["the","a","no article","an"],"a":3,"e":"Honest-এ h উচ্চারিত হয় না এবং শব্দটি vowel ধ্বনি দিয়ে শুরু হয়, তাই an বসে।"},{"s":"English","q":"She has been living here ___ 2020.","o":["by","from","since","for"],"a":2,"e":"নির্দিষ্ট শুরুর সময় 2020 বোঝাতে present perfect continuous-এর সঙ্গে since বসে।"},{"s":"English","q":"Mathematics ___ my favorite subject.","o":["are","is","were","have"],"a":1,"e":"Mathematics একটি বিষয়ের নাম এবং singular হিসেবে ধরা হয়, তাই is বসে।"},{"s":"English","q":"The verb form of \"danger\" is—","o":["dangerously","dangerize","endanger","dangerous"],"a":2,"e":"Danger noun-এর verb form হলো endanger, যার অর্থ বিপদে ফেলা।"},{"s":"English","q":"Choose the correct spelling.","o":["Goverment","Govermment","Govenment","Government"],"a":3,"e":"Government সঠিক বানান; govern-এর সঙ্গে ment যোগ হয় এবং n বাদ যায় না।"},{"s":"English","q":"Choose the synonym of \"accurate.\"","o":["Rough","Exact","Weak","Wrong"],"a":1,"e":"Accurate মানে নির্ভুল বা সঠিক, তাই synonym হলো exact।"},{"s":"English","q":"Choose the antonym of \"include.\"","o":["Exclude","Add","Contain","Join"],"a":0,"e":"Include মানে অন্তর্ভুক্ত করা; এর বিপরীত exclude মানে বাদ দেওয়া।"},{"s":"English","q":"Change into active voice: \"The work was done by Rahim.\"","o":["Rahim is doing the work.","Rahim did the work.","Rahim has done the work.","Rahim does the work."],"a":1,"e":"Was done past simple passive, তাই active voice-এ Rahim did the work হয়।"},{"s":"English","q":"\"Everybody loves freedom.\" Choose the negative form without changing meaning.","o":["No one loves freedom.","Nobody loves freedom.","There is nobody who does not love freedom.","Everybody does not love freedom."],"a":2,"e":"Everybody loves freedom মানে এমন কেউ নেই যে স্বাধীনতা ভালোবাসে না, তাই এই negative বাক্যটি একই অর্থ দেয়।"},{"s":"English","q":"___ I come in?","o":["May","Should","Must","Need"],"a":0,"e":"ভদ্রভাবে অনুমতি চাইতে May I come in? বলা হয়।"},{"s":"English","q":"One who cannot read or write is called—","o":["Scholar","Literate","Author","Illiterate"],"a":3,"e":"যে পড়তে বা লিখতে পারে না তাকে illiterate বা নিরক্ষর বলা হয়।"},{"s":"English","q":"\"To hit the nail on the head\" means—","o":["To work slowly","To say exactly the right thing","To become angry","To make a mistake"],"a":1,"e":"Hit the nail on the head মানে ঠিক সঠিক কথাটি বলা।"},{"s":"English","q":"Choose the correctly punctuated sentence.","o":["What a beautiful day.","What a beautiful day?","What a beautiful day,","What a beautiful day!"],"a":3,"e":"বিস্ময় বোঝানো exclamatory বাক্যের শেষে বিস্ময়সূচক চিহ্ন (!) বসে।"},{"s":"English","q":"What is the plural of \"child\"?","o":["Childs","Childrens","Children","Childes"],"a":2,"e":"Child-এর অনিয়মিত বহুবচন children; এর সঙ্গে আবার s যোগ হয় না।"},{"s":"English","q":"Identify the infinitive: \"I want to learn English.\"","o":["want","English","I","to learn"],"a":3,"e":"To + verb-এর মূল রূপকে infinitive বলে, তাই to learn হলো infinitive।"},{"s":"English","q":"This book is ___ interesting than that one.","o":["most","many","more","much"],"a":2,"e":"Interesting লম্বা adjective, তাই than-এর আগে more interesting ব্যবহার হয়।"},{"s":"English","q":"‘The man is extremely tired.’ Here ‘extremely’ is–","o":["adverb","adjective","noun","verb"],"a":0,"e":"Extremely শব্দটি tired-এর মাত্রা বোঝাচ্ছে, তাই এটি adverb।"}];
 
   function makeExam(cfg){
     var st = { answers: [], current: 0, startedAt: 0, timerId: null, elapsed: 0,
@@ -1947,6 +2429,15 @@
         right.className = "right";
         right.textContent = "সঠিক উত্তর: " + EXAM_LETTERS[q.a] + ". " + q.o[q.a];
         ans.appendChild(your); ans.appendChild(right);
+        if (q.e){
+          var explain = document.createElement("span");
+          explain.className = "explain";
+          var explainLabel = document.createElement("b");
+          explainLabel.textContent = "ব্যাখ্যা: ";
+          explain.appendChild(explainLabel);
+          explain.appendChild(document.createTextNode(q.e));
+          ans.appendChild(explain);
+        }
         item.appendChild(meta); item.appendChild(text); item.appendChild(ans);
         box.appendChild(item);
       });
@@ -2074,6 +2565,62 @@
     timeTaken: "bg3TimeTaken", subjectBars: "bg3SubjectBars", review: "bg3Review",
     startBtn: "bg3StartBtn", retakeBtns: ["bg3RetakeBtn", "bg3RetakeBtn2"], backBtn: "bg3BackBtn",
     questions: BANGLA3_QUESTIONS, duration: 15 * 60, subjects: { "Bangla": "বাংলা" }, passMark: null
+  });
+
+  makeExam({
+    shell: "englishExam", start: "enStart", exam: "enExam", result: "enResult",
+    timer: "enTimer", progressText: "enProgressText", progressFill: "enProgressFill",
+    qNo: "enQNo", qSubject: "enQSubject", qText: "enQText", options: "enOptions",
+    prev: "enPrevBtn", clear: "enClearBtn", next: "enNextBtn", submit: "enSubmitBtn",
+    palette: "enPalette", score: "enScore", resultLine: "enResultLine",
+    correct: "enCorrectCount", wrong: "enWrongCount", blank: "enBlankCount",
+    timeTaken: "enTimeTaken", subjectBars: "enSubjectBars", review: "enReview",
+    startBtn: "enStartBtn", retakeBtns: ["enRetakeBtn", "enRetakeBtn2"], backBtn: "enBackBtn",
+    questions: ENGLISH1_QUESTIONS, duration: 15 * 60, subjects: { "English": "English" }, passMark: null
+  });
+  makeExam({
+    shell: "englishExam2", start: "en2Start", exam: "en2Exam", result: "en2Result",
+    timer: "en2Timer", progressText: "en2ProgressText", progressFill: "en2ProgressFill",
+    qNo: "en2QNo", qSubject: "en2QSubject", qText: "en2QText", options: "en2Options",
+    prev: "en2PrevBtn", clear: "en2ClearBtn", next: "en2NextBtn", submit: "en2SubmitBtn",
+    palette: "en2Palette", score: "en2Score", resultLine: "en2ResultLine",
+    correct: "en2CorrectCount", wrong: "en2WrongCount", blank: "en2BlankCount",
+    timeTaken: "en2TimeTaken", subjectBars: "en2SubjectBars", review: "en2Review",
+    startBtn: "en2StartBtn", retakeBtns: ["en2RetakeBtn", "en2RetakeBtn2"], backBtn: "en2BackBtn",
+    questions: ENGLISH2_QUESTIONS, duration: 15 * 60, subjects: { "English": "English" }, passMark: null
+  });
+  makeExam({
+    shell: "englishExam3", start: "en3Start", exam: "en3Exam", result: "en3Result",
+    timer: "en3Timer", progressText: "en3ProgressText", progressFill: "en3ProgressFill",
+    qNo: "en3QNo", qSubject: "en3QSubject", qText: "en3QText", options: "en3Options",
+    prev: "en3PrevBtn", clear: "en3ClearBtn", next: "en3NextBtn", submit: "en3SubmitBtn",
+    palette: "en3Palette", score: "en3Score", resultLine: "en3ResultLine",
+    correct: "en3CorrectCount", wrong: "en3WrongCount", blank: "en3BlankCount",
+    timeTaken: "en3TimeTaken", subjectBars: "en3SubjectBars", review: "en3Review",
+    startBtn: "en3StartBtn", retakeBtns: ["en3RetakeBtn", "en3RetakeBtn2"], backBtn: "en3BackBtn",
+    questions: ENGLISH3_QUESTIONS, duration: 15 * 60, subjects: { "English": "English" }, passMark: null
+  });
+  makeExam({
+    shell: "englishExam4", start: "en4Start", exam: "en4Exam", result: "en4Result",
+    timer: "en4Timer", progressText: "en4ProgressText", progressFill: "en4ProgressFill",
+    qNo: "en4QNo", qSubject: "en4QSubject", qText: "en4QText", options: "en4Options",
+    prev: "en4PrevBtn", clear: "en4ClearBtn", next: "en4NextBtn", submit: "en4SubmitBtn",
+    palette: "en4Palette", score: "en4Score", resultLine: "en4ResultLine",
+    correct: "en4CorrectCount", wrong: "en4WrongCount", blank: "en4BlankCount",
+    timeTaken: "en4TimeTaken", subjectBars: "en4SubjectBars", review: "en4Review",
+    startBtn: "en4StartBtn", retakeBtns: ["en4RetakeBtn", "en4RetakeBtn2"], backBtn: "en4BackBtn",
+    questions: ENGLISH4_QUESTIONS, duration: 15 * 60, subjects: { "English": "English" }, passMark: null
+  });
+  makeExam({
+    shell: "englishExam5", start: "en5Start", exam: "en5Exam", result: "en5Result",
+    timer: "en5Timer", progressText: "en5ProgressText", progressFill: "en5ProgressFill",
+    qNo: "en5QNo", qSubject: "en5QSubject", qText: "en5QText", options: "en5Options",
+    prev: "en5PrevBtn", clear: "en5ClearBtn", next: "en5NextBtn", submit: "en5SubmitBtn",
+    palette: "en5Palette", score: "en5Score", resultLine: "en5ResultLine",
+    correct: "en5CorrectCount", wrong: "en5WrongCount", blank: "en5BlankCount",
+    timeTaken: "en5TimeTaken", subjectBars: "en5SubjectBars", review: "en5Review",
+    startBtn: "en5StartBtn", retakeBtns: ["en5RetakeBtn", "en5RetakeBtn2"], backBtn: "en5BackBtn",
+    questions: ENGLISH5_QUESTIONS, duration: 15 * 60, subjects: { "English": "English" }, passMark: null
   });
 
   renderCourses();
