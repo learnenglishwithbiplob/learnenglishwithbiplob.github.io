@@ -374,6 +374,13 @@
 
   footer{margin-top:64px; border-top:1px solid var(--line); padding:30px 0 44px; color:var(--muted); font-size:.94rem}
   footer .wrap{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap}
+  .visitor-counter{
+    flex:1 1 100%; display:flex; align-items:center; gap:12px; flex-wrap:wrap;
+    background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:14px 18px;
+  }
+  .visitor-counter b{color:var(--teal-deep)}
+  .visitor-counter img{display:block; height:26px; width:auto; max-width:100%}
+  .visitor-counter span{font-size:.9rem}
 
   .toast{
     position:fixed; left:50%; bottom:calc(22px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
@@ -2234,6 +2241,11 @@
     <p>মানবণ্টন ও যোগ্যতার তথ্য ২০২৫–২৬ শিক্ষাবর্ষের ভর্তি বিজ্ঞপ্তি অনুযায়ী।
       সূত্র: <a href="https://www.prothomalo.com/education/admission/t9svp9xkom" target="_blank" rel="noopener">প্রথম আলো</a>।
       আবেদনের আগে সর্বশেষ সরকারি বিজ্ঞপ্তি মিলিয়ে নিন।</p>
+    <div class="visitor-counter">
+      <b>মোট ভিজিটর</b>
+      <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Flearnenglishwithbiplob.github.io%2F&amp;label=%E0%A6%AD%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%9F%E0%A6%B0&amp;labelColor=%2307463f&amp;countColor=%230b6e63&amp;style=flat" alt="মোট ভিজিটর সংখ্যা" height="26">
+      <span>ওয়েবসাইটটি মোট কতবার খোলা হয়েছে, এই সংখ্যায় তা দেখা যাবে।</span>
+    </div>
   </div>
 </footer>
 
