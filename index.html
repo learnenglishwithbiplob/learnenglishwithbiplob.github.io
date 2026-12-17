@@ -333,6 +333,24 @@
   .btn-cta small{font-size:.88rem;font-weight:600;opacity:.94}
   .exam-type .exam-cta{margin-top:12px}
   .mt-hidden{display:none!important}
+  .lb-name-wrap{margin:18px 0;max-width:32rem}
+  .lb-name-wrap label{display:block;font-weight:800;margin-bottom:8px}
+  .lb-name-wrap input{width:100%;font:inherit;padding:12px 14px;border-radius:12px;min-height:48px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+  .lb-name-wrap input:focus{outline:2px solid var(--teal);outline-offset:1px;border-color:transparent}
+  .lb-name-help{color:var(--muted);font-size:.9rem;margin:6px 0 0}
+  .lb-name-error{color:var(--coral);font-weight:700;margin:6px 0 0}
+  .lb-box{margin:22px 0;background:var(--surface-2);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .lb-box h4{margin:0 0 4px;font-size:1.15rem}
+  .lb-note{color:var(--muted);font-size:.88rem;margin:0 0 12px}
+  .lb-status{font-weight:700;margin:14px 0 0}
+  .lb-table-wrap{overflow-x:auto}
+  .lb-table{width:100%;border-collapse:collapse;min-width:340px}
+  .lb-table th,.lb-table td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line)}
+  .lb-table th{color:var(--muted);font-size:.9rem}
+  .lb-table tr.lb-me td{background:var(--teal-soft);font-weight:800}
+  .lb-empty,.lb-loading,.lb-fail{color:var(--muted);margin:8px 0}
+  .lb-my-rank{font-weight:800;margin:12px 0 0}
+
   #scienceExam{margin-top:24px}
   #scienceExam2,#scienceExam3,#scienceExam4{margin-top:24px}
   #banglaExam,#banglaExam2,#banglaExam3{margin-top:24px}
@@ -2902,9 +2920,138 @@
 
   var UNION1_QUESTIONS = [{"s":"Bangla","q":"রবীন্দ্রনাথের শেষের কবিতা-","o":["গল্প","উপন্যাস","কবিতা","নাটক"],"a":1,"e":"‘শেষের কবিতা’ (১৯২৯) রবীন্দ্রনাথের একটি উপন্যাস।"},{"s":"Bangla","q":"তারিখ শব্দটি কোন ভাষা থেকে বাংলায় এসেছে?","o":["ফরাসি","আরবি","তুর্কি","পর্তুগিজ"],"a":1,"e":"‘তারিখ’ শব্দটি আরবি ভাষা থেকে বাংলায় এসেছে।"},{"s":"Bangla","q":"রিক্সা কোন ভাষার শব্দ?","o":["গুজরাটি","পাঞ্জাবি","তুর্কি","জাপানি"],"a":3,"e":"জাপানি কিছু শব্দ আজ বাংলা শব্দ হিসেবে পরিচিত।"},{"s":"Bangla","q":"প্রচলিত বিদেশি শব্দের ভাবানুমূলক প্রতিশব্দকে কী বলে?","o":["অপিনিহিতি","পারিভাষিক শব্দ","রূঢ়ি শব্দ","তৎসম শব্দ"],"a":1},{"s":"Bangla","q":"বাংলা ভাষায় যৌগিক স্বরধ্বনির সংখ্যা কয়টি?","o":["১১টি","২৫টি","৪০টি","৫০টি"],"a":1,"e":"বাংলা ভাষায় যৌগিক স্বরধ্বনির সংখ্যা ২৫টি।"},{"s":"Bangla","q":"ব্রহ্মপুত্র শব্দের “হ্ম” যুক্ত বর্ণটি কোন কোন বর্ণের সংযুক্ত রূপ?","o":["ম্ + হ","হ্ + ম","ক্ + য","ষ্ + ণ"],"a":1,"e":"‘ব্রহ্মপুত্র’ শব্দের হ্ম যুক্তবর্ণটি হ্+ম বর্ণদ্বয়ের সংযুক্ত রূপ।"},{"s":"Bangla","q":"পর্তুগিজ ভাষা থেকে কোন শব্দটি বাংলায় গৃহীত হয়েছে?","o":["চেয়ার","টেবিল","শরবত","ইস্পাত"],"a":3,"e":"চেয়ার ও টেবিল ইংরেজি এবং শরবত আরবি শব্দ; ইস্পাত পর্তুগিজ শব্দ।"},{"s":"Bangla","q":"নিচের কোনটি রূপক কর্মধারয় সমাসের উদাহরণ?","o":["মনমরা","মনগড়া","মনমাঝি","পরাণপ্রিয়"],"a":2,"e":"মনমাঝি: মন রূপ মাঝি।"},{"s":"Bangla","q":"বাংলা বর্ণমালায় মাত্রাবিহীন বর্ণের সংখ্যা কয়টি?","o":["এগারটি","নয়টি","দশটি","আটটি"],"a":2,"e":"বাংলা বর্ণমালার ৫০টি বর্ণের মধ্যে মাত্রাহীন বর্ণ ১০টি, অর্ধমাত্রার ৮টি ও পূর্ণমাত্রার ৩২টি।"},{"s":"Bangla","q":"‘বিশ্বজনের হিতকর’ এককথায় কী বলে?","o":["হিতকর","বিশ্বজনহিত","বিশ্বজনীন","বিশ্বজনক"],"a":2,"e":"বিশ্বজনের হিতকর-এর এককথায় হলো: বিশ্বজনীন।"},{"s":"Bangla","q":"‘তামার বিষ’ বাগধারাটির অর্থ কী?","o":["ক্ষণস্থায়ী বস্তু","অর্থের কুপ্রভাব","তীব্রজ্বালা","অসম্ভব বস্তু"],"a":1,"e":"তামার বিষ অর্থ হলো অর্থের কুপ্রভাব।"},{"s":"Bangla","q":"একটি অপূর্ণ বাক্যের শেষে অন্য বাক্যের অবতারণা করতে কী চিহ্ন বসে?","o":["ড্যাস","কোলন","সেমিকোলন","পূর্ণচ্ছেদ"],"a":1,"e":"একটি অপূর্ণ বাক্যের শেষে অন্য বাক্যের অবতারণা করতে কোলন চিহ্ন বসে।"},{"s":"Bangla","q":"‘অন্ধবধূ’ কবিতায় কোন পাখির চেঁচিয়ে সারা হওয়ার কথা উল্লেখ আছে?","o":["কাক","চোখ গেল","কোকিল","শালিক"],"a":1,"e":"‘অন্ধবধূ’ কবিতায় চোখ গেল পাখির চেঁচিয়ে সারা হওয়ার কথা উল্লেখ আছে।"},{"s":"Bangla","q":"“বন্যেরা বনে সুন্দর, শিশুরা মাতৃক্রোড়ে” এটি কী?","o":["প্রবাদ","ডাকের বচন","খনার বচন","ছড়াংশ"],"a":0,"e":"“বন্যেরা বনে সুন্দর, শিশুরা মাতৃক্রোড়ে”- এটি একটি প্রবাদ।"},{"s":"Bangla","q":"কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থের নাম কী?","o":["অগ্নিবীণা","বিষের বাঁশি","ছায়ানট","চক্রবাক"],"a":0,"e":"কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থের নাম অগ্নিবীণা।"},{"s":"Bangla","q":"“প্রবাসের দিনগুলি” গ্রন্থের রচয়িতা কে?","o":["সৈয়দ মুজতবা আলী","সুফিয়া কামাল","জাহানারা ইমাম","মলয় খান"],"a":2,"e":"“প্রবাসের দিনগুলি” গ্রন্থের রচয়িতা জাহানারা ইমাম।"},{"s":"Bangla","q":"‘ভানুসিংহ’ কার ছদ্মনাম?","o":["রবীন্দ্রনাথ ঠাকুর","প্রমথ চৌধুরী","শরৎচন্দ্র","গোলাম মোস্তফা"],"a":0,"e":"রবীন্দ্রনাথ ঠাকুর ভানুসিংহ ছদ্মনামে লিখেছেন।"},{"s":"Bangla","q":"“অন্নদামঙ্গল” কাব্য কোন যুগের কাব্য?","o":["প্রাচীনযুগ","মধ্যযুগ","অন্ধকার যুগ","আধুনিক যুগ"],"a":1,"e":"“অন্নদামঙ্গল” কাব্য মধ্যযুগের কাব্য।"},{"s":"Bangla","q":"অমিত্রাক্ষর ছন্দের প্রবর্তক—","o":["মাইকেল মধুসূদন","বঙ্কিমচন্দ্র","রবীন্দ্রনাথ","বিহারীলাল"],"a":0,"e":"অমিত্রাক্ষর ছন্দের প্রবর্তক মাইকেল মধুসূদন দত্ত।"},{"s":"Bangla","q":"‘বাংলার মাটি, বাংলার জল’ কবিতা কার রচনা?","o":["অতুল প্রসাদ সেন","দ্বিজেন্দ্রলাল রায়","রবীন্দ্রনাথ ঠাকুর","কাজী নজরুল ইসলাম"],"a":2,"e":"রবীন্দ্রনাথ ঠাকুর ১৯০৫ সালে বঙ্গভঙ্গের প্রেক্ষিতে ‘বাংলার মাটি, বাংলার জল’ গানটি রচনা করেন।"},{"s":"English","q":"কোনটি শুদ্ধ বানান?","o":["Commission","Commision","Comission","Comision"],"a":0,"e":"Dictionary অনুযায়ী অপশন ক-এ প্রদত্ত commission বানানটিই সঠিক।"},{"s":"English","q":"A bad workman ______ with his tools.","o":["fights","quarrels","plays","revolts"],"a":1,"e":"এটি একটি প্রবাদ: 'A bad workman quarrels with his tools' অর্থাৎ নাচতে না জানলে উঠান বাঁকা।"},{"s":"English","q":"He is innocent — the charge.","o":["of","with","to","on"],"a":0,"e":"কোনো ব্যাপারে নিরাপরাধ এরূপ বুঝাতে innocent এর পরে preposition of বসে।"},{"s":"English","q":"Deny-শব্দটি Noun —","o":["Denial","Refuse","Deni","Deniable"],"a":0,"e":"Deny এর Noun denial।"},{"s":"English","q":"He has no control —? — himself.","o":["on","in","at","over"],"a":3,"e":"কোনো কিছুর উপর নিয়ন্ত্রণ বোঝাতে control over এরূপ বোঝাচ্ছে।"},{"s":"English","q":"Null and void এর বাংলা কোনটি?","o":["বাতিল","সঠিক","অবশ্যই","পরিশেষে"],"a":0},{"s":"English","q":"Synonyms of 'cross-examine':","o":["intervene","interview","interrogate","interrupt"],"a":2,"e":"'cross-examine' মানে জেরা করা; 'interrogate' মানেও পুঙ্খানুপুঙ্খভাবে প্রশ্ন করা।"},{"s":"English","q":"Passive form of \"Who has done the work?\" is-","o":["Whom has done the work by?","Who has been done the work?","By whom has been done the work?","By whom has the work been done?"],"a":3,"e":"Present perfect-এর 'Who' যুক্ত প্রশ্নের passive: By whom + has + subject + been + verb-এর past participle।"},{"s":"English","q":"কোনটি শুদ্ধ বানান?","o":["Posesion","Possession","Posession","Possesion"],"a":1,"e":"Dictionary অনুযায়ী Possession বানানটি সঠিক, যার অর্থ স্বত্ব বা অধিকার।"},{"s":"English","q":"কোনটি Verb?","o":["Cloth","Blood","Food","Feed"],"a":3,"e":"Cloth, Blood, Food এগুলো Noun; Feed একটি Verb।"},{"s":"English","q":"\"May Allah help you\"-what kind of sentence?","o":["Assertive","Imperative","Optative","Exclamatory"],"a":2},{"s":"English","q":"He ______ to see us if he had been able to.","o":["would come","would have come","may have come","may come"],"a":1,"e":"If-অংশে past perfect (had been) থাকলে অন্য অংশে would have + verb-এর past participle বসে।"},{"s":"English","q":"Homely শব্দটি কোন Parts of speech?","o":["Noun","Adjective","Verb","Adverb"],"a":1},{"s":"English","q":"Thief এর plural কোনটি?","o":["Thiefes","Thieves","thiefs","thives"],"a":1},{"s":"English","q":"You had better-","o":["stayed","stay","staying","to stay"],"a":1,"e":"'had better'-এর পরে verb-এর base form বসে, তাই 'stay' সঠিক।"},{"s":"English","q":"Climate হলো—","o":["আবহাওয়া","পরিবেশ","জলবায়ু","ঋতু"],"a":2},{"s":"English","q":"কোনটি স্ত্রীবাচক শব্দ?","o":["Moon","Queen","Boy","None of these"],"a":1},{"s":"English","q":"Beautiful শব্দটি কোন Parts of speech?","o":["Noun","Adjective","Verb","Adverb"],"a":1},{"s":"English","q":"Parts of speech কয় প্রকার?","o":["৫","৬","৭","৮"],"a":3},{"s":"English","q":"Truth শব্দটির adjective হবে—","o":["Truly","True","Truism","None of them"],"a":1},{"s":"General Knowledge","q":"বঙ্গভঙ্গ রদ হয় কোন সালে?","o":["১৯০৫","১৯১৬","১৯২৩","১৯১১"],"a":3,"e":"বঙ্গভঙ্গ রদ হয় ১৯১১ সালে।"},{"s":"General Knowledge","q":"বঙ্গবন্ধুর জন্মদিন কত তারিখ?","o":["১৭ জানুয়ারি","১৭ মার্চ","১৭ মে","১৭ আগস্ট"],"a":1,"e":"বঙ্গবন্ধু শেখ মুজিবুর রহমানের জন্মদিন ১৭ মার্চ (১৯২০)।"},{"s":"General Knowledge","q":"স্বাধীনতা যুদ্ধের মহিলা বীর প্রতীক কয়জন?","o":["২ জন","৩ জন","৪ জন","৫ জন"],"a":0,"e":"২ জন: ক্যাপ্টেন ডা. সেতারা বেগম (২নং সেক্টর) ও তারামন বিবি (১১নং সেক্টর)।"},{"s":"General Knowledge","q":"বাংলাদেশের সর্বদক্ষিণের দ্বীপ কোনটি?","o":["পূর্বশী","নিউমুর","সেন্টমার্টিন","হাতিয়া"],"a":2,"e":"অপশন অনুযায়ী সেন্টমার্টিন; মূলত সেন্টমার্টিন সংলগ্ন ছেড়াদ্বীপ সর্বদক্ষিণের দ্বীপ/ভূখণ্ড।"},{"s":"General Knowledge","q":"বাংলাদেশের সর্বোচ্চ শৃঙ্গের নাম কী?","o":["সীতাকুন্ড","কেওক্রাডং","চন্দ্রনাথ","তাজিংডং"],"a":3,"e":"তাজিংডং বা বিজয়, বান্দরবান জেলার রুমা উপজেলায়।"},{"s":"General Knowledge","q":"বাংলাদেশে বেশি রেশম হয় কোন স্থানে?","o":["রাজশাহী","রংপুর","ভোলা","রাঙামাটি"],"a":0,"e":"বেশি রেশম উৎপাদন হয় রাজশাহী অঞ্চলে।"},{"s":"General Knowledge","q":"বাংলাদেশের পার্লামেন্টের প্রতীক কী?","o":["পদ্মফুল","দোয়েল","শাপলা","বাঘ"],"a":2,"e":"পার্লামেন্টের প্রতীক শাপলা, যা জাতীয় ফুলও।"},{"s":"General Knowledge","q":"হাইতির রাজধানী—","o":["কেপটাউন","পোর্ট অব প্রিন্স","পোর্ট অব স্পেন","হারারে"],"a":1,"e":"হাইতির রাজধানী পোর্ট অব প্রিন্স।"},{"s":"General Knowledge","q":"সুইডেনের মুদ্রার নাম কী?","o":["পাউন্ড","ডলার","ক্রোনা","পেসো"],"a":2,"e":"সুইডেনের মুদ্রা ক্রোনা।"},{"s":"General Knowledge","q":"পৃথিবীর দীর্ঘতম নদী কোনটি?","o":["আমাজান","ভলগা","নীলনদ","দানিয়ুব"],"a":2,"e":"পৃথিবীর দীর্ঘতম নদী নীলনদ; আমাজান প্রশস্ততম নদী।"},{"s":"General Knowledge","q":"প্রথম বিশ্বযুদ্ধ আরম্ভ হয় কোন সালে?","o":["১৯১৪","১৯১৫","১৯৩৯","১৯৪১"],"a":0,"e":"প্রথম বিশ্বযুদ্ধ আরম্ভ হয় ১৯১৪ সালের ২৮ জুলাই; স্থায়িত্ব ১৯১৪–১৯১৮।"},{"s":"General Knowledge","q":"টি-২০ বিশ্বকাপ ২০১৬ এর চ্যাম্পিয়ন দেশ কোনটি?","o":["ভারত","নিউজিল্যান্ড","ওয়েস্ট ইন্ডিজ","পাকিস্তান"],"a":2,"e":"ভারতে অনুষ্ঠিত টি-২০ বিশ্বকাপ ২০১৬-এর চ্যাম্পিয়ন ওয়েস্ট ইন্ডিজ; রানার্সআপ ইংল্যান্ড।"},{"s":"General Knowledge","q":"আন্তর্জাতিক প্রতিবন্ধী দিবস কোনটি?","o":["৭ জানুয়ারি","২০ ফেব্রুয়ারি","৬ জুলাই","৩ ডিসেম্বর"],"a":3,"e":"প্রতি বছরের ৩ ডিসেম্বর আন্তর্জাতিক প্রতিবন্ধী দিবস পালিত হয়।"},{"s":"General Knowledge","q":"ইউনেস্কো সুন্দরবনকে বিশ্বঐতিহ্য হিসেবে স্বীকৃতি দেয়-","o":["৭ জানুয়ারি ১৯৯৫","২ নভেম্বর ১৯৯৬","২৮ অক্টোবর ১৯৯৭","৬ ডিসেম্বর ১৯৯৭"],"a":3,"e":"ইউনেস্কো ১৯৯৭ সালের ৬ ডিসেম্বর সুন্দরবনকে ৭৯৮তম বিশ্ব ঐতিহ্য হিসেবে ঘোষণা করে।"},{"s":"General Knowledge","q":"শহীদ বুদ্ধিজীবী দিবস কোনটি?","o":["১৬ ডিসেম্বর","১২ ডিসেম্বর","১৪ ডিসেম্বর","১৪ নভেম্বর"],"a":2,"e":"শহীদ বুদ্ধিজীবী দিবস ১৪ ডিসেম্বর।"},{"s":"Math","q":"বার্ষিক ৫% হারে ৭৫০ টাকার ৪ বছরের মুনাফা কত?","o":["২০০ টাকা","১৫০ টাকা","২৫০ টাকা","৩০০ টাকা"],"a":1,"e":"I = pnr = ৭৫০ × ৪ × ৫/১০০ = ১৫০ টাকা।"},{"s":"Math","q":"করিম ও রহিম এর বেতনের অনুপাত ৭ : ৫; করিমের বেতন রহিমের বেতন অপেক্ষা ৪০০ টাকা বেশি। রহিমের বেতন কত?","o":["৯০০ টাকা","১০০০ টাকা","১১০০ টাকা","১৬০০ টাকা"],"a":1,"e":"বেতন ৭x ও ৫x ধরলে ৭x−৫x=৪০০, x=২০০; রহিমের বেতন ৫×২০০=১০০০ টাকা।"},{"s":"Math","q":"৪০ থেকে ১০০ পর্যন্ত বৃহত্তম ও ক্ষুদ্রতম মৌলিক সংখ্যার অন্তর কত?","o":["৫৯","৫৬","৬০","৭০"],"a":1,"e":"বৃহত্তম মৌলিক ৯৭ ও ক্ষুদ্রতম ৪১; অন্তর ৯৭−৪১=৫৬।"},{"s":"Math","q":"শতকরা বার্ষিক কত হার সুদে ১ বছরের সুদ আসলের ১/৫ অংশ হবে?","o":["১০%","১৫%","২০%","২৫%"],"a":2,"e":"I=pnr থেকে (১/৫)p = p×১×r, r=১/৫=২০%।"},{"s":"Math","q":"কোন সংখ্যার ১/২ অংশের সাথে ৬ যোগ করলে সংখ্যাটির ২/৩ অংশ হবে। সংখ্যাটি কত?","o":["৫৩","৬৩","৩৬","৩৫"],"a":2,"e":"x/২+৬=২x/৩ থেকে x/৬=৬, x=৩৬।"},{"s":"Math","q":"x-2y=8, 3x-2y=4 সমীকরণ জোটে x এর মান কত?","o":["-5","-2","2","5"],"a":1,"e":"বিয়োগ করে −2x=4, সুতরাং x=−2।"},{"s":"Math","q":"১+২+৩+৪+....................+৯৯ = কত?","o":["৪৬৫০","৪৭৫০","৪৮৫০","৪৯৫০"],"a":3,"e":"সমষ্টি = n(n+1)/২ = ৯৯×১০০/২ = ৪৯৫০।"},{"s":"Math","q":"x − 4 = (x − 4)/x সমীকরণে সমাধান—","o":["x=1","x=4","x=1, x=4","কোনোটিই নয়"],"a":2,"e":"সমাধান করে (x−1)(x−4)=0, সুতরাং x=1 অথবা x=4।"},{"s":"Math","q":"৯০ কোন সংখ্যার শতকরা ৭৫?","o":["১১০","৮০","১০০","১২০"],"a":3,"e":"ধরি, সংখ্যাটি x। x-এর ৭৫% = ৯০, অর্থাৎ (৭৫/১০০)x = ৯০। সুতরাং x = ৯০ × ১০০/৭৫ = ১২০।"},{"s":"Math","q":"একটি গাড়ির চাকা প্রতি মিনিটে ৯০ বার ঘোরে। এক সেকেন্ডে চাকাটি কত ডিগ্রি ঘোরে?","o":["৫৪০°","১৮০°","২৭০°","৩৬০°"],"a":0,"e":"প্রতি সেকেন্ডে চাকাটি ঘোরে ৯০/৬০ = ১.৫ বার। একবার ঘুরলে ৩৬০°, তাই ১.৫ বার ঘুরলে ১.৫ × ৩৬০° = ৫৪০°।"},{"s":"Math","q":"যে কোণের ডিগ্রির পরিমাপ ৯০° তাকে কী বলে?","o":["সমকোণ","স্থূলকোণ","সরলকোণ","সূক্ষ্মকোণ"],"a":0,"e":"৯০°-এর সমান কোণকে সমকোণ বলে।"},{"s":"Math","q":"x + 2y = 4 এবং xy = 2 হয়, তবে x = কত?","o":["0","12","1","2"],"a":3,"e":"xy = 2 থেকে y = 2/x। প্রথম সমীকরণে বসালে x + 4/x = 4, অর্থাৎ x² − 4x + 4 = 0 বা (x − 2)² = 0। সুতরাং x = 2।"},{"s":"Math","q":"দুইটি সংখ্যার অনুপাত ৫ঃ৬ এবং তাদের গ.সা.গু ৮ হলে, তাদের ল.সা.গু কত?","o":["২১০","২২০","২৪৮","২৪০"],"a":3,"e":"সংখ্যা দুইটি ৫ × ৮ = ৪০ এবং ৬ × ৮ = ৪৮। ৪০ ও ৪৮-এর ল.সা.গু = ২৪০।"},{"s":"Math","q":"একটি সংখ্যা ৭৪২ হতে যত বড় ৮৩০ হতে তত ছোট, সংখ্যাটি কত?","o":["৭৮০","৭৮২","৭৯০","৭৮৬"],"a":3,"e":"x−৭৪২=৮৩০−x থেকে ২x=১৫৭২, x=৭৮৬।"},{"s":"Math","q":"মুনাফা ১২% থেকে হ্রাস পেয়ে ৮% হলে কত টাকার বার্ষিক মুনাফা ৫০০ টাকা হ্রাস পাবে?","o":["১৫০০০","১২৫০০","১২০০০","১৩৫০০"],"a":1,"e":"মুনাফার হার কমেছে ১২% − ৮% = ৪%। মূলধনের ৪% = ৫০০ টাকা, তাই মূলধন = ৫০০ × ১০০/৪ = ১২,৫০০ টাকা।"}];
 
+
+  /* ===== Leaderboard (Firebase Firestore, practice leaderboard) ===== */
+  var LB_FIREBASE_CONFIG = {
+    apiKey: "AIzaSyCWflPfuxe7cuY1at2zZJh5zK3KMvN0diI",
+    authDomain: "learn-english-with-biplob.firebaseapp.com",
+    projectId: "learn-english-with-biplob",
+    storageBucket: "learn-english-with-biplob.firebasestorage.app",
+    messagingSenderId: "553521333408",
+    appId: "1:553521333408:web:381586a559897083d9f5c5"
+  };
+  var lbDbPromise = null;
+  function lbDb(){
+    if (!lbDbPromise){
+      lbDbPromise = Promise.all([
+        import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"),
+        import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js")
+      ]).then(function(mods){
+        var app = mods[0].initializeApp(LB_FIREBASE_CONFIG);
+        return { fs: mods[1], db: mods[1].getFirestore(app) };
+      }).catch(function(err){ lbDbPromise = null; throw err; });
+    }
+    return lbDbPromise;
+  }
+  function lbCreatedMs(v){
+    if (!v) return 0;
+    if (typeof v.toMillis === "function") return v.toMillis();
+    if (typeof v.seconds === "number") return v.seconds * 1000;
+    return 0;
+  }
+  function lbSort(rows){
+    return rows.slice().sort(function(a, b){
+      if (b.score !== a.score) return b.score - a.score;
+      if (a.timeTakenSec !== b.timeTakenSec) return a.timeTakenSec - b.timeTakenSec;
+      return lbCreatedMs(a.createdAt) - lbCreatedMs(b.createdAt);
+    });
+  }
+  function lbFmtTime(sec){
+    sec = Math.max(0, Math.round(Number(sec) || 0));
+    var m = Math.floor(sec / 60), s2 = sec % 60;
+    function pad(x){ return (x < 10 ? "0" : "") + x; }
+    return bn(pad(m) + ":" + pad(s2));
+  }
+  function lbSaveResult(data){
+    return lbDb().then(function(ctx){
+      var doc = {
+        name: data.name, examId: data.examId, examTitle: data.examTitle,
+        score: data.score, total: data.total, correct: data.correct,
+        timeTakenSec: data.timeTakenSec, createdAt: ctx.fs.serverTimestamp()
+      };
+      return ctx.fs.addDoc(ctx.fs.collection(ctx.db, "results"), doc);
+    }).then(function(ref){ return ref.id; });
+  }
+  function lbLoad(examId, box, highlightId){
+    box.innerHTML = "";
+    var loading = document.createElement("p");
+    loading.className = "lb-loading";
+    loading.textContent = "লিডারবোর্ড লোড হচ্ছে…";
+    box.appendChild(loading);
+    return lbDb().then(function(ctx){
+      var q = ctx.fs.query(
+        ctx.fs.collection(ctx.db, "results"),
+        ctx.fs.where("examId", "==", examId),
+        ctx.fs.limit(200)
+      );
+      return ctx.fs.getDocs(q);
+    }).then(function(snap){
+      var rows = [];
+      snap.forEach(function(d){
+        var v = d.data() || {};
+        rows.push({ id: d.id, name: String(v.name || ""), score: Number(v.score) || 0,
+          total: Number(v.total) || 0, timeTakenSec: Number(v.timeTakenSec) || 0,
+          createdAt: v.createdAt });
+      });
+      rows = lbSort(rows);
+      box.innerHTML = "";
+      if (!rows.length){
+        var empty = document.createElement("p");
+        empty.className = "lb-empty";
+        empty.textContent = "এখনো কেউ এই পরীক্ষা দেয়নি, তুমিই প্রথম হও!";
+        box.appendChild(empty);
+        return rows;
+      }
+      var wrap = document.createElement("div");
+      wrap.className = "lb-table-wrap";
+      var table = document.createElement("table");
+      table.className = "lb-table";
+      var thead = document.createElement("thead");
+      var htr = document.createElement("tr");
+      ["অবস্থান", "নাম", "নম্বর", "সময়"].forEach(function(h){
+        var th = document.createElement("th"); th.textContent = h; htr.appendChild(th);
+      });
+      thead.appendChild(htr); table.appendChild(thead);
+      var tbody = document.createElement("tbody");
+      rows.slice(0, 20).forEach(function(r, i){
+        var tr = document.createElement("tr");
+        if (highlightId && r.id === highlightId) tr.className = "lb-me";
+        [bn(i + 1), r.name, bn(r.score) + " / " + bn(r.total), lbFmtTime(r.timeTakenSec)]
+          .forEach(function(val){
+            var td = document.createElement("td"); td.textContent = val; tr.appendChild(td);
+          });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody); wrap.appendChild(table); box.appendChild(wrap);
+      if (highlightId){
+        var myIdx = -1;
+        rows.forEach(function(r, i){ if (r.id === highlightId) myIdx = i; });
+        if (myIdx >= 20){
+          var note = document.createElement("p");
+          note.className = "lb-my-rank";
+          note.textContent = "তোমার অবস্থান: " + bn(myIdx + 1) + " নম্বর";
+          box.appendChild(note);
+        } else if (myIdx >= 0){
+          var note2 = document.createElement("p");
+          note2.className = "lb-my-rank";
+          note2.textContent = "তুমি এখন " + bn(myIdx + 1) + " নম্বর অবস্থানে আছো।";
+          box.appendChild(note2);
+        }
+      }
+      return rows;
+    }).catch(function(){
+      box.innerHTML = "";
+      var fail = document.createElement("p");
+      fail.className = "lb-fail";
+      fail.textContent = "দুঃখিত, এখন লিডারবোর্ড লোড করা যাচ্ছে না। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করো।";
+      box.appendChild(fail);
+      return null;
+    });
+  }
+
   function makeExam(cfg){
     var st = { answers: [], current: 0, startedAt: 0, timerId: null, elapsed: 0,
-               filter: "all", finished: true, modal: null };
+               filter: "all", finished: true, modal: null, name: "", saved: false, savedId: null };
     function el(id){ return document.getElementById(id); }
     function fmtTime(sec){
       var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
@@ -2933,6 +3080,18 @@
       el(cfg.timer).classList.toggle("low", left <= 300);
     }
     function startExam(){
+      var nameInput = el(cfg.shell + "LbName");
+      var entered = nameInput ? nameInput.value.trim().slice(0, 40) : st.name;
+      if (!entered){
+        show(cfg.start);
+        var err = el(cfg.shell + "LbNameError");
+        if (err) err.hidden = false;
+        if (nameInput) nameInput.focus();
+        return;
+      }
+      st.name = entered;
+      st.saved = false; st.savedId = null;
+      try { localStorage.setItem("lebStudentName", entered); } catch (e) {}
       st.answers = cfg.questions.map(function(){ return null; });
       st.current = 0; st.elapsed = 0; st.finished = false; st.startedAt = Date.now();
       clearInterval(st.timerId);
@@ -3069,6 +3228,29 @@
       renderReview();
       show(cfg.result);
       el(cfg.shell).scrollIntoView({ behavior: "smooth", block: "start" });
+      saveToLeaderboard(correct);
+    }
+    function saveToLeaderboard(correct){
+      if (st.saved) return;
+      st.saved = true;
+      var status = el(cfg.shell + "LbSaveStatus");
+      var box = el(cfg.shell + "LbResultList");
+      var titleEl = el(cfg.start).querySelector("h3");
+      var data = {
+        name: st.name, examId: cfg.shell,
+        examTitle: titleEl ? titleEl.textContent.trim() : cfg.shell,
+        score: correct, total: cfg.questions.length, correct: correct,
+        timeTakenSec: st.elapsed
+      };
+      if (status) status.textContent = "তোমার ফলাফল লিডারবোর্ডে জমা হচ্ছে…";
+      lbSaveResult(data).then(function(id){
+        st.savedId = id;
+        if (status) status.textContent = "তোমার ফলাফল লিডারবোর্ডে জমা হয়েছে।";
+        if (box) lbLoad(cfg.shell, box, id);
+      }).catch(function(){
+        if (status) status.textContent = "দুঃখিত, ফলাফল লিডারবোর্ডে জমা করা যায়নি। তোমার ফলাফল ও রিভিউ উপরে ঠিকই আছে।";
+        if (box) lbLoad(cfg.shell, box, null);
+      });
     }
     function renderReview(){
       var box = el(cfg.review);
@@ -3149,6 +3331,66 @@
         renderReview();
       });
     });
+    /* Leaderboard UI: name input on start screen, leaderboard on start + result */
+    (function initLeaderboard(){
+      var startBtn = el(cfg.startBtn);
+      var wrap = document.createElement("div");
+      wrap.className = "lb-name-wrap";
+      var label = document.createElement("label");
+      label.setAttribute("for", cfg.shell + "LbName");
+      label.textContent = "তোমার নাম লেখো";
+      var input = document.createElement("input");
+      input.type = "text"; input.id = cfg.shell + "LbName";
+      input.maxLength = 40; input.autocomplete = "name";
+      input.placeholder = "যেমন: রাহিম উদ্দিন";
+      try { input.value = localStorage.getItem("lebStudentName") || ""; } catch (e) {}
+      var help = document.createElement("p");
+      help.className = "lb-name-help";
+      help.textContent = "পরীক্ষা শেষে লিডারবোর্ডে এই নামটাই দেখাবে।";
+      var err = document.createElement("p");
+      err.className = "lb-name-error"; err.id = cfg.shell + "LbNameError"; err.hidden = true;
+      err.textContent = "পরীক্ষা শুরু করতে আগে তোমার নাম লেখো।";
+      input.addEventListener("input", function(){ err.hidden = true; });
+      input.addEventListener("keydown", function(e){
+        if (e.key === "Enter"){ e.preventDefault(); startBtn.click(); }
+      });
+      wrap.appendChild(label); wrap.appendChild(input);
+      wrap.appendChild(help); wrap.appendChild(err);
+      startBtn.parentNode.insertBefore(wrap, startBtn);
+
+      function makeLbBox(listId, withButton){
+        var box = document.createElement("div");
+        box.className = "lb-box";
+        var h = document.createElement("h4");
+        h.textContent = "লিডারবোর্ড";
+        var note = document.createElement("p");
+        note.className = "lb-note";
+        note.textContent = "অনুশীলনী লিডারবোর্ড — বেশি নম্বর আগে, নম্বর সমান হলে কম সময়ে শেষ করা আগে।";
+        var list = document.createElement("div");
+        list.id = listId;
+        box.appendChild(h); box.appendChild(note);
+        if (withButton){
+          var btn = document.createElement("button");
+          btn.type = "button"; btn.className = "btn btn-ghost";
+          btn.textContent = "লিডারবোর্ড দেখুন";
+          btn.addEventListener("click", function(){
+            btn.disabled = true;
+            lbLoad(cfg.shell, list, st.savedId).then(function(){ btn.disabled = false; });
+          });
+          box.appendChild(btn);
+        }
+        box.appendChild(list);
+        return box;
+      }
+      el(cfg.start).appendChild(makeLbBox(cfg.shell + "LbStartList", true));
+
+      var status = document.createElement("p");
+      status.className = "lb-status"; status.id = cfg.shell + "LbSaveStatus";
+      var resultBox = makeLbBox(cfg.shell + "LbResultList", false);
+      var bars = el(cfg.subjectBars);
+      bars.parentNode.insertBefore(status, bars.nextSibling);
+      bars.parentNode.insertBefore(resultBox, status.nextSibling);
+    })();
     el(cfg.timer).textContent = "বাকি সময়: " + fmtTime(cfg.duration);
   }
 
