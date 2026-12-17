@@ -97,6 +97,7 @@
     font-size:.8rem; font-weight:700; padding:3px 11px; border-radius:999px; white-space:nowrap;
   }
   @media (prefers-color-scheme: dark){ .live-badge{color:#06231f} }
+  h2 .live-badge{white-space:normal; line-height:1.5}
   .offerings{display:flex; gap:9px; flex-wrap:wrap; margin-top:20px}
   .offering{
     display:inline-flex; align-items:center; gap:7px; background:var(--surface);
@@ -290,6 +291,7 @@
   .mt-hidden{display:none!important}
   #scienceExam{margin-top:24px}
   #scienceExam2,#scienceExam3,#scienceExam4{margin-top:24px}
+  #banglaExam,#banglaExam2,#banglaExam3{margin-top:24px}
   .sci-nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:24px;font-weight:700;color:var(--teal-deep)}
   .sci-nav a{background:var(--surface);border:1.5px solid var(--line);color:var(--teal-deep);text-decoration:none;font-weight:700;font-size:.95rem;padding:9px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
   .sci-nav a:hover{border-color:var(--teal);background:var(--teal-soft)}
@@ -436,7 +438,7 @@
             নার্সিং ভর্তি, <strong>SSC ও HSC</strong> বোর্ড পরীক্ষা, বিশ্ববিদ্যালয় ভর্তি এবং সরকারি জব প্রস্তুতি —
             সব ক্যাটাগরির জন্যই এখানে বিষয় ও অধ্যায়ভিত্তিক পরীক্ষা, পূর্ণাঙ্গ মডেল টেস্ট,
             PDF নোট, ক্লাস আর দরকারি পোস্ট সাজানো হচ্ছে।
-            Diploma in Nursing-এর Model Test 1 এবং বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এখনই দেওয়া যাচ্ছে; বাকি ক্যাটাগরিগুলো ধাপে ধাপে যোগ হবে।
+            Diploma in Nursing-এর Model Test 1, বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এবং বাংলা বিষয়ের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এখনই দেওয়া যাচ্ছে; বাকি ক্যাটাগরিগুলো ধাপে ধাপে যোগ হবে।
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#categories">সব ক্যাটাগরি দেখুন</a>
@@ -507,7 +509,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>বিষয়ভিত্তিক প্রস্তুতি</h2>
-        <p>প্রতিটি বিষয়ের জন্য বিষয়ভিত্তিক পরীক্ষা ও PDF নোটের আলাদা জায়গা রাখা হয়েছে। Diploma in Nursing-এর বিজ্ঞান বিষয়ে চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এখনই দেওয়া যাচ্ছে; বাকি বিষয়ের প্রশ্ন ও নোট ধাপে ধাপে যোগ করা হবে।</p>
+        <p>প্রতিটি বিষয়ের জন্য বিষয়ভিত্তিক পরীক্ষা ও PDF নোটের আলাদা জায়গা রাখা হয়েছে। Diploma in Nursing-এর বিজ্ঞান বিষয়ে চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এবং বাংলা বিষয়ে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এখনই দেওয়া যাচ্ছে; বাকি বিষয়ের প্রশ্ন ও নোট ধাপে ধাপে যোগ করা হবে।</p>
       </div>
       <div class="selected-line">
         <span>নির্বাচিত কোর্স:</span> <b id="selectedCourseName">—</b>
@@ -891,6 +893,290 @@
           </div>
         </div>
       </div>
+
+      <nav class="sci-nav" id="banglaNav" aria-label="বাংলা মডেল টেস্টসমূহ">
+        <span>বাংলা মডেল টেস্ট:</span>
+        <a href="#banglaExam">মডেল টেস্ট ১</a>
+        <a href="#banglaExam2">মডেল টেস্ট ২</a>
+        <a href="#banglaExam3">মডেল টেস্ট ৩</a>
+        <span class="sci-nav-note">প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</span>
+      </nav>
+
+      <div class="mt-shell" id="banglaExam">
+        <!-- bangla test 1 start screen -->
+        <div id="bgStart">
+          <span class="mt-kicker">Diploma in Nursing · বাংলা · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>বাংলা মডেল টেস্ট ১ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় বাংলায় <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>বাংলা</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর দেখানো হবে না; জমা দিলেই ফলাফল ও উত্তরসহ রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>বাংলা প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="bgStartBtn">বাংলা মডেল টেস্ট ১ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- bangla test 1 exam screen -->
+        <div id="bgExam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>বাংলা মডেল টেস্ট ১ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="bgTimer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="bgProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="bgProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="bgQNo"></span><span class="q-subject" id="bgQSubject"></span></div>
+              <p class="q-text" id="bgQText"></p>
+              <div class="opt-list" id="bgOptions" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="bgPrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="bgClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="bgNextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="bgSubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="bgPalette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- bangla test 1 result screen -->
+        <div id="bgResult" class="mt-hidden">
+          <span class="mt-kicker">বাংলা মডেল টেস্ট ১ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="bgScore"></div>
+            <p id="bgResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="bgCorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="bgWrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="bgBlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="bgTimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="bgSubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="bgRetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="bgBackBtn">বাংলা মডেল টেস্ট ১-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর ও সঠিক উত্তর</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="bgReview"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="bgRetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-shell" id="banglaExam2">
+        <!-- bangla test 2 start screen -->
+        <div id="bg2Start">
+          <span class="mt-kicker">Diploma in Nursing · বাংলা · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>বাংলা মডেল টেস্ট ২ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় বাংলায় <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>বাংলা</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর দেখানো হবে না; জমা দিলেই ফলাফল ও উত্তরসহ রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>বাংলা প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="bg2StartBtn">বাংলা মডেল টেস্ট ২ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- bangla test 2 exam screen -->
+        <div id="bg2Exam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>বাংলা মডেল টেস্ট ২ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="bg2Timer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="bg2ProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="bg2ProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="bg2QNo"></span><span class="q-subject" id="bg2QSubject"></span></div>
+              <p class="q-text" id="bg2QText"></p>
+              <div class="opt-list" id="bg2Options" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="bg2PrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="bg2ClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="bg2NextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="bg2SubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="bg2Palette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- bangla test 2 result screen -->
+        <div id="bg2Result" class="mt-hidden">
+          <span class="mt-kicker">বাংলা মডেল টেস্ট ২ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="bg2Score"></div>
+            <p id="bg2ResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="bg2CorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="bg2WrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="bg2BlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="bg2TimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="bg2SubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="bg2RetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="bg2BackBtn">বাংলা মডেল টেস্ট ২-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর ও সঠিক উত্তর</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="bg2Review"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="bg2RetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-shell" id="banglaExam3">
+        <!-- bangla test 3 start screen -->
+        <div id="bg3Start">
+          <span class="mt-kicker">Diploma in Nursing · বাংলা · বিষয়ভিত্তিক পরীক্ষা</span>
+          <h3>বাংলা মডেল টেস্ট ৩ — ২০ প্রশ্ন</h3>
+          <p class="mt-sub">ভর্তি পরীক্ষায় বাংলায় <strong>২০ নম্বর</strong> থাকে, তাই শুধু <strong>বাংলা</strong> বিষয়ের <strong>২০টি MCQ</strong>, সময় <strong>১৫ মিনিট</strong>। অনুশীলনের জন্য সাজানো এই পরীক্ষায় উত্তর দেওয়ার সময় সঠিক উত্তর দেখানো হবে না; জমা দিলেই ফলাফল ও উত্তরসহ রিভিউ পাবেন।</p>
+          <div class="mt-dist three" aria-label="পরীক্ষার বিবরণ">
+            <div><b>২০</b><span>বাংলা প্রশ্ন (MCQ)</span></div>
+            <div><b>১৫</b><span>মিনিট সময়</span></div>
+            <div><b>২০</b><span>মোট নম্বর</span></div>
+          </div>
+          <ul class="mt-rules">
+            <li>প্রতিটি প্রশ্নে <b>৪টি অপশন (ক, খ, গ, ঘ)</b> — একটি করে উত্তর বেছে নিন, পরে বদলাতেও পারবেন।</li>
+            <li>আগের/পরের প্রশ্নে যাওয়া যাবে, আর <b>প্রশ্নের নম্বরের তালিকা</b> থেকে যেকোনো প্রশ্নে সরাসরি যাওয়া যাবে।</li>
+            <li>পরীক্ষা চলাকালে <b>১৫ মিনিটের countdown</b> চলবে; সময় শেষ হলে পরীক্ষা <b>নিজে থেকে জমা</b> হয়ে ফলাফল দেখা যাবে।</li>
+            <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
+            <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
+          </ul>
+          <button type="button" class="btn btn-primary" id="bg3StartBtn">বাংলা মডেল টেস্ট ৩ শুরু করুন (Start Exam)</button>
+        </div>
+
+        <!-- bangla test 3 exam screen -->
+        <div id="bg3Exam" class="mt-hidden">
+          <div class="exam-top">
+            <h3>বাংলা মডেল টেস্ট ৩ — ২০ প্রশ্ন</h3>
+            <span class="exam-timer" id="bg3Timer" aria-label="বাকি সময়">বাকি সময়: ১৫:০০</span>
+            <div class="exam-progress">
+              <span id="bg3ProgressText">উত্তর দেওয়া হয়েছে ০ / ২০</span>
+              <span class="bar-track"><span class="bar-fill" id="bg3ProgressFill" style="display:block;width:0%"></span></span>
+            </div>
+          </div>
+          <div class="exam-layout">
+            <div>
+              <div class="q-meta"><span class="q-no" id="bg3QNo"></span><span class="q-subject" id="bg3QSubject"></span></div>
+              <p class="q-text" id="bg3QText"></p>
+              <div class="opt-list" id="bg3Options" role="group" aria-label="উত্তরের অপশন"></div>
+              <div class="exam-nav">
+                <button type="button" class="btn btn-ghost" id="bg3PrevBtn">← আগের প্রশ্ন</button>
+                <button type="button" class="btn btn-ghost" id="bg3ClearBtn">উত্তর মুছুন</button>
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-primary" id="bg3NextBtn">পরের প্রশ্ন →</button>
+              </div>
+              <div class="exam-nav">
+                <span class="spacer"></span>
+                <button type="button" class="btn btn-danger" id="bg3SubmitBtn">পরীক্ষা জমা দিন (Submit)</button>
+              </div>
+            </div>
+            <aside class="palette-box" aria-label="প্রশ্নের নম্বরের তালিকা">
+              <h4>প্রশ্নের তালিকা</h4>
+              <div class="palette-legend">
+                <span><i class="done"></i>উত্তর দেওয়া</span>
+                <span><i></i>বাকি</span>
+                <span><i class="now"></i>বর্তমান</span>
+              </div>
+              <div class="palette" id="bg3Palette"></div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- bangla test 3 result screen -->
+        <div id="bg3Result" class="mt-hidden">
+          <span class="mt-kicker">বাংলা মডেল টেস্ট ৩ · ফলাফল</span>
+          <div class="result-hero">
+            <div class="result-score" id="bg3Score"></div>
+            <p id="bg3ResultLine"></p>
+          </div>
+          <div class="result-stats">
+            <div class="ok"><b id="bg3CorrectCount"></b><span>সঠিক উত্তর</span></div>
+            <div class="bad"><b id="bg3WrongCount"></b><span>ভুল উত্তর</span></div>
+            <div class="blank"><b id="bg3BlankCount"></b><span>উত্তর দেওয়া হয়নি</span></div>
+            <div><b id="bg3TimeTaken"></b><span>মোট সময়</span></div>
+          </div>
+          <h4 class="mt-h">বিষয়ভিত্তিক ফলাফল</h4>
+          <div id="bg3SubjectBars"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="bg3RetakeBtn">আবার পরীক্ষা দিন (Retake)</button>
+            <button type="button" class="btn btn-ghost" id="bg3BackBtn">বাংলা মডেল টেস্ট ৩-এর শুরুতে ফিরুন</button>
+          </div>
+          <h4 class="mt-h">উত্তর রিভিউ — আপনার উত্তর ও সঠিক উত্তর</h4>
+          <div class="review-filters" role="group" aria-label="রিভিউ ফিল্টার">
+            <button type="button" class="chip active" data-filter="all">সব প্রশ্ন</button>
+            <button type="button" class="chip" data-filter="wrong">শুধু ভুল</button>
+            <button type="button" class="chip" data-filter="blank">উত্তর দেওয়া হয়নি</button>
+            <button type="button" class="chip" data-filter="correct">শুধু সঠিক</button>
+          </div>
+          <div id="bg3Review"></div>
+          <div class="exam-nav">
+            <button type="button" class="btn btn-primary" id="bg3RetakeBtn2">আবার পরীক্ষা দিন (Retake)</button>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -941,8 +1227,8 @@
   <section class="block" id="exam">
     <div class="wrap">
       <div class="sec-head">
-        <h2>অনলাইন পরীক্ষা <span class="live-badge">Model Test 1 ও বিজ্ঞান মডেল টেস্ট ১–৪ চালু</span></h2>
-        <p>Diploma in Nursing-এর জন্য পূর্ণাঙ্গ Model Test 1 (১০০ প্রশ্ন, ৬০ মিনিট) প্রকাশ করা হয়েছে, আর বিষয়ভিত্তিক অংশে বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) রয়েছে — আসল পরীক্ষার মতোই উত্তর জমা দেওয়ার আগে সঠিক উত্তর দেখানো হবে না। জমা দিলেই নম্বর ও উত্তরসহ রিভিউ দেখা যাবে।</p>
+        <h2>অনলাইন পরীক্ষা <span class="live-badge">Model Test 1, বিজ্ঞান মডেল টেস্ট ১–৪ ও বাংলা মডেল টেস্ট ১–৩ চালু</span></h2>
+        <p>Diploma in Nursing-এর জন্য পূর্ণাঙ্গ Model Test 1 (১০০ প্রশ্ন, ৬০ মিনিট) প্রকাশ করা হয়েছে, আর বিষয়ভিত্তিক অংশে বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) ও বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) রয়েছে — আসল পরীক্ষার মতোই উত্তর জমা দেওয়ার আগে সঠিক উত্তর দেখানো হবে না। জমা দিলেই নম্বর ও উত্তরসহ রিভিউ দেখা যাবে।</p>
       </div>
 
       <div class="exam-types">
@@ -951,8 +1237,9 @@
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           </div>
           <h3>বিষয়ভিত্তিক পরীক্ষা</h3>
-          <p>বিজ্ঞান, বাংলা, English, গণিত ও সাধারণ জ্ঞান — প্রতিটি বিষয়ের আলাদা পরীক্ষা, দুর্বল বিষয়ে বেশি অনুশীলনের জন্য। বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এখনই দেওয়া যাচ্ছে।</p>
+          <p>বিজ্ঞান, বাংলা, English, গণিত ও সাধারণ জ্ঞান — প্রতিটি বিষয়ের আলাদা পরীক্ষা, দুর্বল বিষয়ে বেশি অনুশীলনের জন্য। বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) এবং বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) এখনই দেওয়া যাচ্ছে।</p>
           <a class="live-badge" href="#scienceExam">বিজ্ঞান মডেল টেস্ট ১–৪ · প্রতিটি ৫০ প্রশ্ন · এখনই দিন ↑</a>
+          <a class="live-badge" href="#banglaExam">বাংলা মডেল টেস্ট ১–৩ · প্রতিটি ২০ প্রশ্ন · এখনই দিন ↑</a>
         </div>
         <div class="exam-type">
           <div class="course-icon" aria-hidden="true">
@@ -1181,7 +1468,7 @@
       </details>
       <details class="faq">
         <summary>Learn English with Biplob-এ পরীক্ষা কবে থেকে দেওয়া যাবে?</summary>
-        <p>Diploma in Nursing-এর Model Test 1 (১০০ MCQ, ৬০ মিনিট) পরীক্ষার অংশ থেকে এবং বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) বিষয়ভিত্তিক অংশ থেকে এখনই দেওয়া যাচ্ছে — জমা দিলেই সঙ্গে সঙ্গে ফলাফল ও উত্তর রিভিউ দেখা যাবে। বাকি বিষয়ের পরীক্ষা, আরও মডেল টেস্ট, PDF নোট এবং পোস্ট ধাপে ধাপে যোগ করা হবে।</p>
+        <p>Diploma in Nursing-এর Model Test 1 (১০০ MCQ, ৬০ মিনিট) পরীক্ষার অংশ থেকে এবং বিজ্ঞান বিষয়ের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট) ও বাংলা বিষয়ের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) বিষয়ভিত্তিক অংশ থেকে এখনই দেওয়া যাচ্ছে — জমা দিলেই সঙ্গে সঙ্গে ফলাফল ও উত্তর রিভিউ দেখা যাবে। বাকি বিষয়ের পরীক্ষা, আরও মডেল টেস্ট, PDF নোট এবং পোস্ট ধাপে ধাপে যোগ করা হবে।</p>
       </details>
     </div>
   </section>
@@ -1323,6 +1610,7 @@
     grid.innerHTML = "";
     c.subjects.forEach(function(s){
       var isScienceExam = state.course === "diploma" && s.key === "science";
+      var isBanglaExam = state.course === "diploma" && s.key === "bangla";
       var card = document.createElement("div");
       card.className = "subject-card";
       card.innerHTML =
@@ -1330,15 +1618,20 @@
         '<div class="marks"><b>' + bn(s.marks) + '</b><span>নম্বর</span></div></div>' +
         '<div class="topics">' + s.topics.map(function(t){ return '<span class="topic">' + t + "</span>"; }).join("") + '</div>' +
         (isScienceExam ? '<div><span class="live-badge">বিজ্ঞান মডেল টেস্ট ১–৪ চালু · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</span></div>' : '') +
+        (isBanglaExam ? '<div><span class="live-badge">বাংলা মডেল টেস্ট ১–৩ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</span></div>' : '') +
         '<div class="subject-actions">' +
           (isScienceExam
             ? '<button type="button" class="mini-btn primary" data-act="exam">বিজ্ঞান মডেল টেস্ট ১–৪ দিন · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</button>'
+            : isBanglaExam
+            ? '<button type="button" class="mini-btn primary" data-act="exam">বাংলা মডেল টেস্ট ১–৩ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</button>'
             : '<button type="button" class="mini-btn" data-act="exam">অধ্যায়ভিত্তিক পরীক্ষা · শীঘ্রই</button>') +
           '<button type="button" class="mini-btn" data-act="pdf">PDF নোট · শীঘ্রই</button>' +
         '</div>';
       card.querySelector('[data-act="exam"]').addEventListener("click", function(){
         if (isScienceExam){
           document.getElementById("scienceExam").scrollIntoView({ behavior: "smooth", block: "start" });
+        } else if (isBanglaExam){
+          document.getElementById("banglaNav").scrollIntoView({ behavior: "smooth", block: "start" });
         } else {
           toast(s.name + " বিষয়ের প্রশ্ন এখনো যোগ করা হয়নি — শীঘ্রই আসছে।");
         }
@@ -1350,7 +1643,7 @@
       });
       grid.appendChild(card);
     });
-    ["scienceNav","scienceExam","scienceExam2","scienceExam3","scienceExam4"].forEach(function(id){
+    ["scienceNav","scienceExam","scienceExam2","scienceExam3","scienceExam4","banglaNav","banglaExam","banglaExam2","banglaExam3"].forEach(function(id){
       document.getElementById(id).classList.toggle("mt-hidden", state.course !== "diploma");
     });
   }
@@ -1437,6 +1730,7 @@
 
   /* ---- Exams (Diploma in Nursing): exam-based, answers revealed only after submit.
          Model Test 1: 100 MCQ, 60-minute countdown. Science: 50 MCQ, 30-minute countdown.
+         Bangla: 20 MCQ, 15-minute countdown.
          Both auto-submit when the countdown reaches zero. No negative marking. ---- */
   var EXAM_SUBJECTS = {
     "Science": "বিজ্ঞান", "English": "English", "Bangla": "বাংলা",
@@ -1448,6 +1742,9 @@
   var SCI2_QUESTIONS = [{"s":"Science","q":"নিচের কোন আলোটির তরঙ্গদৈর্ঘ্য বেশি?","o":["কমলা","বেগুনি","হলুদ","সবুজ"],"a":0},{"s":"Science","q":"আধানের অস্তিত্ব নির্ণয়ের যন্ত্র কোনটি?","o":["অ্যামিটার","তড়িৎবীক্ষণ যন্ত্র","ভোল্টমিটার","অণুবীক্ষণ যন্ত্র"],"a":1},{"s":"Science","q":"মোটর, জেনারেটর, ট্রান্সফর্মার ইত্যাদিতে কী ধরনের চুম্বক ব্যবহৃত হয়?","o":["প্রাকৃতিক চুম্বক","স্থায়ী চুম্বক","অস্থায়ী চুম্বক","সিরামিক চুম্বক"],"a":2},{"s":"Science","q":"ক্ষমতার SI একক কোনটি?","o":["নিউটন","অ্যাম্পিয়ার","জুল","ওয়াট"],"a":3},{"s":"Science","q":"প্রতিটি ক্রিয়ার সমান ও বিপরীত প্রতিক্রিয়া থাকে—এটি নিউটনের কোন সূত্র?","o":["তৃতীয় সূত্র","প্রথম সূত্র","দ্বিতীয় সূত্র","মহাকর্ষ সূত্র"],"a":0},{"s":"Science","q":"সমান্তরাল আলোকরশ্মিকে এক বিন্দুতে মিলিত করে কোন লেন্স?","o":["অবতল লেন্স","উত্তল লেন্স","সমতল কাচ","প্রিজম"],"a":1},{"s":"Science","q":"যানবাহনের পেছন দেখার আয়নায় বিস্তৃত ক্ষেত্র দেখতে সাধারণত কোন দর্পণ ব্যবহৃত হয়?","o":["অবতল দর্পণ","সমতল দর্পণ","উত্তল দর্পণ","পরাবৃত্ত দর্পণ"],"a":2},{"s":"Science","q":"তড়িৎপ্রবাহ মাপতে অ্যামিটার বর্তনীতে কীভাবে যুক্ত করা হয়?","o":["সমান্তরালে","ভূমির সঙ্গে","বর্তনীর বাইরে","শ্রেণিতে"],"a":3},{"s":"Science","q":"তড়িৎপ্রবাহের SI একক কোনটি?","o":["অ্যাম্পিয়ার","ভোল্ট","ওহম","কুলম্ব"],"a":0},{"s":"Science","q":"মানুষের শ্রবণসীমার ঊর্ধ্বের শব্দকে কী বলে?","o":["ইনফ্রাসাউন্ড","আলট্রাসাউন্ড","প্রতিধ্বনি","অনুনাদ"],"a":1},{"s":"Science","q":"চাপের SI একক কোনটি?","o":["নিউটন","ওয়াট","প্যাসকেল","জুল"],"a":2},{"s":"Science","q":"পানির গভীরতা বাড়লে কোনো বিন্দুতে পানির চাপ সাধারণত কী হয়?","o":["কমে যায়","একই থাকে","শূন্য হয়ে যায়","বেড়ে যায়"],"a":3},{"s":"Science","q":"বৈদ্যুতিক বর্তনীতে ফিউজের প্রধান কাজ কোনটি?","o":["অতিরিক্ত তড়িৎপ্রবাহে বর্তনী বিচ্ছিন্ন করে সুরক্ষা দেওয়া","বিভব বাড়ানো","রোধ কমানো","চুম্বক ক্ষেত্র তৈরি করা"],"a":0},{"s":"Science","q":"ক্ষারের সংস্পর্শে লিটমাস কাগজের নিচের কোন পরিবর্তনটি দেখা যায়?","o":["লাল লিটমাস বেগুনী লিটমাসে পরিণত হয়","লাল লিটমাস নীল লিটমাসে পরিণত হয়","কোনো পরিবর্তন হয় না","নীল লিটমাস লাল লিটমাসে পরিণত হয়"],"a":1},{"s":"Science","q":"জলজ শামুক, ঝিনুকের খোলস কী দিয়ে গঠিত?","o":["ফসফেট","সালফেট","কার্বনেট","নাইট্রেট"],"a":2},{"s":"Science","q":"ইলেকট্রনের আধান কেমন?","o":["ধনাত্মক","আধানহীন","নিরপেক্ষ","ঋণাত্মক"],"a":3},{"s":"Science","q":"একই মৌলের পরমাণুতে প্রোটন সংখ্যা একই কিন্তু নিউট্রন সংখ্যা ভিন্ন হলে তাদের কী বলে?","o":["আইসোটোপ","আয়ন","অণু","যৌগ"],"a":0},{"s":"Science","q":"সোনার রাসায়নিক প্রতীক কোনটি?","o":["Ag","Au","Go","Sn"],"a":1},{"s":"Science","q":"নিরপেক্ষ দ্রবণের pH মান কত?","o":["১","০","৭","১৪"],"a":2},{"s":"Science","q":"খাবার সোডা (বেকিং সোডা)-এর রাসায়নিক সংকেত কোনটি?","o":["Na₂CO₃","NaOH","CaCO₃","NaHCO₃"],"a":3},{"s":"Science","q":"লোহার ওপর দস্তার প্রলেপ দিয়ে মরিচা রোধের পদ্ধতিকে কী বলে?","o":["গ্যালভানাইজেশন","পাতন","স্ফটিকীকরণ","তড়িৎ বিশ্লেষণ"],"a":0},{"s":"Science","q":"ওজোন অণুতে কয়টি অক্সিজেন পরমাণু থাকে?","o":["২টি","৩টি","৪টি","১টি"],"a":1},{"s":"Science","q":"রাসায়নিক প্রতীকে দ্বিতীয় অক্ষর থাকলে তা কীভাবে লেখা হয়?","o":["বড় হাতের অক্ষরে","সংখ্যা দিয়ে","ছোট হাতের অক্ষরে","গ্রিক অক্ষরে"],"a":2},{"s":"Science","q":"সমযোজী বন্ধনে পরমাণুগুলো প্রধানত কী করে?","o":["ইলেকট্রন সম্পূর্ণ হারায়","নিউট্রন বিনিময় করে","প্রোটন ভাগাভাগি করে","ইলেকট্রন যুগল ভাগাভাগি করে"],"a":3},{"s":"Science","q":"সালফিউরিক অ্যাসিডের রাসায়নিক সংকেত কোনটি?","o":["H₂SO₄","HCl","HNO₃","H₂CO₃"],"a":0},{"s":"Science","q":"রেচনতন্ত্রে অবশ্যপ্রয়োজনীয় অঙ্গ কোনটি?","o":["পাকস্থলি","বৃক্ক","ফুসফুস","যকৃৎ"],"a":1},{"s":"Science","q":"মস্তিষ্ক কোন তন্ত্রের অংশ?","o":["শ্বসনতন্ত্র","পেশীতন্ত্র","স্নায়ুতন্ত্র","রেচনতন্ত্র"],"a":2},{"s":"Science","q":"নাড়ির স্পন্দন প্রবাহিত হয়–","o":["ল্যাকটিয়ালের ভেতর দিয়ে","শিরার ভেতর দিয়ে","স্নায়ুর ভেতর দিয়ে","ধমনীর ভেতর দিয়ে"],"a":3},{"s":"Science","q":"কোন পাখি দীর্ঘতম পথ পাড়ি দিতে পারে?","o":["গাঙচিল","শকুন","মাছরাঙা","শঙ্খচিল"],"a":0},{"s":"Science","q":"কোষের DNA ধারণ করে ও প্রোটিন তৈরির নির্দেশ দেয় কোন অংশ?","o":["রাইবোসোম","নিউক্লিয়াস","ভ্যাকুয়োল","কোষঝিল্লি"],"a":1},{"s":"Science","q":"ক্রোমোসোম প্রধানত কোন বংশগত উপাদান দিয়ে গঠিত?","o":["RNA","প্রোটিন","DNA","লিপিড"],"a":2},{"s":"Science","q":"সালোকসংশ্লেষণে প্রধানত কোন দুটি পদার্থ উৎপন্ন হয়?","o":["গ্লুকোজ ও কার্বন ডাই-অক্সাইড","শ্বেতসার ও নাইট্রোজেন","পানি ও অক্সিজেন","গ্লুকোজ ও অক্সিজেন"],"a":3},{"s":"Science","q":"রক্তের তরল অংশকে কী বলে?","o":["প্লাজমা","লসিকা","টিস্যু তরল","সিরাম"],"a":0},{"s":"Science","q":"পরিপাক হওয়া পুষ্টির বেশিরভাগ শোষিত হয় কোথায়?","o":["পাকস্থলীতে","ক্ষুদ্রান্ত্রে","খাদ্যনালিতে","বৃহদন্ত্রে"],"a":1},{"s":"Science","q":"আবরণী কলা (এপিথেলিয়াম)-এর কাজ কোনটি?","o":["সংকোচন","স্নায়ু সংকেত বহন","সুরক্ষা, শোষণ ও নিঃসরণ","অস্থি গঠন"],"a":2},{"s":"Science","q":"অর্ধভেদ্য ঝিল্লির মধ্য দিয়ে পানির অণুর চলাচলকে কী বলে?","o":["ব্যাপন","সক্রিয় পরিবহন","শ্বসন","অভিস্রবণ"],"a":3},{"s":"Science","q":"শ্বাস নেওয়ার প্রধান পেশি কোনটি?","o":["ডায়াফ্রাম","বাইসেপস","হৃৎপেশি","ট্রাইসেপস"],"a":0},{"s":"Science","q":"চোখের পেছনে আলোকসংবেদী স্তর কোনটি?","o":["কর্নিয়া","রেটিনা","আইরিস","লেন্স"],"a":1},{"s":"Science","q":"শরীরে বিলিরুবিনের মাত্রা বেড়ে গেলে তাকে কী বলা হয়?","o":["অ্যানিমিয়া","ডায়াবেটিস","জন্ডিস","রিকেটস"],"a":2},{"s":"Science","q":"কোনটি যৌনবাহিত রোগ নয়?","o":["সিফিলিস","গনোরিয়া","এইডস","ম্যালেরিয়া"],"a":3},{"s":"Science","q":"যক্ষ্মা (টিবি) কোন জীবাণু দিয়ে হয়?","o":["মাইকোব্যাকটেরিয়াম টিউবারকুলোসিস","ক্লস্ট্রিডিয়াম টিটানি","ভিব্রিও কলেরি","প্লাজমোডিয়াম"],"a":0},{"s":"Science","q":"ধনুষ্টংকার (টিটেনাস) জীবাণুর স্পোর সাধারণত কোথায় থাকে?","o":["বাতাসে","মাটিতে","দুধে","মশার দেহে"],"a":1},{"s":"Science","q":"শিশুকে শুধু মায়ের বুকের দুধ খাওয়ানো উচিত জীবনের প্রথম কত মাস?","o":["২ মাস","৯ মাস","৬ মাস","১২ মাস"],"a":2},{"s":"Science","q":"একই জীবাণু আবার দেহে এলে দ্রুত সাড়া দেয় কোন কোষ?","o":["লোহিত কণিকা","পেশি কোষ","অণুচক্রিকা","স্মৃতি কোষ (মেমোরি সেল)"],"a":3},{"s":"Science","q":"শিশুদের ভিটামিন ডি-এর অভাবে হাড় নরম হয়ে কোন রোগ হয়?","o":["রিকেটস","স্কার্ভি","বেরিবেরি","পেলাগ্রা"],"a":0},{"s":"Science","q":"তামাক সেবন কোন রোগের ঝুঁকি সবচেয়ে বেশি বাড়ায়?","o":["ডায়রিয়া","ক্যান্সার","হাম","ম্যালেরিয়া"],"a":1},{"s":"Science","q":"পুড়ে গেলে প্রথমে ক্ষতস্থানে কী করা উচিত?","o":["বরফ লাগানো","তেল মাখা","ঠান্ডা (শীতল) প্রবহমান পানি দেওয়া","টুথপেস্ট লাগানো"],"a":2},{"s":"Science","q":"হার্ট অ্যাটাক সাধারণত কেন হয়?","o":["ফুসফুসে পানি জমলে","মস্তিষ্কে রক্তক্ষরণ হলে","বৃক্ক কাজ বন্ধ করলে","হৃৎপেশির কোনো অংশে রক্তপ্রবাহ বন্ধ হয়ে গেলে"],"a":3},{"s":"Science","q":"প্রাপ্তবয়স্ক ব্যক্তির গলায় কিছু আটকে গুরুতর শ্বাসরোধ হলে কোন ব্যবস্থা নেওয়া হয়?","o":["পিঠে আঘাত ও পেটে চাপ দেওয়া","পানি খাওয়ানো","শুইয়ে পা উঁচু করা","চোখে পানি দেওয়া"],"a":0},{"s":"Science","q":"হিমায়িত হলে ক্ষতিগ্রস্ত হতে পারে এমন টিকা সাধারণত কোন তাপমাত্রায় সংরক্ষণ করা হয়?","o":["−২০° থেকে −১০° সেলসিয়াস","২° থেকে ৮° সেলসিয়াস","১৫° থেকে ২০° সেলসিয়াস","২৫° থেকে ৩০° সেলসিয়াস"],"a":1}];
   var SCI3_QUESTIONS = [{"s":"Science","q":"অভিকর্ষ কে আবিষ্কার করেন?","o":["নিউটন","রাদারফোর্ড","আইনস্টাইন","বোর"],"a":0},{"s":"Science","q":"ভরের আন্তর্জাতিক একক কোনটি?","o":["জুল","কিলোগ্রাম","পাউন্ড","আউন্স"],"a":1},{"s":"Science","q":"ভূমিকম্পের দেশ কোনটি?","o":["চীন","থাইল্যান্ড","জাপান","ইন্দোনেশিয়া"],"a":2},{"s":"Science","q":"কাজ ও শক্তির SI একক কোনটি?","o":["ওয়াট","নিউটন","হার্টজ","জুল"],"a":3},{"s":"Science","q":"চলন্ত বস্তুর গতির বিপরীতে কোন বল কাজ করে গতি কমাতে চায়?","o":["ঘর্ষণ বল","চৌম্বক বল","মহাকর্ষ বল","প্লবতা"],"a":0},{"s":"Science","q":"ক্ষীণদৃষ্টি (কাছের বস্তু স্পষ্ট, দূরের বস্তু অস্পষ্ট) সংশোধনে কোন লেন্স ব্যবহৃত হয়?","o":["উত্তল লেন্স","অবতল লেন্স","সমতল কাচ","প্রিজম"],"a":1},{"s":"Science","q":"ওহমের সূত্র অনুযায়ী বিভব (V), তড়িৎপ্রবাহ (I) ও রোধের (R) সম্পর্ক কোনটি?","o":["V = I/R","V = R/I","V = IR","V = I + R"],"a":2},{"s":"Science","q":"বিভব মাপতে ভোল্টমিটার বর্তনীতে কীভাবে যুক্ত করা হয়?","o":["শ্রেণিতে","সুইচের জায়গায়","ফিউজের জায়গায়","সমান্তরালে"],"a":3},{"s":"Science","q":"তরল বা গ্যাসের চলাচলের মাধ্যমে তাপ সঞ্চালনকে কী বলে?","o":["পরিচলন","বিকিরণ","পরিবহন","ঘনীভবন"],"a":0},{"s":"Science","q":"সৌরজগতের সবচেয়ে বড় গ্রহ কোনটি?","o":["শনি","বৃহস্পতি","পৃথিবী","মঙ্গল"],"a":1},{"s":"Science","q":"ভর m ও বেগ v হলে বস্তুর ভরবেগের সমীকরণ কোনটি?","o":["p = ½mv²","p = m/v","p = mv","p = ma"],"a":2},{"s":"Science","q":"কোনো পৃষ্ঠ থেকে শব্দ প্রতিফলিত হয়ে আবার শোনা গেলে তাকে কী বলে?","o":["অপবর্তন","অনুনাদ","ব্যতিচার","প্রতিধ্বনি"],"a":3},{"s":"Science","q":"নিচের কোনটি রাসায়নিক পরিবর্তন?","o":["লোহায় মরিচা ধরা","তাপ দ্বারা মোম গলানো","বরফ গলে পানি হওয়া","লবণ পানিতে দ্রবীভূত হওয়া"],"a":0},{"s":"Science","q":"কোনটির কারণে মরিচ ঝাল লাগে?","o":["ভিটামিন-এ","ক্যাপসিসিন","ভিটামিন-ডি","টার্টারিক এসিড"],"a":1},{"s":"Science","q":"কোন কণার কোনো বৈদ্যুতিক আধান নেই?","o":["প্রোটন","ইলেকট্রন","নিউট্রন","আয়ন"],"a":2},{"s":"Science","q":"পর্যায় সারণিতে উল্লম্ব স্তম্ভগুলোকে কী বলে?","o":["পর্যায়","সারি","ব্লক","গ্রুপ"],"a":3},{"s":"Science","q":"রুপার রাসায়নিক প্রতীক কোনটি?","o":["Ag","Au","Si","Ar"],"a":0},{"s":"Science","q":"নীল লিটমাস কাগজ অম্লে ডোবালে কোন রং ধারণ করে?","o":["নীলই থাকে","লাল","সবুজ","হলুদ"],"a":1},{"s":"Science","q":"হাইড্রোক্লোরিক অ্যাসিডের সংকেত কোনটি?","o":["HNO₃","H₂SO₄","HCl","CH₃COOH"],"a":2},{"s":"Science","q":"স্টেইনলেস স্টিলকে ক্ষয়রোধী করে প্রধানত কোন ধাতু?","o":["সিসা","দস্তা","টিন","ক্রোমিয়াম"],"a":3},{"s":"Science","q":"বায়ুমণ্ডলে সবচেয়ে বেশি পরিমাণে থাকা গ্যাস কোনটি?","o":["নাইট্রোজেন","অক্সিজেন","কার্বন ডাই-অক্সাইড","আর্গন"],"a":0},{"s":"Science","q":"বায়ুকে রাসায়নিকভাবে কী বলা হয়?","o":["একটি যৌগ","বিভিন্ন গ্যাসের মিশ্রণ","একটি মৌল","একটি সংকর ধাতু"],"a":1},{"s":"Science","q":"পানির তড়িৎ বিশ্লেষণে উৎপন্ন হাইড্রোজেন ও অক্সিজেন গ্যাসের আয়তনের অনুপাত কত?","o":["১ : ১","১ : ২","২ : ১","৩ : ১"],"a":2},{"s":"Science","q":"অ্যামোনিয়ার রাসায়নিক সংকেত কোনটি?","o":["NO₂","NH₄","N₂H₄","NH₃"],"a":3},{"s":"Science","q":"কোন উদ্ভিদে অণুবীজের মাধ্যমে প্রজনন হয়?","o":["ফার্ন","পাট","সরিষা","গম"],"a":0},{"s":"Science","q":"নিচের কোনটি পরিপাকতন্ত্রের অংশ নয়?","o":["পাকস্থলী","বৃক্ক","যকৃৎ","অগ্ন্যাশয়"],"a":1},{"s":"Science","q":"‘এভিকালচার’ বলতে কী বোঝায়?","o":["উড্ডয়ন সংক্রান্ত বিষয়াদি","উড়োজাহাজ ব্যবস্থা","পাখিপালন বিষয়াদি","বাজ পাখিপালন বিষয়াদি"],"a":2},{"s":"Science","q":"বংশগতিবিদ্যার জনক হলেন–","o":["ডারউইন","ল্যামার্ক","হাক্সলে","মেন্ডেল"],"a":3},{"s":"Science","q":"কোষে পদার্থের প্রবেশ ও নির্গমন নিয়ন্ত্রণ করে কোন অংশ?","o":["কোষঝিল্লি","সাইটোপ্লাজম","নিউক্লিয়াস","কোষপ্রাচীর"],"a":0},{"s":"Science","q":"নিচের কোনটি উদ্ভিদকোষে থাকে কিন্তু প্রাণীকোষে থাকে না?","o":["কোষঝিল্লি","কোষপ্রাচীর","সাইটোপ্লাজম","নিউক্লিয়াস"],"a":1},{"s":"Science","q":"পাতায় গ্যাসের আদান-প্রদান প্রধানত কোন ছিদ্র দিয়ে হয়?","o":["লেন্টিসেল","মূলরোম","পত্ররন্ধ্র","জাইলেম নালি"],"a":2},{"s":"Science","q":"রোগজীবাণুর বিরুদ্ধে দেহের প্রতিরক্ষায় প্রধান ভূমিকা রাখে কোনটি?","o":["লোহিত রক্তকণিকা","প্লাজমা","অণুচক্রিকা","শ্বেত রক্তকণিকা"],"a":3},{"s":"Science","q":"ভয় বা উত্তেজনায় হৃৎস্পন্দন বাড়িয়ে দেহকে প্রস্তুত করে কোন হরমোন?","o":["অ্যাড্রেনালিন","ইনসুলিন","থাইরক্সিন","গ্রোথ হরমোন"],"a":0},{"s":"Science","q":"পত্ররন্ধ্র খোলা ও বন্ধ হওয়া নিয়ন্ত্রণ করে কোন কোষ?","o":["মূলরোম","রক্ষীকোষ","জাইলেম কোষ","ফ্লোয়েম কোষ"],"a":1},{"s":"Science","q":"বীজের অঙ্কুরোদগমের জন্য সাধারণত কোন শর্তগুলো প্রয়োজন?","o":["শুধু আলো","শুধু মাটি","পানি, অক্সিজেন ও উপযুক্ত তাপমাত্রা","বরফ ও অন্ধকার"],"a":2},{"s":"Science","q":"খাবার গেলার সময় শ্বাসনালিতে খাবার ঢোকা রোধে সাহায্য করে কোনটি?","o":["আলজিহ্বা","টনসিল","স্বরযন্ত্রের কণ্ঠরজ্জু","এপিগ্লটিস"],"a":3},{"s":"Science","q":"মানুষের ক্ষেত্রে সাধারণত কোন যৌন ক্রোমোসোম জোড়া পুরুষ লিঙ্গ নির্দেশ করে?","o":["XY","XX","XO","YY"],"a":0},{"s":"Science","q":"দীর্ঘ সময় বৃষ্টি না হওয়ার প্রেক্ষিতে যে অবস্থা সৃষ্টি হয় তাকে কী বলে?","o":["ঘূর্ণিঝড়","খরা","বন্যা","মরুকরণ"],"a":1},{"s":"Science","q":"নবজাতকের প্রথম কান্নার কারণ কী?","o":["খিদে","মায়ের মনোযোগ আকর্ষণ","ফুসফুসে বায়ু প্রবেশ","শারীরিক অস্বস্তি"],"a":2},{"s":"Science","q":"ম্যালেরিয়া প্রধানত কোন মশার কামড়ে ছড়ায়?","o":["পুরুষ অ্যানোফিলিস মশা","এডিস মশা","কিউলেক্স মশা","স্ত্রী অ্যানোফিলিস মশা"],"a":3},{"s":"Science","q":"কলেরা প্রধানত কীসের মাধ্যমে ছড়ায়?","o":["দূষিত খাবার ও পানি","কুকুরের কামড়","বাতাসে হাঁচি","মশার কামড়"],"a":0},{"s":"Science","q":"হেপাটাইটিস বি প্রধানত কোন অঙ্গকে আক্রান্ত করে?","o":["ফুসফুস","যকৃৎ","হৃৎপিণ্ড","বৃক্ক"],"a":1},{"s":"Science","q":"ডায়রিয়া প্রতিরোধে খাবার আগে কোন অভ্যাসটি জরুরি?","o":["শুধু পানি দিয়ে মুখ ধোয়া","হাতে সুগন্ধি মাখা","সাবান দিয়ে হাত ধোয়া","দস্তানা পরা"],"a":2},{"s":"Science","q":"অ্যান্টিবায়োটিক কোনটির বিরুদ্ধে কার্যকর নয়?","o":["ব্যাকটেরিয়া","কিছু ব্যাকটেরিয়াজনিত সংক্রমণ","ব্যাকটেরিয়ার বৃদ্ধি","ভাইরাস"],"a":3},{"s":"Science","q":"গর্ভাবস্থায় শিশুর মস্তিষ্ক ও মেরুদণ্ডের জন্মগত ত্রুটি কমাতে কোনটি গুরুত্বপূর্ণ?","o":["ফলিক অ্যাসিড","ভিটামিন ই","ভিটামিন কে","ক্যালসিয়াম"],"a":0},{"s":"Science","q":"অতিরিক্ত মদ্যপান যকৃতের কোন মারাত্মক রোগের ঝুঁকি বাড়ায়?","o":["হেপাটাইটিস এ","যকৃতের ক্যান্সার","পিত্তথলির প্রদাহ","পিত্তপাথর"],"a":1},{"s":"Science","q":"শারীরিক পরিশ্রমের অভাব কোন ধরনের রোগের ঝুঁকি বাড়ায়?","o":["সংক্রামক রোগ","পানিবাহিত রোগ","অসংক্রামক রোগ","মশাবাহিত রোগ"],"a":2},{"s":"Science","q":"খাদ্যের আঁশ বা ফাইবার প্রধানত কীভাবে উপকার করে?","o":["রক্তের গ্রুপ বদলে দেয়","হাড়ের সংখ্যা বাড়ায়","দেহে ভিটামিন ডি তৈরি করে","মলের পরিমাণ বাড়িয়ে অন্ত্রের কাজে সাহায্য করে"],"a":3},{"s":"Science","q":"CPR-এ বুক চাপ দেওয়ার প্রধান উদ্দেশ্য কোনটি?","o":["মস্তিষ্কসহ গুরুত্বপূর্ণ অঙ্গে রক্ত চলাচল বজায় রাখা","জ্বর কমানো","হাড় জোড়া লাগানো","রক্তের গ্রুপ নির্ণয় করা"],"a":0},{"s":"Science","q":"অ্যান্টিবায়োটিকের অপব্যবহার ও অতিরিক্ত ব্যবহার কোন সমস্যা বাড়ায়?","o":["রাতকানা","অ্যান্টিমাইক্রোবিয়াল প্রতিরোধ","গলগণ্ড","রিকেটস"],"a":1}];
   var SCI4_QUESTIONS = [{"s":"Science","q":"বরফ পানিতে ভাসে কারণ বরফের তুলনায় পানির–","o":["ঘনত্ব বেশি","সান্দ্রতা বেশি","ঘনত্ব কম","দ্রবণীয়তা বেশি"],"a":0},{"s":"Science","q":"কোনো বস্তুর ভর 20kg হলে বস্তুটির ওজন কত?","o":["9.8 N","196 N","20 N","98 N"],"a":1},{"s":"Science","q":"‘সুনামি’ একটি–","o":["সামুদ্রিক ভূমিকম্প","সামুদ্রিক সাইক্লোন","সামুদ্রিক জলোচ্ছ্বাস","সামুদ্রিক নিম্নচাপ"],"a":2},{"s":"Science","q":"বলের SI একক কোনটি?","o":["প্যাসকেল","জুল","ওয়াট","নিউটন"],"a":3},{"s":"Science","q":"বাহ্যিক বল না থাকলে বস্তু স্থির বা সমবেগে চলতে থাকার ধর্মকে কী বলে?","o":["জড়তা","ভরবেগ","ত্বরণ","ঘর্ষণ"],"a":0},{"s":"Science","q":"ভূ-পৃষ্ঠে অভিকর্ষজ ত্বরণের মান প্রায় কত?","o":["৬.৭ মি/সে²","৯.৮ মি/সে²","৩.০ মি/সে²","১২.৫ মি/সে²"],"a":1},{"s":"Science","q":"সমতল দর্পণে গঠিত প্রতিবিম্বের আকার বস্তুর তুলনায় কেমন হয়?","o":["বড়","ছোট","সমান আকারের","উল্টো ও বড়"],"a":2},{"s":"Science","q":"শ্রেণি বর্তনীতে প্রতিটি উপাদানের মধ্য দিয়ে কী একই থাকে?","o":["বিভব","রোধ","ক্ষমতা","তড়িৎপ্রবাহ"],"a":3},{"s":"Science","q":"বৈদ্যুতিক রোধের একক কোনটি?","o":["ওহম","অ্যাম্পিয়ার","ওয়াট","ভোল্ট"],"a":0},{"s":"Science","q":"ঘাম শুকিয়ে গেলে শরীর ঠান্ডা লাগে কোন প্রক্রিয়ার কারণে?","o":["ঘনীভবন","বাষ্পীভবন","তেজস্ক্রিয়তা","পরিবহন"],"a":1},{"s":"Science","q":"পৃথিবীতে ঋতু পরিবর্তনের প্রধান কারণ কোনটি?","o":["সূর্য থেকে দূরত্বের বড় পরিবর্তন","চাঁদের আকর্ষণ","পৃথিবীর অক্ষের হেলানো অবস্থান","পৃথিবীর আহ্নিক গতি"],"a":2},{"s":"Science","q":"ভর m ও বেগ v বিশিষ্ট বস্তুর গতিশক্তি কোনটি?","o":["mgh","mv","ma","½mv²"],"a":3},{"s":"Science","q":"কম্পাঙ্কের SI একক কোনটি?","o":["হার্টজ","মিটার","সেকেন্ড","কেলভিন"],"a":0},{"s":"Science","q":"কোন গ্যাস এসিডধর্মী?","o":["নাইট্রোজেন","কার্বন ডাই-অক্সাইড","কার্বন মনোক্সাইড","হাইড্রোজেন"],"a":1},{"s":"Science","q":"প্রোটনের আধান কেমন?","o":["নিরপেক্ষ","ঋণাত্মক","ধনাত্মক","দুই ধরনেরই"],"a":2},{"s":"Science","q":"কোনো মৌলের পারমাণবিক সংখ্যা কীসের সংখ্যার সমান?","o":["নিউট্রন","ইলেকট্রন ও নিউট্রন","ভর সংখ্যা","প্রোটন"],"a":3},{"s":"Science","q":"লোহার রাসায়নিক প্রতীক কোনটি?","o":["Fe","Pb","Au","Ir"],"a":0},{"s":"Science","q":"অম্লীয় দ্রবণের pH মান সাধারণত কেমন হয়?","o":["৭-এর বেশি","৭-এর কম","ঠিক ১৪","ঠিক ৭"],"a":1},{"s":"Science","q":"অম্ল ও ক্ষারের প্রশমন বিক্রিয়ায় কী উৎপন্ন হয়?","o":["শুধু গ্যাস","শুধু অম্ল","লবণ ও পানি","ধাতু ও পানি"],"a":2},{"s":"Science","q":"লোহায় মরিচা ধরতে কোন দুটি জিনিস অবশ্যই দরকার?","o":["নাইট্রোজেন ও পানি","কার্বন ডাই-অক্সাইড ও তাপ","শুধু পানি","অক্সিজেন ও পানি"],"a":3},{"s":"Science","q":"ইস্পাত মূলত লোহার সঙ্গে কোন মৌল মিশিয়ে তৈরি?","o":["কার্বন","সালফার","ফসফরাস","সিলিকন"],"a":0},{"s":"Science","q":"বায়ুমণ্ডলে অক্সিজেনের পরিমাণ প্রায় শতকরা কত?","o":["৭৮%","২১%","৫০%","১%"],"a":1},{"s":"Science","q":"তরলে অদ্রবণীয় কঠিন পদার্থ আলাদা করতে কোন পদ্ধতি উপযোগী?","o":["ঊর্ধ্বপাতন","পাতন","পরিস্রাবণ","ক্রোমাটোগ্রাফি"],"a":2},{"s":"Science","q":"সোডিয়ামের রাসায়নিক প্রতীক কোনটি?","o":["So","Sd","N","Na"],"a":3},{"s":"Science","q":"কোন গ্যাস চুনের পানিকে ঘোলা বা দুধের মতো সাদা করে?","o":["কার্বন ডাই-অক্সাইড","নাইট্রোজেন","হাইড্রোজেন","অক্সিজেন"],"a":0},{"s":"Science","q":"কার্বনের কোন রূপটি বিদ্যুৎ পরিবহন করতে পারে?","o":["হীরা","গ্রাফাইট","কাঠকয়লার ছাই","প্লাস্টিক"],"a":1},{"s":"Science","q":"বায়োগ্যাসে শতকরা কতভাগ মিথেন থাকে?","o":["৭০-৮০","৮০-৯০","৬০-৭০","৫০-৬০"],"a":2},{"s":"Science","q":"অক্সিজেনযুক্ত রক্ত সরবরাহ করে কোনটি?","o":["শিরা ও পালমোনারি শিরা","শিরা ও ধমনি","ধমনি ও পালমোনারি ধমনি","ধমনি ও পালমোনারি শিরা"],"a":3},{"s":"Science","q":"মানবদেহে কয়টি অস্থি থাকে?","o":["২০৬","২২৬","৩০৬","২১৬"],"a":0},{"s":"Science","q":"খাবারের কোন কার্বোহাইড্রেট কোনো পরিপাক ছাড়াই শরীরে শোষিত হয়?","o":["গ্লুকোজ","উপরের সবকটি","ফ্রুক্টোজ","গ্যালাক্টোজ"],"a":1},{"s":"Science","q":"মানবদেহে কয়টি বৃক্ক আছে?","o":["১টি","৩টি","২টি","৪টি"],"a":2},{"s":"Science","q":"উদ্ভিদকোষে সালোকসংশ্লেষণ ঘটে কোন অঙ্গাণুতে?","o":["মাইটোকন্ড্রিয়া","নিউক্লিয়াস","ভ্যাকুয়োল","ক্লোরোপ্লাস্ট"],"a":3},{"s":"Science","q":"মূল থেকে পাতায় পানি ও খনিজ লবণ পরিবহন করে কোন কলা?","o":["জাইলেম","প্যারেনকাইমা","ফ্লোয়েম","ক্যাম্বিয়াম"],"a":0},{"s":"Science","q":"ফুসফুস থেকে দেহকোষে অক্সিজেন বহন করে প্রধানত কোনটি?","o":["শ্বেত রক্তকণিকা","লোহিত রক্তকণিকা","অণুচক্রিকা","প্লাজমা"],"a":1},{"s":"Science","q":"অন্যান্য অন্তঃক্ষরা গ্রন্থির হরমোন নিঃসরণে উদ্দীপনা দেয় কোন গ্রন্থি?","o":["অগ্ন্যাশয়","থাইরয়েড গ্রন্থি","পিটুইটারি গ্রন্থি","লালাগ্রন্থি"],"a":2},{"s":"Science","q":"ছত্রাক কোন ধরনের জীব?","o":["প্রোক্যারিওটিক","ব্যাকটেরিয়া","ভাইরাস","ইউক্যারিওটিক"],"a":3},{"s":"Science","q":"হাইড্রা সাধারণত কোন অযৌন পদ্ধতিতে বংশবৃদ্ধি করে?","o":["মুকুলোদগম","দ্বিখণ্ডন","স্পোর গঠন","খণ্ডায়ন"],"a":0},{"s":"Science","q":"দেহের ভারসাম্য ও চলাচলের সমন্বয়ে প্রধান ভূমিকা রাখে মস্তিষ্কের কোন অংশ?","o":["সেরিব্রাম","সেরিবেলাম","মেডুলা","পিটুইটারি গ্রন্থি"],"a":1},{"s":"Science","q":"শীতে শরীর কাঁপে কেন?","o":["শরীরের তাপ ও বাহিরের তাপ সমান বলে","শরীরের রক্ত কম থাকে বলে","শরীরের তাপের চেয়ে বাহিরের তাপ কম বলে","শরীরে রক্ত বেশি থাকে বলে"],"a":2},{"s":"Science","q":"ম্যালেরিয়া রোগের জীবাণু কোনটি?","o":["ব্যাকটেরিয়া","ভাইরাস","ছত্রাক","প্লাজমোডিয়াম পরজীবী"],"a":3},{"s":"Science","q":"ম্যালেরিয়া প্রতিরোধে ঘুমানোর সময় কোনটি ব্যবহার করা উচিত?","o":["মশারি","ঘন পর্দা","সুগন্ধি","মোটা কম্বল"],"a":0},{"s":"Science","q":"হাম (মিজলস) কোন ধরনের জীবাণু দিয়ে হয়?","o":["ব্যাকটেরিয়া","ভাইরাস","পরজীবী","ছত্রাক"],"a":1},{"s":"Science","q":"ডায়রিয়ায় পানিশূন্যতা রোধে প্রধানত কী খাওয়ানো হয়?","o":["ভিটামিন সিরাপ","অ্যান্টিবায়োটিক","ওরাল স্যালাইন (ORS)","গ্লুকোজের বড়ি"],"a":2},{"s":"Science","q":"টিকা দেহে কী তৈরি করতে উদ্দীপনা দেয়?","o":["এনজাইম","অ্যান্টিবায়োটিক","হরমোন","অ্যান্টিবডি"],"a":3},{"s":"Science","q":"ভিটামিন সি-এর অভাবে কোন রোগ হয়?","o":["স্কার্ভি","রাতকানা","গলগণ্ড","রিকেটস"],"a":0},{"s":"Science","q":"সূর্যের আলো ত্বকে পড়লে দেহে কোন ভিটামিন তৈরি হয়?","o":["ভিটামিন সি","ভিটামিন ডি","ভিটামিন কে","ভিটামিন বি₁২"],"a":1},{"s":"Science","q":"বায়ুদূষণ কোন অঙ্গের রোগের ঝুঁকি বাড়ায়?","o":["ত্বক","চোখের লেন্স","ফুসফুস","অস্থি"],"a":2},{"s":"Science","q":"হাঁপানি বা অ্যাজমায় প্রধানত কী ঘটে?","o":["হাড় নরম হয়ে যায়","যকৃৎ বড় হয়ে যায়","রক্ত জমাট বাঁধে না","শ্বাসনালি প্রদাহিত ও সংকুচিত হয়"],"a":3},{"s":"Science","q":"পানি ফুটিয়ে পান করলে প্রধানত কী উপকার হয়?","o":["রোগসৃষ্টিকারী জীবাণু ধ্বংস হয়","পানিতে অক্সিজেন বাড়ে","পানির রং বদলে যায়","পানির লবণ দূর হয়"],"a":0},{"s":"Science","q":"জন্মের পর মায়ের প্রথম ঘন দুধ বা কলোস্ট্রাম শিশুর জন্য বিশেষ উপকারী কারণ এতে—","o":["কোনো পুষ্টি থাকে না","রোগ প্রতিরোধে সহায়ক অ্যান্টিবডি থাকে","চিনি বেশি থাকে","শুধু পানি থাকে"],"a":1}];
+  var BANGLA1_QUESTIONS = [{"s":"Bangla","q":"‘অন্ধের যষ্টি’ বাগধারার অর্থ—","o":["অন্ধকার","কাজ না করা","বোকামি","একমাত্র অবলম্বন"],"a":3},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["ষোড়ষ","ষোড়শ","ষোলশ","সোড়শ"],"a":1},{"s":"Bangla","q":"‘যা সহজে লাভ করা যায় না’—","o":["দুর্লভ","অসাধ্য","দুঃসাধ্য","সুলভ"],"a":0},{"s":"Bangla","q":"‘চোখের বালি’ বাগধারার অর্থ—","o":["অতি প্রিয়","চোখের রোগ","চক্ষুশূল","বন্ধু"],"a":2},{"s":"Bangla","q":"‘মনমাঝি’ এর ব্যাসবাক্য কোনটি?","o":["মান যে মাঝি","মন মাঝির ন্যায়","মনরূপ মাঝি","মন ও মাঝি"],"a":2},{"s":"Bangla","q":"কোনটি দেশি শব্দ?","o":["চুলা","তোষক","মুসেফ","কলম"],"a":0},{"s":"Bangla","q":"‘নিশা’ শব্দের সমার্থক কোনটি?","o":["প্রভাত","দিবস","সকাল","রজনী"],"a":3},{"s":"Bangla","q":"‘বিহঙ্গ’ শব্দের সমার্থক—","o":["ফুল","সাপ","মাছ","পাখি"],"a":3},{"s":"Bangla","q":"‘সূর্য’-এর সমার্থক শব্দ নয় কোনটি?","o":["অবনী","সবিতা","মিহির","আদিত্য"],"a":0},{"s":"Bangla","q":"‘যার অক্ষরজ্ঞান নেই’—","o":["দরিদ্র","বর্ণহীন","অজ্ঞ","নিরক্ষর"],"a":3},{"s":"Bangla","q":"‘ঋজু’ শব্দের বিপরীত কোনটি?","o":["সোজা","কঠিন","বক্র","সরল"],"a":2},{"s":"Bangla","q":"‘কারাগারের রোজনামচা’ বইটি কার রচিত?","o":["কাজী নজরুল ইসলাম","বঙ্গবন্ধু শেখ মুজিবুর রহমান","মওলানা আবদুল হামিদ খান ভাসানী","তাজউদ্দীন আহমেদ"],"a":1},{"s":"Bangla","q":"‘উন্নতি’ শব্দের বিপরীত—","o":["বিকাশ","প্রগতি","উন্নয়ন","অবনতি"],"a":3},{"s":"Bangla","q":"‘স্থাবর’ শব্দের বিপরীত কোনটি?","o":["জঙ্গম","অচল","ধ্রুব","স্থির"],"a":0},{"s":"Bangla","q":"বাংলা কাব্যে অমিত্রাক্ষর ছন্দের প্রবর্তন করেন কে?","o":["নির্মলেন্দু গুণ","মাইকেল মধুসূদন দত্ত","জ্যোতিরিন্দ্রনাথ ঠাকুর","সুকান্ত ভট্টাচার্য"],"a":1},{"s":"Bangla","q":"‘যা পূর্বে ঘটেনি’ এক কথায়—","o":["অদৃষ্টপূর্ব","অভূতপূর্ব","অবিস্মরণীয়","অনাগত"],"a":1},{"s":"Bangla","q":"‘অরণ্যে রোদন’ বাগধারার অর্থ—","o":["নিষ্ফল আবেদন","গভীর দুঃখ","শান্ত পরিবেশ","বনে বসবাস"],"a":0},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["উর্দ্ধ","ঊর্ধ্ব","উর্ধ্ব","ঊর্দ্ধ"],"a":1},{"s":"Bangla","q":"‘অর্ণব’ শব্দের সমার্থক কোনটি?","o":["নদী","পাহাড়","সমুদ্র","মেঘ"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["পীপীলিকা","পিপিলিকা","পিপীলিকা","পিপিলীকা"],"a":2}];
+  var BANGLA2_QUESTIONS = [{"s":"Bangla","q":"‘সমুদ্র হতে হিমালয় পর্যন্ত’ এক কথায়—","o":["আসমুদ্রহিমাচল","আসমুদ্রহিমালয়","হিমালয়সাগর","সমুদ্রহিমাচল"],"a":0},{"s":"Bangla","q":"‘উদয়’ শব্দের বিপরীত কোনটি?","o":["শেষ","প্রদোষ","অস্ত","সন্ধ্যা"],"a":2},{"s":"Bangla","q":"‘ধরণী’ শব্দের সমার্থক কোনটি?","o":["পৃথিবী","সাগর","বন","আকাশ"],"a":0},{"s":"Bangla","q":"বৈচিত্র্যময় ধ্বনি উচ্চারণের জন্য প্রধান ভূমিকা পালন করে কোনটি?","o":["তালু","জিহ্বা","দন্ত","ওষ্ঠ"],"a":1},{"s":"Bangla","q":"‘যার স্ত্রী মারা গেছে’—","o":["বিবাহিত","সপত্নীক","বিধবা","বিপত্নীক"],"a":3},{"s":"Bangla","q":"‘চশমা’ কোন ভাষার শব্দ?","o":["বাংলা","আরবি","পর্তুগিজ","ফারসি"],"a":3},{"s":"Bangla","q":"‘যা বলা হয়নি’ এক কথায়—","o":["অব্যক্ত","অনুক্ত","অকথ্য","উক্ত"],"a":1},{"s":"Bangla","q":"সঠিক বিপরীত শব্দযুগল কোনটি?","o":["অনন্ত-অন্ত","আবাহন-বিসর্জন","রাগ-অনুরাগ","অর্পণ-সমর্পণ"],"a":1},{"s":"Bangla","q":"‘আবির্ভাব’ শব্দের বিপরীত কোনটি?","o":["জন্ম","প্রকাশ","উদ্ভব","তিরোভাব"],"a":3},{"s":"Bangla","q":"কাজী নজরুল ইসলাম কী হিসেবে সাহিত্যে স্থায়ী আসন লাভ করেছেন?","o":["প্রেমের কবি","গীতি কবি","বিদ্রোহী কবি","সর্বহারা কবি"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["নিসীথিনী","নিশিথিনী","নিশীথীনি","নিশীথিনী"],"a":3},{"s":"Bangla","q":"‘ঘরের শত্রু বিভীষণ’ বলতে বোঝায়—","o":["সৎ ভাই","বিশ্বাসঘাতক আত্মীয়","ঘরের কাজ","রাক্ষস"],"a":1},{"s":"Bangla","q":"‘কুসুম’ শব্দের সমার্থক—","o":["ফুল","ফল","পাতা","কাঁটা"],"a":0},{"s":"Bangla","q":"‘নিন্দা’ শব্দের বিপরীত শব্দ—","o":["গ্লানি","অপবাদ","প্রশংসা","ঘৃণা"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["ক্রিতজ্ঞ","কৃতোজ্ঞ","কৃতজ্ঞ","কৃতগ্য"],"a":2},{"s":"Bangla","q":"‘শাঁখের করাত’ বাগধারার অর্থ কী?","o":["উভয় সংকট","সুখের সময়","খুব ধারালো","সহজ কাজ"],"a":0},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["মনিষী","মণীষী","মনীষী","মনিষি"],"a":2},{"s":"Bangla","q":"‘অনল’ শব্দের সমার্থক শব্দ—","o":["বায়ু","আগুন","জল","আকাশ"],"a":1},{"s":"Bangla","q":"‘তালপাতার সেপাই’ বলতে বোঝায়—","o":["কর্মঠ","অতি চালাক","বীর যোদ্ধা","অতিশয় দুর্বল"],"a":3},{"s":"Bangla","q":"‘বায়ান্নর দিনগুলো’ রচনায় ১৯৫২ সনে বঙ্গবন্ধুর কোন জীবনের কথা বিবৃত হয়েছে?","o":["জেল","রাজনৈতিক","পারিবারিক","সামাজিক"],"a":0}];
+  var BANGLA3_QUESTIONS = [{"s":"Bangla","q":"‘যিনি সব জানেন’—","o":["সর্বত্যাগী","সর্বভুক","সর্বগ্রাসী","সর্বজ্ঞ"],"a":3},{"s":"Bangla","q":"‘অসীম’ শব্দের বিপরীত—","o":["অনন্ত","বিশাল","সসীম","সীমাহীন"],"a":2},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["আপাদমস্তক","আপাদমস্থক","অপাদমস্তক","আপদমস্তক"],"a":0},{"s":"Bangla","q":"‘সুলভ’ শব্দের বিপরীত—","o":["দুর্লভ","সস্তা","সহজ","মূল্যবান"],"a":0},{"s":"Bangla","q":"‘পটল তোলা’ বাগধারার অর্থ কী?","o":["ব্যবসা করা","সবজি তোলা","মারা যাওয়া","হাসা"],"a":2},{"s":"Bangla","q":"‘রাষ্ট্রপতি’ কোন লিঙ্গ?","o":["উভয় লিঙ্গ","স্ত্রীলিঙ্গ","পুংলিঙ্গ","নিত্যলিঙ্গ"],"a":3},{"s":"Bangla","q":"কোনটি অকর্মক ক্রিয়ার উদাহরণ?","o":["আমি ভাত খেয়ে ঘুমাব","তারা ভাত খায়","বাবা মেয়েকে চাঁদ দেখাচ্ছেন","সে খায়"],"a":3},{"s":"Bangla","q":"‘যে ঈশ্বর মানে না’—","o":["দার্শনিক","নাস্তিক","আস্তিক","ধার্মিক"],"a":1},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["সমিচিন","সমিচীন","সমীচীন","সমীচিন"],"a":2},{"s":"Bangla","q":"‘গোঁফ খেজুরে’ কথাটির অর্থ—","o":["ধনী","অলস","ভীতু","পরিশ্রমী"],"a":1},{"s":"Bangla","q":"শুদ্ধ বানান কোনটি?","o":["বৃহষ্পতি","ব্রিহস্পতি","বৃহস্পতী","বৃহস্পতি"],"a":3},{"s":"Bangla","q":"‘রক্ষকই ভক্ষক’ বাক্যটি কোন জাতীয় বাক্য?","o":["মিশ্র বাক্য","সরল বাক্য","যৌগিক বাক্য","জটিল বাক্য"],"a":1},{"s":"Bangla","q":"‘উদার’ শব্দের বিপরীতার্থক শব্দ?","o":["সংকীর্ণ","সাবলীল","মহান","অসৎ"],"a":0},{"s":"Bangla","q":"‘তটিনী’ শব্দের অর্থ কী?","o":["সমুদ্র","নদী","পর্বত","আকাশ"],"a":1},{"s":"Bangla","q":"‘চন্দ্র’ শব্দের সমার্থক কোনটি?","o":["শশী","রবি","হিরণ","মিহির"],"a":0},{"s":"Bangla","q":"‘ডুমুরের ফুল’ বাগধারার অর্থ—","o":["দুর্লভ বস্তু","সুগন্ধি","সস্তা জিনিস","সুন্দর বস্তু"],"a":0},{"s":"Bangla","q":"‘নাটিকা’ কোন অর্থে স্ত্রীবাচক?","o":["বৃহদার্থে","সমার্থে","ক্ষুদ্রার্থে","বিপরীতার্থে"],"a":2},{"s":"Bangla","q":"‘মধুরতা’ কোন ধরনের শব্দ?","o":["সর্বনাম","বিশেষণ","অব্যয়","গুণবাচক বিশেষ্য"],"a":3},{"s":"Bangla","q":"‘গজ’ শব্দের অর্থ—","o":["ঘোড়া","হাতি","সিংহ","হরিণ"],"a":1},{"s":"Bangla","q":"‘যে উপকারীর অপকার করে’—","o":["অকৃতজ্ঞ","উপকারী","কৃতঘ্ন","কৃতজ্ঞ"],"a":2}];
 
   function makeExam(cfg){
     var st = { answers: [], current: 0, startedAt: 0, timerId: null, elapsed: 0,
@@ -1744,6 +2041,39 @@
     timeTaken: "sc4TimeTaken", subjectBars: "sc4SubjectBars", review: "sc4Review",
     startBtn: "sc4StartBtn", retakeBtns: ["sc4RetakeBtn", "sc4RetakeBtn2"], backBtn: "sc4BackBtn",
     questions: SCI4_QUESTIONS, duration: 30 * 60, subjects: { "Science": "বিজ্ঞান" }, passMark: null
+  });
+  makeExam({
+    shell: "banglaExam", start: "bgStart", exam: "bgExam", result: "bgResult",
+    timer: "bgTimer", progressText: "bgProgressText", progressFill: "bgProgressFill",
+    qNo: "bgQNo", qSubject: "bgQSubject", qText: "bgQText", options: "bgOptions",
+    prev: "bgPrevBtn", clear: "bgClearBtn", next: "bgNextBtn", submit: "bgSubmitBtn",
+    palette: "bgPalette", score: "bgScore", resultLine: "bgResultLine",
+    correct: "bgCorrectCount", wrong: "bgWrongCount", blank: "bgBlankCount",
+    timeTaken: "bgTimeTaken", subjectBars: "bgSubjectBars", review: "bgReview",
+    startBtn: "bgStartBtn", retakeBtns: ["bgRetakeBtn", "bgRetakeBtn2"], backBtn: "bgBackBtn",
+    questions: BANGLA1_QUESTIONS, duration: 15 * 60, subjects: { "Bangla": "বাংলা" }, passMark: null
+  });
+  makeExam({
+    shell: "banglaExam2", start: "bg2Start", exam: "bg2Exam", result: "bg2Result",
+    timer: "bg2Timer", progressText: "bg2ProgressText", progressFill: "bg2ProgressFill",
+    qNo: "bg2QNo", qSubject: "bg2QSubject", qText: "bg2QText", options: "bg2Options",
+    prev: "bg2PrevBtn", clear: "bg2ClearBtn", next: "bg2NextBtn", submit: "bg2SubmitBtn",
+    palette: "bg2Palette", score: "bg2Score", resultLine: "bg2ResultLine",
+    correct: "bg2CorrectCount", wrong: "bg2WrongCount", blank: "bg2BlankCount",
+    timeTaken: "bg2TimeTaken", subjectBars: "bg2SubjectBars", review: "bg2Review",
+    startBtn: "bg2StartBtn", retakeBtns: ["bg2RetakeBtn", "bg2RetakeBtn2"], backBtn: "bg2BackBtn",
+    questions: BANGLA2_QUESTIONS, duration: 15 * 60, subjects: { "Bangla": "বাংলা" }, passMark: null
+  });
+  makeExam({
+    shell: "banglaExam3", start: "bg3Start", exam: "bg3Exam", result: "bg3Result",
+    timer: "bg3Timer", progressText: "bg3ProgressText", progressFill: "bg3ProgressFill",
+    qNo: "bg3QNo", qSubject: "bg3QSubject", qText: "bg3QText", options: "bg3Options",
+    prev: "bg3PrevBtn", clear: "bg3ClearBtn", next: "bg3NextBtn", submit: "bg3SubmitBtn",
+    palette: "bg3Palette", score: "bg3Score", resultLine: "bg3ResultLine",
+    correct: "bg3CorrectCount", wrong: "bg3WrongCount", blank: "bg3BlankCount",
+    timeTaken: "bg3TimeTaken", subjectBars: "bg3SubjectBars", review: "bg3Review",
+    startBtn: "bg3StartBtn", retakeBtns: ["bg3RetakeBtn", "bg3RetakeBtn2"], backBtn: "bg3BackBtn",
+    questions: BANGLA3_QUESTIONS, duration: 15 * 60, subjects: { "Bangla": "বাংলা" }, passMark: null
   });
 
   renderCourses();
