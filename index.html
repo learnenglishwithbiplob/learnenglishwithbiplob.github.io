@@ -166,7 +166,9 @@
   .selected-line b{color:var(--teal-deep)}
   .selected-line span{color:var(--muted)}
   .subject-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:18px}
-  .subject-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:22px; display:flex; flex-direction:column; gap:10px}
+  .subject-card{background:var(--surface); border:1.5px solid var(--line); border-radius:var(--radius); padding:22px; display:flex; flex-direction:column; gap:10px; cursor:pointer; transition:border-color .15s ease, box-shadow .15s ease}
+  .subject-card:hover{border-color:var(--teal); box-shadow:var(--shadow)}
+  .subject-card.live{border-color:var(--teal)}
   .subject-head{display:flex; justify-content:space-between; align-items:flex-start; gap:12px}
   .subject-head h3{font-size:1.2rem}
   .marks{text-align:center; background:var(--surface-2); border-radius:14px; padding:6px 14px; flex:none}
@@ -174,7 +176,15 @@
   .marks span{font-size:.78rem; color:var(--muted)}
   .topics{display:flex; flex-wrap:wrap; gap:7px}
   .topic{background:var(--bg); border:1px solid var(--line); color:var(--muted); font-size:.86rem; padding:3px 11px; border-radius:999px}
-  .subject-actions{display:flex; gap:10px; margin-top:auto; padding-top:8px; flex-wrap:wrap}
+  .subject-actions{display:flex; flex-direction:column; gap:10px; margin-top:auto; padding-top:10px}
+  .exam-cta{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; width:100%; background:var(--teal); color:#fff; border:1.5px solid var(--teal); border-radius:16px; padding:15px 16px; font-weight:800; font-size:1.14rem; line-height:1.45; text-align:center; text-decoration:none; min-height:64px; transition:background .15s ease, transform .12s ease}
+  .exam-cta small{font-size:.87rem; font-weight:600; opacity:.94; line-height:1.5}
+  .exam-cta:hover{background:var(--teal-deep); color:#fff}
+  .exam-cta:active{transform:scale(.985)}
+  @media (prefers-color-scheme: dark){ .exam-cta{color:#06231f} .exam-cta:hover{background:var(--teal); color:#06231f} }
+  .exam-cta.soon{background:var(--amber-soft); border:1.5px dashed var(--amber); color:var(--amber)}
+  .exam-cta.soon:hover{background:var(--amber-soft); color:var(--amber)}
+  .subject-actions .mini-btn{flex:none; width:100%}
   .mini-btn{
     flex:1; border-radius:12px; border:1.5px dashed var(--line); background:transparent;
     color:var(--muted); font-weight:600; font-size:.93rem; padding:10px 8px; min-height:44px;
@@ -288,15 +298,26 @@
   .mt-rules{margin:0 0 22px;padding-left:1.2rem;color:var(--muted)}
   .mt-rules li{margin:4px 0}
   .mt-rules b{color:var(--ink)}
+  .btn-cta{width:100%;max-width:580px;flex-direction:column;gap:2px;padding:16px 22px;font-size:1.18rem;font-weight:800;line-height:1.45;border-radius:16px;min-height:68px}
+  .btn-cta small{font-size:.88rem;font-weight:600;opacity:.94}
+  .exam-type .exam-cta{margin-top:12px}
   .mt-hidden{display:none!important}
   #scienceExam{margin-top:24px}
   #scienceExam2,#scienceExam3,#scienceExam4{margin-top:24px}
   #banglaExam,#banglaExam2,#banglaExam3{margin-top:24px}
   #englishExam,#englishExam2,#englishExam3,#englishExam4,#englishExam5{margin-top:24px}
   #mathExam,#mathExam2,#mathExam3{margin-top:24px}
-  .sci-nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:24px;font-weight:700;color:var(--teal-deep)}
-  .sci-nav a{background:var(--surface);border:1.5px solid var(--line);color:var(--teal-deep);text-decoration:none;font-weight:700;font-size:.95rem;padding:9px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
-  .sci-nav a:hover{border-color:var(--teal);background:var(--teal-soft)}
+  .sci-nav{background:var(--surface);border:1.5px solid var(--teal);border-radius:20px;padding:18px;margin-top:24px;scroll-margin-top:96px}
+  .sci-nav-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .sci-nav-head strong{font-size:1.12rem;color:var(--teal-deep)}
+  .sci-nav-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}
+  .sci-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--teal);border:1.5px solid var(--teal);color:#fff;text-decoration:none;text-align:center;padding:14px 14px;border-radius:16px;min-height:82px;line-height:1.45;transition:background .15s ease,transform .12s ease}
+  .sci-nav a:hover{background:var(--teal-deep);color:#fff}
+  .sci-nav a:active{transform:scale(.985)}
+  @media (prefers-color-scheme: dark){ .sci-nav a{color:#06231f} .sci-nav a:hover{background:var(--teal);color:#06231f} }
+  .mt-link-title{font-size:.92rem;font-weight:700;opacity:.95}
+  .mt-link-cta{font-size:1.08rem;font-weight:800}
+  .mt-link-meta{font-size:.85rem;font-weight:600;opacity:.94}
   .sci-nav-note{color:var(--muted);font-weight:600;font-size:.92rem}
   .mt-dist.three{grid-template-columns:repeat(3,1fr)}
   .exam-timer.low{background:var(--coral-soft); color:var(--coral)}
@@ -402,6 +423,10 @@
     .stat b{font-size:1.3rem}
     .stat span{font-size:.82rem}
     .steps,.road-grid{grid-template-columns:1fr}
+    .subject-grid,.slot-grid{grid-template-columns:1fr}
+    .sci-nav{padding:16px 14px;scroll-margin-top:176px}
+    .sci-nav-links{grid-template-columns:1fr}
+    .exam-cta{font-size:1.1rem}
     .bar-row{grid-template-columns:104px 1fr 44px}
     .panel{padding:20px}
   }
@@ -512,7 +537,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>বিষয়ভিত্তিক প্রস্তুতি</h2>
-        <p>প্রতিটি বিষয়ের জন্য বিষয়ভিত্তিক পরীক্ষা ও PDF নোটের আলাদা জায়গা রাখা হয়েছে। Diploma in Nursing-এর বিজ্ঞান বিষয়ে চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলা বিষয়ে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) English বিষয়ে পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, জমা দেওয়ার পর উত্তরের ব্যাখ্যাসহ রিভিউ) এবং সাধারণ গণিতে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ২০ মিনিট, জমা দেওয়ার পর উত্তরের ব্যাখ্যাসহ রিভিউ) এখনই দেওয়া যাচ্ছে; বাকি বিষয়ের প্রশ্ন ও নোট ধাপে ধাপে যোগ করা হবে।</p>
+        <p>প্রতিটি বিষয়ের জন্য বিষয়ভিত্তিক পরীক্ষা ও PDF নোটের আলাদা জায়গা রাখা হয়েছে। Diploma in Nursing-এর বিজ্ঞান বিষয়ে চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলা বিষয়ে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) English বিষয়ে পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, জমা দেওয়ার পর উত্তরের ব্যাখ্যাসহ রিভিউ) এবং সাধারণ গণিতে তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ২০ মিনিট, জমা দেওয়ার পর উত্তরের ব্যাখ্যাসহ রিভিউ) এখনই দেওয়া যাচ্ছে; বাকি বিষয়ের প্রশ্ন ও নোট ধাপে ধাপে যোগ করা হবে। <strong>পরীক্ষা দিতে চাইলে বিষয়ের কার্ডের সবুজ বাটনে চাপ দিন</strong> — পুরো কার্ডে চাপ দিলেও পরীক্ষার জায়গায় নিয়ে যাবে।</p>
       </div>
       <div class="selected-line">
         <span>নির্বাচিত কোর্স:</span> <b id="selectedCourseName">—</b>
@@ -521,12 +546,13 @@
       <div class="subject-grid" id="subjectGrid"></div>
 
       <nav class="sci-nav" id="scienceNav" aria-label="বিজ্ঞান মডেল টেস্টসমূহ">
-        <span>বিজ্ঞান মডেল টেস্ট:</span>
-        <a href="#scienceExam">মডেল টেস্ট ১</a>
-        <a href="#scienceExam2">মডেল টেস্ট ২</a>
-        <a href="#scienceExam3">মডেল টেস্ট ৩</a>
-        <a href="#scienceExam4">মডেল টেস্ট ৪</a>
-        <span class="sci-nav-note">প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</span>
+        <div class="sci-nav-head"><strong>বিজ্ঞান মডেল টেস্ট</strong><span class="sci-nav-note">যে মডেল টেস্টটি দিতে চান, সেটির সবুজ বাটনে চাপ দিন · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</span></div>
+        <div class="sci-nav-links">
+          <a href="#scienceExam"><span class="mt-link-title">বিজ্ঞান মডেল টেস্ট ১</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">৫০ প্রশ্ন · ৩০ মিনিট</span></a>
+          <a href="#scienceExam2"><span class="mt-link-title">বিজ্ঞান মডেল টেস্ট ২</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">৫০ প্রশ্ন · ৩০ মিনিট</span></a>
+          <a href="#scienceExam3"><span class="mt-link-title">বিজ্ঞান মডেল টেস্ট ৩</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">৫০ প্রশ্ন · ৩০ মিনিট</span></a>
+          <a href="#scienceExam4"><span class="mt-link-title">বিজ্ঞান মডেল টেস্ট ৪</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">৫০ প্রশ্ন · ৩০ মিনিট</span></a>
+        </div>
       </nav>
 
       <div class="mt-shell" id="scienceExam">
@@ -547,7 +573,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (৫০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="scStartBtn">বিজ্ঞান মডেল টেস্ট ১ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="scStartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বিজ্ঞান মডেল টেস্ট ১ শুরু হবে · ৫০ প্রশ্ন · ৩০ মিনিট</small></button>
         </div>
 
         <!-- science exam screen -->
@@ -639,7 +665,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (৫০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="sc2StartBtn">বিজ্ঞান মডেল টেস্ট ২ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="sc2StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বিজ্ঞান মডেল টেস্ট ২ শুরু হবে · ৫০ প্রশ্ন · ৩০ মিনিট</small></button>
         </div>
 
         <!-- science test 2 exam screen -->
@@ -731,7 +757,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (৫০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="sc3StartBtn">বিজ্ঞান মডেল টেস্ট ৩ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="sc3StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বিজ্ঞান মডেল টেস্ট ৩ শুরু হবে · ৫০ প্রশ্ন · ৩০ মিনিট</small></button>
         </div>
 
         <!-- science test 3 exam screen -->
@@ -823,7 +849,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (৫০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="sc4StartBtn">বিজ্ঞান মডেল টেস্ট ৪ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="sc4StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বিজ্ঞান মডেল টেস্ট ৪ শুরু হবে · ৫০ প্রশ্ন · ৩০ মিনিট</small></button>
         </div>
 
         <!-- science test 4 exam screen -->
@@ -898,11 +924,12 @@
       </div>
 
       <nav class="sci-nav" id="banglaNav" aria-label="বাংলা মডেল টেস্টসমূহ">
-        <span>বাংলা মডেল টেস্ট:</span>
-        <a href="#banglaExam">মডেল টেস্ট ১</a>
-        <a href="#banglaExam2">মডেল টেস্ট ২</a>
-        <a href="#banglaExam3">মডেল টেস্ট ৩</a>
-        <span class="sci-nav-note">প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</span>
+        <div class="sci-nav-head"><strong>বাংলা মডেল টেস্ট</strong><span class="sci-nav-note">যে মডেল টেস্টটি দিতে চান, সেটির সবুজ বাটনে চাপ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</span></div>
+        <div class="sci-nav-links">
+          <a href="#banglaExam"><span class="mt-link-title">বাংলা মডেল টেস্ট ১</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট</span></a>
+          <a href="#banglaExam2"><span class="mt-link-title">বাংলা মডেল টেস্ট ২</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট</span></a>
+          <a href="#banglaExam3"><span class="mt-link-title">বাংলা মডেল টেস্ট ৩</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট</span></a>
+        </div>
       </nav>
 
       <div class="mt-shell" id="banglaExam">
@@ -923,7 +950,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="bgStartBtn">বাংলা মডেল টেস্ট ১ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="bgStartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বাংলা মডেল টেস্ট ১ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট</small></button>
         </div>
 
         <!-- bangla test 1 exam screen -->
@@ -1015,7 +1042,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="bg2StartBtn">বাংলা মডেল টেস্ট ২ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="bg2StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বাংলা মডেল টেস্ট ২ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট</small></button>
         </div>
 
         <!-- bangla test 2 exam screen -->
@@ -1107,7 +1134,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="bg3StartBtn">বাংলা মডেল টেস্ট ৩ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="bg3StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বাংলা মডেল টেস্ট ৩ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট</small></button>
         </div>
 
         <!-- bangla test 3 exam screen -->
@@ -1182,13 +1209,14 @@
       </div>
 
       <nav class="sci-nav" id="englishNav" aria-label="English মডেল টেস্টসমূহ">
-        <span>English মডেল টেস্ট:</span>
-        <a href="#englishExam">মডেল টেস্ট ১</a>
-        <a href="#englishExam2">মডেল টেস্ট ২</a>
-        <a href="#englishExam3">মডেল টেস্ট ৩</a>
-        <a href="#englishExam4">মডেল টেস্ট ৪</a>
-        <a href="#englishExam5">মডেল টেস্ট ৫</a>
-        <span class="sci-nav-note">প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · উত্তরের ব্যাখ্যাসহ</span>
+        <div class="sci-nav-head"><strong>English মডেল টেস্ট</strong><span class="sci-nav-note">যে মডেল টেস্টটি দিতে চান, সেটির সবুজ বাটনে চাপ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · উত্তরের ব্যাখ্যাসহ</span></div>
+        <div class="sci-nav-links">
+          <a href="#englishExam"><span class="mt-link-title">English মডেল টেস্ট ১</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
+          <a href="#englishExam2"><span class="mt-link-title">English মডেল টেস্ট ২</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
+          <a href="#englishExam3"><span class="mt-link-title">English মডেল টেস্ট ৩</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
+          <a href="#englishExam4"><span class="mt-link-title">English মডেল টেস্ট ৪</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
+          <a href="#englishExam5"><span class="mt-link-title">English মডেল টেস্ট ৫</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
+        </div>
       </nav>
 
       <div class="mt-shell" id="englishExam">
@@ -1209,7 +1237,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="enStartBtn">English মডেল টেস্ট ১ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="enStartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>English মডেল টেস্ট ১ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- english test 1 exam screen -->
@@ -1300,7 +1328,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="en2StartBtn">English মডেল টেস্ট ২ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="en2StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>English মডেল টেস্ট ২ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- english test 2 exam screen -->
@@ -1391,7 +1419,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="en3StartBtn">English মডেল টেস্ট ৩ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="en3StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>English মডেল টেস্ট ৩ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- english test 3 exam screen -->
@@ -1482,7 +1510,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="en4StartBtn">English মডেল টেস্ট ৪ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="en4StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>English মডেল টেস্ট ৪ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- english test 4 exam screen -->
@@ -1573,7 +1601,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="en5StartBtn">English মডেল টেস্ট ৫ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="en5StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>English মডেল টেস্ট ৫ শুরু হবে · ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- english test 5 exam screen -->
@@ -1648,11 +1676,12 @@
       </div>
 
       <nav class="sci-nav" id="mathNav" aria-label="গণিত মডেল টেস্টসমূহ">
-        <span>গণিত মডেল টেস্ট:</span>
-        <a href="#mathExam">মডেল টেস্ট ১</a>
-        <a href="#mathExam2">মডেল টেস্ট ২</a>
-        <a href="#mathExam3">মডেল টেস্ট ৩</a>
-        <span class="sci-nav-note">প্রতিটি ২০ প্রশ্ন · ২০ মিনিট · উত্তরের ব্যাখ্যাসহ</span>
+        <div class="sci-nav-head"><strong>গণিত মডেল টেস্ট</strong><span class="sci-nav-note">যে মডেল টেস্টটি দিতে চান, সেটির সবুজ বাটনে চাপ দিন · প্রতিটি ২০ প্রশ্ন · ২০ মিনিট · উত্তরের ব্যাখ্যাসহ</span></div>
+        <div class="sci-nav-links">
+          <a href="#mathExam"><span class="mt-link-title">গণিত মডেল টেস্ট ১</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
+          <a href="#mathExam2"><span class="mt-link-title">গণিত মডেল টেস্ট ২</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
+          <a href="#mathExam3"><span class="mt-link-title">গণিত মডেল টেস্ট ৩</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
+        </div>
       </nav>
 
       <div class="mt-shell" id="mathExam">
@@ -1673,7 +1702,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="maStartBtn">গণিত মডেল টেস্ট ১ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="maStartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>গণিত মডেল টেস্ট ১ শুরু হবে · ২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- math test 1 exam screen -->
@@ -1764,7 +1793,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="ma2StartBtn">গণিত মডেল টেস্ট ২ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="ma2StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>গণিত মডেল টেস্ট ২ শুরু হবে · ২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- math test 2 exam screen -->
@@ -1855,7 +1884,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর (২০-এর মধ্যে), সঠিক-ভুলের হিসাব এবং প্রতিটি প্রশ্নের সঠিক উত্তর ও <b>ব্যাখ্যা</b> দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="ma3StartBtn">গণিত মডেল টেস্ট ৩ শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="ma3StartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>গণিত মডেল টেস্ট ৩ শুরু হবে · ২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</small></button>
         </div>
 
         <!-- math test 3 exam screen -->
@@ -1989,10 +2018,10 @@
           </div>
           <h3>বিষয়ভিত্তিক পরীক্ষা</h3>
           <p>বিজ্ঞান, বাংলা, English, গণিত ও সাধারণ জ্ঞান — প্রতিটি বিষয়ের আলাদা পরীক্ষা, দুর্বল বিষয়ে বেশি অনুশীলনের জন্য। বিজ্ঞানের চারটি মডেল টেস্ট (প্রতিটি ৫০ প্রশ্ন, ৩০ মিনিট), বাংলার তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট) English-এর পাঁচটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ১৫ মিনিট, উত্তরের ব্যাখ্যাসহ) এবং সাধারণ গণিতের তিনটি মডেল টেস্ট (প্রতিটি ২০ প্রশ্ন, ২০ মিনিট, উত্তরের ব্যাখ্যাসহ) এখনই দেওয়া যাচ্ছে।</p>
-          <a class="live-badge" href="#scienceExam">বিজ্ঞান মডেল টেস্ট ১–৪ · প্রতিটি ৫০ প্রশ্ন · এখনই দিন ↑</a>
-          <a class="live-badge" href="#banglaExam">বাংলা মডেল টেস্ট ১–৩ · প্রতিটি ২০ প্রশ্ন · এখনই দিন ↑</a>
-          <a class="live-badge" href="#englishExam">English মডেল টেস্ট ১–৫ · প্রতিটি ২০ প্রশ্ন · এখনই দিন ↑</a>
-          <a class="live-badge" href="#mathExam">গণিত মডেল টেস্ট ১–৩ · প্রতিটি ২০ প্রশ্ন · এখনই দিন ↑</a>
+          <a class="exam-cta" href="#scienceNav"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বিজ্ঞান মডেল টেস্ট ১–৪ · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</small></a>
+          <a class="exam-cta" href="#banglaNav"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>বাংলা মডেল টেস্ট ১–৩ · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</small></a>
+          <a class="exam-cta" href="#englishNav"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>English মডেল টেস্ট ১–৫ · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</small></a>
+          <a class="exam-cta" href="#mathNav"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>গণিত মডেল টেস্ট ১–৩ · প্রতিটি ২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</small></a>
         </div>
         <div class="exam-type">
           <div class="course-icon" aria-hidden="true">
@@ -2008,7 +2037,7 @@
           </div>
           <h3>পূর্ণাঙ্গ মডেল টেস্ট</h3>
           <p>আসল পরীক্ষার মতো ১০০ নম্বরের পূর্ণাঙ্গ মডেল টেস্ট — ৬০ মিনিটের countdownসহ, জমা দেওয়ার আগে সঠিক উত্তর দেখানো হবে না।</p>
-          <span class="live-badge">Model Test 1 · এখনই পরীক্ষা দিন ↓</span>
+          <a class="exam-cta" href="#modelTest1"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>Model Test 1 · ১০০ প্রশ্ন · ৬০ মিনিট</small></a>
         </div>
       </div>
 
@@ -2032,7 +2061,7 @@
             <li><b>নেগেটিভ মার্কিং নেই</b> — ভুল উত্তরে নম্বর কাটা যাবে না, তাই সব প্রশ্নের উত্তর দেওয়ার চেষ্টা করুন।</li>
             <li>জমা দেওয়ার পর মোট নম্বর, বিষয়ভিত্তিক ফলাফল এবং প্রতিটি প্রশ্নের সঠিক উত্তর দেখা যাবে।</li>
           </ul>
-          <button type="button" class="btn btn-primary" id="mtStartBtn">পরীক্ষা শুরু করুন (Start Exam)</button>
+          <button type="button" class="btn btn-primary btn-cta" id="mtStartBtn"><span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>Model Test 1 শুরু হবে · ১০০ প্রশ্ন · ৬০ মিনিট</small></button>
         </div>
 
         <!-- exam screen -->
@@ -2366,31 +2395,27 @@
       var isBanglaExam = state.course === "diploma" && s.key === "bangla";
       var isEnglishExam = state.course === "diploma" && s.key === "english";
       var isMathExam = state.course === "diploma" && s.key === "math";
+      var hasExam = isScienceExam || isBanglaExam || isEnglishExam || isMathExam;
+      var examMeta = isScienceExam ? "বিজ্ঞান মডেল টেস্ট ১–৪ চালু · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট"
+        : isBanglaExam ? "বাংলা মডেল টেস্ট ১–৩ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট"
+        : isEnglishExam ? "English মডেল টেস্ট ১–৫ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ"
+        : isMathExam ? "গণিত মডেল টেস্ট ১–৩ চালু · প্রতিটি ২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ"
+        : s.name + " পরীক্ষা শীঘ্রই আসছে";
       var card = document.createElement("div");
-      card.className = "subject-card";
+      card.className = "subject-card" + (hasExam ? " live" : "");
+      card.title = "পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন";
       card.innerHTML =
         '<div class="subject-head"><h3>' + s.name + '</h3>' +
         '<div class="marks"><b>' + bn(s.marks) + '</b><span>নম্বর</span></div></div>' +
         '<div class="topics">' + s.topics.map(function(t){ return '<span class="topic">' + t + "</span>"; }).join("") + '</div>' +
-        (isScienceExam ? '<div><span class="live-badge">বিজ্ঞান মডেল টেস্ট ১–৪ চালু · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</span></div>' : '') +
-        (isBanglaExam ? '<div><span class="live-badge">বাংলা মডেল টেস্ট ১–৩ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</span></div>' : '') +
-        (isEnglishExam ? '<div><span class="live-badge">English মডেল টেস্ট ১–৫ চালু · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></div>' : '') +
-        (isMathExam ? '<div><span class="live-badge">গণিত মডেল টেস্ট ১–৩ চালু · প্রতিটি ২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></div>' : '') +
         '<div class="subject-actions">' +
-          (isScienceExam
-            ? '<button type="button" class="mini-btn primary" data-act="exam">বিজ্ঞান মডেল টেস্ট ১–৪ দিন · প্রতিটি ৫০ প্রশ্ন · ৩০ মিনিট</button>'
-            : isBanglaExam
-            ? '<button type="button" class="mini-btn primary" data-act="exam">বাংলা মডেল টেস্ট ১–৩ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</button>'
-            : isEnglishExam
-            ? '<button type="button" class="mini-btn primary" data-act="exam">English মডেল টেস্ট ১–৫ দিন · প্রতিটি ২০ প্রশ্ন · ১৫ মিনিট</button>'
-            : isMathExam
-            ? '<button type="button" class="mini-btn primary" data-act="exam">গণিত মডেল টেস্ট ১–৩ দিন · প্রতিটি ২০ প্রশ্ন · ২০ মিনিট</button>'
-            : '<button type="button" class="mini-btn" data-act="exam">অধ্যায়ভিত্তিক পরীক্ষা · শীঘ্রই</button>') +
+          '<button type="button" class="exam-cta' + (hasExam ? "" : " soon") + '" data-act="exam">' +
+            '<span>পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><small>' + examMeta + '</small></button>' +
           '<button type="button" class="mini-btn" data-act="pdf">PDF নোট · শীঘ্রই</button>' +
         '</div>';
-      card.querySelector('[data-act="exam"]').addEventListener("click", function(){
+      function goToExam(){
         if (isScienceExam){
-          document.getElementById("scienceExam").scrollIntoView({ behavior: "smooth", block: "start" });
+          document.getElementById("scienceNav").scrollIntoView({ behavior: "smooth", block: "start" });
         } else if (isBanglaExam){
           document.getElementById("banglaNav").scrollIntoView({ behavior: "smooth", block: "start" });
         } else if (isEnglishExam){
@@ -2400,6 +2425,11 @@
         } else {
           toast(s.name + " বিষয়ের প্রশ্ন এখনো যোগ করা হয়নি — শীঘ্রই আসছে।");
         }
+      }
+      card.querySelector('[data-act="exam"]').addEventListener("click", goToExam);
+      card.addEventListener("click", function(ev){
+        if (ev.target.closest("[data-act]")) return;
+        goToExam();
       });
       card.querySelector('[data-act="pdf"]').addEventListener("click", function(){
         state.pdf = s.key;
