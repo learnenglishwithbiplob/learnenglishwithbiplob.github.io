@@ -297,6 +297,8 @@
   .slot-card h3{font-size:1.1rem; margin-bottom:3px}
   .slot-card p{color:var(--muted); font-size:.94rem}
   .slot-card .soon-badge{margin-top:9px}
+  .slot-card.real{border-style:solid;border-color:var(--teal)}
+  .pdf-dl-btn{margin-top:12px}
   .post-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px}
   .post-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px}
   .post-cat{color:var(--coral); font-weight:700; font-size:.88rem; margin-bottom:8px}
@@ -687,7 +689,7 @@
         </a>
         <a class="entry-card" id="entryPdf" href="#/nursing/diploma/pdf">
           <h3>PDF নোট ও সাজেশন</h3>
-          <p>বিষয় অনুযায়ী PDF নোটের জায়গা — শীঘ্রই আসছে।</p>
+          <p>বিষয় অনুযায়ী PDF নোট — গণিতের ১০০ প্রশ্নের PDF এখনই ডাউনলোড করা যাচ্ছে।</p>
           <span class="cat-go">ভেতরে যান →</span>
         </a>
         <a class="entry-card" id="entryPosts" href="#/nursing/diploma/posts">
@@ -753,6 +755,7 @@
                   <a href="#/nursing/diploma/math/mathExam5"><span class="mt-link-title">গণিত মডেল টেস্ট ৫</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
                   <a href="#/nursing/diploma/math/mathExam6"><span class="mt-link-title">গণিত মডেল টেস্ট ৬</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
                   <a href="#/nursing/diploma/math/mathExam7"><span class="mt-link-title">গণিত মডেল টেস্ট ৭</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
+                  <a href="#/nursing/diploma/pdf"><span class="mt-link-title">সাধারণ গণিত ১০০টি গুরুত্বপূর্ণ প্রশ্ন (পর্ব ১) — PDF</span><span class="mt-link-cta">PDF ডাউনলোড করতে এখানে চাপ দিন</span><span class="mt-link-meta">সমাধান ও শর্টকাট টেকনিকসহ · ৩৬ পৃষ্ঠা</span></a>
                 </div>
               </nav>
         <div class="empty-box mt-hidden" id="subjectSoon">
@@ -2817,8 +2820,8 @@
   <section class="block" id="pdf">
     <div class="wrap">
       <div class="sec-head">
-        <h2>PDF নোট ও সাজেশন <span class="soon-badge">শীঘ্রই আসছে</span></h2>
-        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো থাকবে। কোন বিষয়ের নোট খুঁজছেন, তা বেছে নিয়ে দেখুন কোন কোন নোট যোগ করা হবে।</p>
+        <h2>PDF নোট ও সাজেশন</h2>
+        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিতের PDF এখনই ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
       </div>
       <div class="chips" id="pdfChips" role="group" aria-label="PDF বিষয় নির্বাচন"></div>
       <div class="slot-grid" id="pdfGrid"></div>
@@ -3197,6 +3200,29 @@
     });
   }
 
+  function downloadMathPdf(){
+    var btn = document.getElementById("mathPdfDownloadBtn");
+    function save(){
+      var bin = atob(window.MATH_PDF_B64);
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      var url = URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "সাধারণ-গণিত-১০০-প্রশ্ন-সমাধানসহ-পর্ব-১.pdf";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+      if (btn) btn.textContent = "PDF ডাউনলোড করুন";
+    }
+    if (window.MATH_PDF_B64) { save(); return; }
+    if (btn) btn.textContent = "PDF তৈরি হচ্ছে…";
+    var sc = document.createElement("script");
+    sc.src = "pdf/math-100-questions-part1.js";
+    sc.onload = save;
+    sc.onerror = function(){ if (btn) btn.textContent = "আবার চেষ্টা করুন"; };
+    document.head.appendChild(sc);
+  }
+
   function renderPdf(){
     var chips = document.getElementById("pdfChips");
     chips.innerHTML = "";
@@ -3211,6 +3237,17 @@
     });
     var grid = document.getElementById("pdfGrid");
     grid.innerHTML = "";
+    if (state.pdf === "all" || state.pdf === "math") {
+      var real = document.createElement("div");
+      real.className = "slot-card real";
+      real.innerHTML =
+        '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
+        '<span><h3>সাধারণ গণিত ১০০টি গুরুত্বপূর্ণ প্রশ্ন — সমাধান ও শর্টকাটসহ (পর্ব ১)</h3>' +
+        '<p>ডিপ্লোমা ইন নার্সিং ভর্তি প্রস্তুতির গণিত PDF · ৩৬ পৃষ্ঠা · প্রতিটি প্রশ্নে সঠিক উত্তর, বাংলায় সমাধান ও শর্টকাট টেকনিক।</p>' +
+        '<button type="button" class="btn btn-primary pdf-dl-btn" id="mathPdfDownloadBtn">PDF ডাউনলোড করুন</button></span>';
+      grid.appendChild(real);
+      real.querySelector("#mathPdfDownloadBtn").addEventListener("click", downloadMathPdf);
+    }
     PDF_SLOTS[state.pdf].forEach(function(title){
       var card = document.createElement("div");
       card.className = "slot-card";
