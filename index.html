@@ -692,7 +692,7 @@
         </a>
         <a class="entry-card" id="entryPdf" href="#/nursing/diploma/pdf">
           <h3>PDF নোট ও সাজেশন</h3>
-          <p>বিষয় অনুযায়ী PDF নোট — গণিতের ১০০ প্রশ্নের PDF এখনই ডাউনলোড করা যাচ্ছে।</p>
+          <p>বিষয় অনুযায়ী PDF নোট — গণিতের ১০০ প্রশ্ন ও সাধারণ জ্ঞানের ৯২ প্রশ্নের PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে।</p>
           <span class="cat-go">ভেতরে যান →</span>
         </a>
         <a class="entry-card" id="entryPosts" href="#/nursing/diploma/posts">
@@ -767,6 +767,7 @@
                   <a href="#/nursing/diploma/gk/gkExam"><span class="mt-link-title">সাধারণ জ্ঞান মডেল টেস্ট ১</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
                   <a href="#/nursing/diploma/gk/gkExam2"><span class="mt-link-title">সাধারণ জ্ঞান মডেল টেস্ট ২</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
                   <a href="#/nursing/diploma/gk/gkExam3"><span class="mt-link-title">সাধারণ জ্ঞান মডেল টেস্ট ৩</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ১৫ মিনিট · ব্যাখ্যাসহ</span></a>
+                  <div class="mt-pdf-card"><span class="mt-link-title">সাধারণ জ্ঞান গুরুত্বপূর্ণ প্রশ্ন — PDF</span><span class="mt-link-meta">ব্যাখ্যা ও মনে রাখার কৌশলসহ · ৯২ প্রশ্ন · ২৬ পৃষ্ঠা</span><span class="pdf-btn-row"><button type="button" class="btn btn-primary gk-pdf-read">এখানেই পড়ুন</button><button type="button" class="btn btn-ghost gk-pdf-dl">PDF ডাউনলোড করুন</button></span></div>
                 </div>
               </nav>
         <div class="empty-box mt-hidden" id="subjectSoon">
@@ -3109,7 +3110,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>PDF নোট ও সাজেশন</h2>
-        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিতের PDF এখনই ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
+        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিত ও সাধারণ জ্ঞানের PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
       </div>
       <div class="chips" id="pdfChips" role="group" aria-label="PDF বিষয় নির্বাচন"></div>
       <div class="slot-grid" id="pdfGrid"></div>
@@ -3373,7 +3374,7 @@
   };
 
   var PDF_SLOTS = {
-    all:     ["বিজ্ঞান নোট","বাংলা ব্যাকরণ নোট","English Grammar নোট","সাধারণ জ্ঞান নোট","শেষ মুহূর্তের সাজেশন"],
+    all:     ["বিজ্ঞান নোট","বাংলা ব্যাকরণ নোট","English Grammar নোট","শেষ মুহূর্তের সাজেশন"],
     bangla:  ["বাংলা ব্যাকরণ নোট","বাংলা সাহিত্য নোট","শব্দার্থ ও বানান নোট"],
     english: ["English Grammar নোট","Vocabulary ও Synonym–Antonym নোট","Sentence Correction নোট"],
     math:    ["পাটিগণিত নোট","বীজগণিত ও জ্যামিতি নোট"],
@@ -3454,7 +3455,7 @@
         '<div class="subject-actions">' +
           '<button type="button" class="exam-cta' + (hasExam ? "" : " soon") + '" data-act="exam">' +
             '<span>' + (hasExam ? "পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন" : "পরীক্ষা শীঘ্রই আসছে") + '</span><small>' + examMeta + '</small></button>' +
-          '<button type="button" class="mini-btn" data-act="pdf">' + (isMathExam ? "PDF নোট · পড়ুন / ডাউনলোড" : "PDF নোট · শীঘ্রই") + '</button>' +
+          '<button type="button" class="mini-btn" data-act="pdf">' + ((isMathExam || isGkExam) ? "PDF নোট · পড়ুন / ডাউনলোড" : "PDF নোট · শীঘ্রই") + '</button>' +
         '</div>';
       function goToExam(){
         navigate("#/nursing/" + state.course + "/" + s.key);
@@ -3532,6 +3533,48 @@
     if (d) downloadMathPdf(d);
   });
 
+  function gkPdfBlobUrl(){
+    var bin = atob(window.GK_PDF_B64);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
+  }
+  function loadGkPdf(btn, done){
+    if (window.GK_PDF_B64) { done(); return; }
+    var label = btn ? btn.textContent : "";
+    if (btn) btn.textContent = "লোড হচ্ছে…";
+    var sc = document.createElement("script");
+    sc.src = "pdf/gk-questions.js";
+    sc.onload = function(){ if (btn) btn.textContent = label; done(); };
+    sc.onerror = function(){ if (btn) btn.textContent = "আবার চেষ্টা করুন"; };
+    document.head.appendChild(sc);
+  }
+  function downloadGkPdf(btn){
+    loadGkPdf(btn, function(){
+      var url = gkPdfBlobUrl();
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = "সাধারণ-জ্ঞান-৯২-প্রশ্ন-ব্যাখ্যাসহ.pdf";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+    });
+  }
+  function readGkPdf(btn){
+    var win = window.open("", "_blank");
+    if (win) { try { win.document.write("<p style='font-family:sans-serif;padding:24px'>PDF লোড হচ্ছে…</p>"); } catch(e){} }
+    loadGkPdf(btn, function(){
+      var url = gkPdfBlobUrl();
+      if (win) { win.location.href = url; }
+      else { window.location.href = url; }
+    });
+  }
+  document.addEventListener("click", function(e){
+    var r = e.target.closest ? e.target.closest(".gk-pdf-read") : null;
+    if (r) { readGkPdf(r); return; }
+    var d = e.target.closest ? e.target.closest(".gk-pdf-dl") : null;
+    if (d) downloadGkPdf(d);
+  });
+
   function renderPdf(){
     var chips = document.getElementById("pdfChips");
     chips.innerHTML = "";
@@ -3556,6 +3599,17 @@
         '<span class="pdf-btn-row"><button type="button" class="btn btn-primary math-pdf-read">এখানেই পড়ুন</button>' +
         '<button type="button" class="btn btn-ghost math-pdf-dl" id="mathPdfDownloadBtn">PDF ডাউনলোড করুন</button></span></span>';
       grid.appendChild(real);
+    }
+    if (state.pdf === "all" || state.pdf === "gk") {
+      var gkReal = document.createElement("div");
+      gkReal.className = "slot-card real";
+      gkReal.innerHTML =
+        '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
+        '<span><h3>সাধারণ জ্ঞান গুরুত্বপূর্ণ প্রশ্ন — ব্যাখ্যা ও মনে রাখার কৌশলসহ</h3>' +
+        '<p>ডিপ্লোমা ইন নার্সিং ভর্তি প্রস্তুতির সাধারণ জ্ঞান PDF · ৯২ প্রশ্ন · ২৬ পৃষ্ঠা · প্রতিটি প্রশ্নে সঠিক উত্তর, বাংলায় ব্যাখ্যা ও মনে রাখার কৌশল।</p>' +
+        '<span class="pdf-btn-row"><button type="button" class="btn btn-primary gk-pdf-read">এখানেই পড়ুন</button>' +
+        '<button type="button" class="btn btn-ghost gk-pdf-dl" id="gkPdfDownloadBtn">PDF ডাউনলোড করুন</button></span></span>';
+      grid.appendChild(gkReal);
     }
     PDF_SLOTS[state.pdf].forEach(function(title){
       var card = document.createElement("div");
