@@ -299,6 +299,9 @@
   .slot-card .soon-badge{margin-top:9px}
   .slot-card.real{border-style:solid;border-color:var(--teal)}
   .pdf-dl-btn{margin-top:12px}
+  .pdf-btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .pdf-btn-row .btn{margin-top:0}
+  .mt-pdf-card{display:flex;flex-direction:column;gap:4px}
   .post-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:18px}
   .post-card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px}
   .post-cat{color:var(--coral); font-weight:700; font-size:.88rem; margin-bottom:8px}
@@ -755,7 +758,7 @@
                   <a href="#/nursing/diploma/math/mathExam5"><span class="mt-link-title">গণিত মডেল টেস্ট ৫</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
                   <a href="#/nursing/diploma/math/mathExam6"><span class="mt-link-title">গণিত মডেল টেস্ট ৬</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
                   <a href="#/nursing/diploma/math/mathExam7"><span class="mt-link-title">গণিত মডেল টেস্ট ৭</span><span class="mt-link-cta">পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন</span><span class="mt-link-meta">২০ প্রশ্ন · ২০ মিনিট · ব্যাখ্যাসহ</span></a>
-                  <a href="#/nursing/diploma/pdf"><span class="mt-link-title">সাধারণ গণিত ১০০টি গুরুত্বপূর্ণ প্রশ্ন (পর্ব ১) — PDF</span><span class="mt-link-cta">PDF ডাউনলোড করতে এখানে চাপ দিন</span><span class="mt-link-meta">সমাধান ও শর্টকাট টেকনিকসহ · ৩৬ পৃষ্ঠা</span></a>
+                  <div class="mt-pdf-card"><span class="mt-link-title">সাধারণ গণিত ১০০টি গুরুত্বপূর্ণ প্রশ্ন (পর্ব ১) — PDF</span><span class="mt-link-meta">সমাধান ও শর্টকাট টেকনিকসহ · ৩৬ পৃষ্ঠা</span><span class="pdf-btn-row"><button type="button" class="btn btn-primary math-pdf-read">এখানেই পড়ুন</button><button type="button" class="btn btn-ghost math-pdf-dl">PDF ডাউনলোড করুন</button></span></div>
                 </div>
               </nav>
         <div class="empty-box mt-hidden" id="subjectSoon">
@@ -3200,28 +3203,47 @@
     });
   }
 
-  function downloadMathPdf(){
-    var btn = document.getElementById("mathPdfDownloadBtn");
-    function save(){
-      var bin = atob(window.MATH_PDF_B64);
-      var bytes = new Uint8Array(bin.length);
-      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      var url = URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
+  function mathPdfBlobUrl(){
+    var bin = atob(window.MATH_PDF_B64);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
+  }
+  function loadMathPdf(btn, done){
+    if (window.MATH_PDF_B64) { done(); return; }
+    var label = btn ? btn.textContent : "";
+    if (btn) btn.textContent = "লোড হচ্ছে…";
+    var sc = document.createElement("script");
+    sc.src = "pdf/math-100-questions-part1.js";
+    sc.onload = function(){ if (btn) btn.textContent = label; done(); };
+    sc.onerror = function(){ if (btn) btn.textContent = "আবার চেষ্টা করুন"; };
+    document.head.appendChild(sc);
+  }
+  function downloadMathPdf(btn){
+    loadMathPdf(btn, function(){
+      var url = mathPdfBlobUrl();
       var a = document.createElement("a");
       a.href = url;
       a.download = "সাধারণ-গণিত-১০০-প্রশ্ন-সমাধানসহ-পর্ব-১.pdf";
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
-      if (btn) btn.textContent = "PDF ডাউনলোড করুন";
-    }
-    if (window.MATH_PDF_B64) { save(); return; }
-    if (btn) btn.textContent = "PDF তৈরি হচ্ছে…";
-    var sc = document.createElement("script");
-    sc.src = "pdf/math-100-questions-part1.js";
-    sc.onload = save;
-    sc.onerror = function(){ if (btn) btn.textContent = "আবার চেষ্টা করুন"; };
-    document.head.appendChild(sc);
+    });
   }
+  function readMathPdf(btn){
+    var win = window.open("", "_blank");
+    if (win) { try { win.document.write("<p style='font-family:sans-serif;padding:24px'>PDF লোড হচ্ছে…</p>"); } catch(e){} }
+    loadMathPdf(btn, function(){
+      var url = mathPdfBlobUrl();
+      if (win) { win.location.href = url; }
+      else { window.location.href = url; }
+    });
+  }
+  document.addEventListener("click", function(e){
+    var r = e.target.closest ? e.target.closest(".math-pdf-read") : null;
+    if (r) { readMathPdf(r); return; }
+    var d = e.target.closest ? e.target.closest(".math-pdf-dl") : null;
+    if (d) downloadMathPdf(d);
+  });
 
   function renderPdf(){
     var chips = document.getElementById("pdfChips");
@@ -3244,9 +3266,9 @@
         '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
         '<span><h3>সাধারণ গণিত ১০০টি গুরুত্বপূর্ণ প্রশ্ন — সমাধান ও শর্টকাটসহ (পর্ব ১)</h3>' +
         '<p>ডিপ্লোমা ইন নার্সিং ভর্তি প্রস্তুতির গণিত PDF · ৩৬ পৃষ্ঠা · প্রতিটি প্রশ্নে সঠিক উত্তর, বাংলায় সমাধান ও শর্টকাট টেকনিক।</p>' +
-        '<button type="button" class="btn btn-primary pdf-dl-btn" id="mathPdfDownloadBtn">PDF ডাউনলোড করুন</button></span>';
+        '<span class="pdf-btn-row"><button type="button" class="btn btn-primary math-pdf-read">এখানেই পড়ুন</button>' +
+        '<button type="button" class="btn btn-ghost math-pdf-dl" id="mathPdfDownloadBtn">PDF ডাউনলোড করুন</button></span></span>';
       grid.appendChild(real);
-      real.querySelector("#mathPdfDownloadBtn").addEventListener("click", downloadMathPdf);
     }
     PDF_SLOTS[state.pdf].forEach(function(title){
       var card = document.createElement("div");
