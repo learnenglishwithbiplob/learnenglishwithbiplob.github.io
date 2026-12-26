@@ -692,7 +692,7 @@
         </a>
         <a class="entry-card" id="entryPdf" href="#/nursing/diploma/pdf">
           <h3>PDF নোট ও সাজেশন</h3>
-          <p>বিষয় অনুযায়ী PDF নোট — গণিতের ১০০ প্রশ্ন ও সাধারণ জ্ঞানের ৯২ প্রশ্নের PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে।</p>
+          <p>বিষয় অনুযায়ী PDF নোট — গণিত, সাধারণ জ্ঞান ও English-এর PDF নোট এখনই পড়া ও ডাউনলোড করা যাচ্ছে।</p>
           <span class="cat-go">ভেতরে যান →</span>
         </a>
         <a class="entry-card" id="entryPosts" href="#/nursing/diploma/posts">
@@ -3854,7 +3854,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>PDF নোট ও সাজেশন</h2>
-        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিত ও সাধারণ জ্ঞানের PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
+        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিত, সাধারণ জ্ঞান ও English-এর PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
       </div>
       <div class="chips" id="pdfChips" role="group" aria-label="PDF বিষয় নির্বাচন"></div>
       <div class="slot-grid" id="pdfGrid"></div>
@@ -4118,9 +4118,9 @@
   };
 
   var PDF_SLOTS = {
-    all:     ["বিজ্ঞান নোট","বাংলা ব্যাকরণ নোট","English Grammar নোট","শেষ মুহূর্তের সাজেশন"],
+    all:     ["বিজ্ঞান নোট","বাংলা ব্যাকরণ নোট","শেষ মুহূর্তের সাজেশন"],
     bangla:  ["বাংলা ব্যাকরণ নোট","বাংলা সাহিত্য নোট","শব্দার্থ ও বানান নোট"],
-    english: ["English Grammar নোট","Vocabulary ও Synonym–Antonym নোট","Sentence Correction নোট"],
+    english: ["Sentence Correction নোট"],
     math:    ["পাটিগণিত নোট","বীজগণিত ও জ্যামিতি নোট"],
     science: ["জীববিজ্ঞান নোট","পদার্থবিজ্ঞান ও রসায়ন নোট","মানবদেহ ও স্বাস্থ্য নোট"],
     gk:      ["বাংলাদেশ বিষয়াবলি নোট","আন্তর্জাতিক বিষয়াবলি নোট","মানবিক গুণাবলি নোট"]
@@ -4199,7 +4199,7 @@
         '<div class="subject-actions">' +
           '<button type="button" class="exam-cta' + (hasExam ? "" : " soon") + '" data-act="exam">' +
             '<span>' + (hasExam ? "পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন" : "পরীক্ষা শীঘ্রই আসছে") + '</span><small>' + examMeta + '</small></button>' +
-          '<button type="button" class="mini-btn" data-act="pdf">' + ((isMathExam || isGkExam) ? "PDF নোট · পড়ুন / ডাউনলোড" : "PDF নোট · শীঘ্রই") + '</button>' +
+          '<button type="button" class="mini-btn" data-act="pdf">' + ((isMathExam || isGkExam || isEnglishExam) ? "PDF নোট · পড়ুন / ডাউনলোড" : "PDF নোট · শীঘ্রই") + '</button>' +
         '</div>';
       function goToExam(){
         navigate("#/nursing/" + state.course + "/" + s.key);
@@ -4319,6 +4319,49 @@
     if (d) downloadGkPdf(d);
   });
 
+
+  function pdfBlobUrl(b64){
+    var bin = atob(b64);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return URL.createObjectURL(new Blob([bytes], {type: "application/pdf"}));
+  }
+  function loadPdfData(btn, varName, src, done){
+    if (window[varName]) { done(); return; }
+    var label = btn ? btn.textContent : "";
+    if (btn) btn.textContent = "লোড হচ্ছে…";
+    var sc = document.createElement("script");
+    sc.src = src;
+    sc.onload = function(){ if (btn) btn.textContent = label; done(); };
+    sc.onerror = function(){ if (btn) btn.textContent = "আবার চেষ্টা করুন"; };
+    document.head.appendChild(sc);
+  }
+  function readPdfData(btn, varName, src){
+    var win = window.open("", "_blank");
+    if (win) { try { win.document.write("<p style='font-family:sans-serif;padding:24px'>PDF লোড হচ্ছে…</p>"); } catch(e){} }
+    loadPdfData(btn, varName, src, function(){
+      var url = pdfBlobUrl(window[varName]);
+      if (win) { win.location.href = url; }
+      else { window.location.href = url; }
+    });
+  }
+  function downloadPdfData(btn, varName, src, filename){
+    loadPdfData(btn, varName, src, function(){
+      var url = pdfBlobUrl(window[varName]);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+    });
+  }
+  document.addEventListener("click", function(e){
+    var t = e.target.closest ? e.target.closest("[data-pdf-read],[data-pdf-dl]") : null;
+    if (!t) return;
+    if (t.hasAttribute("data-pdf-read")) readPdfData(t, t.getAttribute("data-pdf-var"), t.getAttribute("data-pdf-src"));
+    else downloadPdfData(t, t.getAttribute("data-pdf-var"), t.getAttribute("data-pdf-src"), t.getAttribute("data-pdf-name"));
+  });
+
   function renderPdf(){
     var chips = document.getElementById("pdfChips");
     chips.innerHTML = "";
@@ -4354,6 +4397,26 @@
         '<span class="pdf-btn-row"><button type="button" class="btn btn-primary gk-pdf-read">এখানেই পড়ুন</button>' +
         '<button type="button" class="btn btn-ghost gk-pdf-dl" id="gkPdfDownloadBtn">PDF ডাউনলোড করুন</button></span></span>';
       grid.appendChild(gkReal);
+    }
+    if (state.pdf === "all" || state.pdf === "english") {
+      var spReal = document.createElement("div");
+      spReal.className = "slot-card real";
+      spReal.innerHTML =
+        '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
+        '<span><h3>৫০টি Sentence Pattern — দৈনন্দিন ইংরেজি বাক্য</h3>' +
+        '<p>English PDF নোট · ৫০টি pattern · প্রতিটিতে ১৫টি করে দৈনন্দিন বাক্য, বাংলা অর্থসহ · ৫৩ পৃষ্ঠা · pattern শিখে নিজে নিজে শত শত বাক্য বানান।</p>' +
+        '<span class="pdf-btn-row"><button type="button" class="btn btn-primary" data-pdf-read data-pdf-var="SENTENCE_PATTERNS_PDF_B64" data-pdf-src="pdf/english-sentence-patterns-50.js">এখানেই পড়ুন</button>' +
+        '<button type="button" class="btn btn-ghost" data-pdf-dl data-pdf-var="SENTENCE_PATTERNS_PDF_B64" data-pdf-src="pdf/english-sentence-patterns-50.js" data-pdf-name="50-English-Sentence-Patterns.pdf">PDF ডাউনলোড করুন</button></span></span>';
+      grid.appendChild(spReal);
+      var idiomReal = document.createElement("div");
+      idiomReal.className = "slot-card real";
+      idiomReal.innerHTML =
+        '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
+        '<span><h3>Idioms &amp; Phrases — বাংলা অর্থ ও উদাহরণসহ</h3>' +
+        '<p>English PDF নোট · ১৪৪টি গুরুত্বপূর্ণ idiom · ২১ পৃষ্ঠা · প্রতিটির English meaning, বাংলা অর্থ ও সহজ উদাহরণ বাক্য।</p>' +
+        '<span class="pdf-btn-row"><button type="button" class="btn btn-primary" data-pdf-read data-pdf-var="IDIOMS_PDF_B64" data-pdf-src="pdf/idioms-and-phrases.js">এখানেই পড়ুন</button>' +
+        '<button type="button" class="btn btn-ghost" data-pdf-dl data-pdf-var="IDIOMS_PDF_B64" data-pdf-src="pdf/idioms-and-phrases.js" data-pdf-name="Idioms-and-Phrases-with-Examples.pdf">PDF ডাউনলোড করুন</button></span></span>';
+      grid.appendChild(idiomReal);
     }
     PDF_SLOTS[state.pdf].forEach(function(title){
       var card = document.createElement("div");
