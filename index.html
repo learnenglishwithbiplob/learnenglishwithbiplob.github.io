@@ -72,7 +72,7 @@
   .cat-head{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:16px}
   .cat-head h2{font-size:clamp(1.35rem,3vw,1.8rem); font-weight:800}
   .cat-head p{color:var(--muted); font-size:.98rem}
-  .cat-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:14px}
+  .cat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
   .cat-card{
     background:var(--surface); border:1.5px solid var(--line); border-radius:var(--radius);
     padding:20px 18px; text-decoration:none; color:var(--ink);
@@ -541,6 +541,7 @@
       <a href="#/" data-nav="home">হোম</a>
       <a href="#/nursing" data-nav="nursing">নার্সিং ভর্তি</a>
       <a href="#/govt-job" data-nav="govt-job">সরকারি জব</a>
+      <a href="#/learn-english" data-nav="learn-english">Learn English</a>
       <a href="#/ssc" data-nav="ssc">SSC</a>
       <a href="#/hsc" data-nav="hsc">HSC</a>
       <a href="#/university" data-nav="university">বিশ্ববিদ্যালয় ভর্তি</a>
@@ -565,9 +566,9 @@
           </div>
           <h1>ভর্তি ও বোর্ড পরীক্ষার প্রস্তুতি, <span class="accent">এক জায়গায়</span></h1>
           <p class="hero-sub">
-            নার্সিং ভর্তি, সরকারি জব প্রস্তুতি, <strong>SSC ও HSC</strong> বোর্ড পরীক্ষা এবং বিশ্ববিদ্যালয় ভর্তি —
+            নার্সিং ভর্তি, সরকারি জব প্রস্তুতি, <strong>Learn English</strong>, SSC ও HSC বোর্ড পরীক্ষা এবং বিশ্ববিদ্যালয় ভর্তি —
             নিজের ক্যাটাগরিতে চাপ দিলেই সেই ক্যাটাগরির বিষয় ও পরীক্ষাগুলো আলাদা পেজে খুলবে,
-            অনেক স্ক্রল করতে হবে না। Diploma in Nursing ও সরকারি জবের (ইউনিয়ন সমাজকর্মী) পরীক্ষা এখনই দেওয়া যাচ্ছে;
+            অনেক স্ক্রল করতে হবে না। Diploma in Nursing ও সরকারি জবের (ইউনিয়ন সমাজকর্মী) পরীক্ষা এবং Learn English-এর PDF নোট এখনই পাওয়া যাচ্ছে;
             বাকি ক্যাটাগরিগুলো ধাপে ধাপে যোগ হবে।
           </p>
           <div class="hero-actions">
@@ -599,6 +600,12 @@
               <span class="cat-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
               <h3>সরকারি জব প্রস্তুতি</h3>
               <p>সরকারি চাকরির পরীক্ষার বিষয়ভিত্তিক পরীক্ষা, মডেল টেস্ট, PDF নোট ও ক্লাস।</p>
+              <span class="cat-foot"><span class="live-badge">এখন শুরু হয়েছে</span><span class="cat-go">ভেতরে যান →</span></span>
+            </a>
+            <a class="cat-card" href="#/learn-english">
+              <span class="cat-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></svg></span>
+              <h3>Learn English</h3>
+              <p>ইংরেজি শেখা — Grammar, Spoken English, Vocabulary, Idioms ও Sentence Pattern-এর PDF নোট।</p>
               <span class="cat-foot"><span class="live-badge">এখন শুরু হয়েছে</span><span class="cat-go">ভেতরে যান →</span></span>
             </a>
             <a class="cat-card" href="#/ssc">
@@ -692,7 +699,7 @@
         </a>
         <a class="entry-card" id="entryPdf" href="#/nursing/diploma/pdf">
           <h3>PDF নোট ও সাজেশন</h3>
-          <p>বিষয় অনুযায়ী PDF নোট — গণিত, সাধারণ জ্ঞান ও English-এর PDF নোট এখনই পড়া ও ডাউনলোড করা যাচ্ছে।</p>
+          <p>বিষয় অনুযায়ী PDF নোট — গণিতের ১০০ প্রশ্ন ও সাধারণ জ্ঞানের ৯২ প্রশ্নের PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে।</p>
           <span class="cat-go">ভেতরে যান →</span>
         </a>
         <a class="entry-card" id="entryPosts" href="#/nursing/diploma/posts">
@@ -3854,7 +3861,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2>PDF নোট ও সাজেশন</h2>
-        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিত, সাধারণ জ্ঞান ও English-এর PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
+        <p>বিষয় অনুযায়ী PDF নোট এখানে সাজানো আছে। গণিত ও সাধারণ জ্ঞানের PDF এখনই পড়া ও ডাউনলোড করা যাচ্ছে; বাকি বিষয়ের নোট শীঘ্রই যোগ হবে।</p>
       </div>
       <div class="chips" id="pdfChips" role="group" aria-label="PDF বিষয় নির্বাচন"></div>
       <div class="slot-grid" id="pdfGrid"></div>
@@ -4039,6 +4046,52 @@
       </div>
     </section>
   </div>
+  <!-- ================= VIEW: Learn English ================= -->
+  <div class="view" id="view-learn-english" hidden>
+    <div class="wrap"><nav class="crumbs" aria-label="পথ"><a class="back-btn" href="#/">← পেছনে</a><span class="crumb-path">হোম / Learn English</span></nav></div>
+    <section class="block">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Learn English <span class="live-badge">এখন শুরু হয়েছে</span></h2>
+          <p>ইংরেজি শেখার আলাদা সেকশন — Grammar, Spoken English আর Vocabulary, Idioms ও Sentence Pattern ধাপে ধাপে এখানে সাজানো হবে। Sentence Pattern ও Idioms-এর PDF নোট এখনই পড়া ও ডাউনলোড করা যাচ্ছে।</p>
+        </div>
+        <div class="slot-grid">
+          <div class="slot-card">
+            <span class="slot-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+            <span><h3>Grammar</h3>
+            <p>সহজ বাংলায় ধাপে ধাপে English grammar-এর lesson ও অনুশীলনী এখানে যোগ হবে।</p>
+            <span class="soon-badge">শীঘ্রই আসছে</span></span>
+          </div>
+          <div class="slot-card">
+            <span class="slot-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg></span>
+            <span><h3>Spoken English</h3>
+            <p>দৈনন্দিন জীবনের বাক্য দিয়ে মুখে বলার অনুশীলনী এখানে যোগ হবে।</p>
+            <span class="soon-badge">শীঘ্রই আসছে</span></span>
+          </div>
+        </div>
+        <div class="sec-head" style="margin-top:34px">
+          <h2>Vocabulary, Idioms ও Sentence Pattern</h2>
+          <p>শব্দ, idiom আর বাক্য বানানোর pattern — PDF নোট এখানেই পড়ুন অথবা ডাউনলোড করে রাখুন।</p>
+        </div>
+        <div class="slot-grid">
+          <div class="slot-card real">
+            <span class="slot-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></span>
+            <span><h3>৫০টি Sentence Pattern — দৈনন্দিন ইংরেজি বাক্য</h3>
+            <p>PDF নোট · ৫০টি pattern · প্রতিটিতে ১৫টি করে দৈনন্দিন বাক্য, বাংলা অর্থসহ · ৫৩ পৃষ্ঠা · pattern শিখে নিজে নিজে শত শত বাক্য বানান।</p>
+            <span class="pdf-btn-row"><button type="button" class="btn btn-primary" data-pdf-read data-pdf-var="SENTENCE_PATTERNS_PDF_B64" data-pdf-src="pdf/english-sentence-patterns-50.js">এখানেই পড়ুন</button>
+            <button type="button" class="btn btn-ghost" data-pdf-dl data-pdf-var="SENTENCE_PATTERNS_PDF_B64" data-pdf-src="pdf/english-sentence-patterns-50.js" data-pdf-name="50-English-Sentence-Patterns.pdf">PDF ডাউনলোড করুন</button></span></span>
+          </div>
+          <div class="slot-card real">
+            <span class="slot-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/></svg></span>
+            <span><h3>Idioms &amp; Phrases — বাংলা অর্থ ও উদাহরণসহ</h3>
+            <p>PDF নোট · ১৪৪টি গুরুত্বপূর্ণ idiom · ২১ পৃষ্ঠা · প্রতিটির English meaning, বাংলা অর্থ ও সহজ উদাহরণ বাক্য।</p>
+            <span class="pdf-btn-row"><button type="button" class="btn btn-primary" data-pdf-read data-pdf-var="IDIOMS_PDF_B64" data-pdf-src="pdf/idioms-and-phrases.js">এখানেই পড়ুন</button>
+            <button type="button" class="btn btn-ghost" data-pdf-dl data-pdf-var="IDIOMS_PDF_B64" data-pdf-src="pdf/idioms-and-phrases.js" data-pdf-name="Idioms-and-Phrases-with-Examples.pdf">PDF ডাউনলোড করুন</button></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
 
 <footer>
@@ -4118,9 +4171,9 @@
   };
 
   var PDF_SLOTS = {
-    all:     ["বিজ্ঞান নোট","বাংলা ব্যাকরণ নোট","শেষ মুহূর্তের সাজেশন"],
+    all:     ["বিজ্ঞান নোট","বাংলা ব্যাকরণ নোট","English Grammar নোট","শেষ মুহূর্তের সাজেশন"],
     bangla:  ["বাংলা ব্যাকরণ নোট","বাংলা সাহিত্য নোট","শব্দার্থ ও বানান নোট"],
-    english: ["Sentence Correction নোট"],
+    english: ["English Grammar নোট","Vocabulary ও Synonym–Antonym নোট","Sentence Correction নোট"],
     math:    ["পাটিগণিত নোট","বীজগণিত ও জ্যামিতি নোট"],
     science: ["জীববিজ্ঞান নোট","পদার্থবিজ্ঞান ও রসায়ন নোট","মানবদেহ ও স্বাস্থ্য নোট"],
     gk:      ["বাংলাদেশ বিষয়াবলি নোট","আন্তর্জাতিক বিষয়াবলি নোট","মানবিক গুণাবলি নোট"]
@@ -4199,7 +4252,7 @@
         '<div class="subject-actions">' +
           '<button type="button" class="exam-cta' + (hasExam ? "" : " soon") + '" data-act="exam">' +
             '<span>' + (hasExam ? "পরীক্ষা দেওয়ার জন্য এখানে চাপ দিন" : "পরীক্ষা শীঘ্রই আসছে") + '</span><small>' + examMeta + '</small></button>' +
-          '<button type="button" class="mini-btn" data-act="pdf">' + ((isMathExam || isGkExam || isEnglishExam) ? "PDF নোট · পড়ুন / ডাউনলোড" : "PDF নোট · শীঘ্রই") + '</button>' +
+          '<button type="button" class="mini-btn" data-act="pdf">' + ((isMathExam || isGkExam) ? "PDF নোট · পড়ুন / ডাউনলোড" : "PDF নোট · শীঘ্রই") + '</button>' +
         '</div>';
       function goToExam(){
         navigate("#/nursing/" + state.course + "/" + s.key);
@@ -4397,26 +4450,6 @@
         '<span class="pdf-btn-row"><button type="button" class="btn btn-primary gk-pdf-read">এখানেই পড়ুন</button>' +
         '<button type="button" class="btn btn-ghost gk-pdf-dl" id="gkPdfDownloadBtn">PDF ডাউনলোড করুন</button></span></span>';
       grid.appendChild(gkReal);
-    }
-    if (state.pdf === "all" || state.pdf === "english") {
-      var spReal = document.createElement("div");
-      spReal.className = "slot-card real";
-      spReal.innerHTML =
-        '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
-        '<span><h3>৫০টি Sentence Pattern — দৈনন্দিন ইংরেজি বাক্য</h3>' +
-        '<p>English PDF নোট · ৫০টি pattern · প্রতিটিতে ১৫টি করে দৈনন্দিন বাক্য, বাংলা অর্থসহ · ৫৩ পৃষ্ঠা · pattern শিখে নিজে নিজে শত শত বাক্য বানান।</p>' +
-        '<span class="pdf-btn-row"><button type="button" class="btn btn-primary" data-pdf-read data-pdf-var="SENTENCE_PATTERNS_PDF_B64" data-pdf-src="pdf/english-sentence-patterns-50.js">এখানেই পড়ুন</button>' +
-        '<button type="button" class="btn btn-ghost" data-pdf-dl data-pdf-var="SENTENCE_PATTERNS_PDF_B64" data-pdf-src="pdf/english-sentence-patterns-50.js" data-pdf-name="50-English-Sentence-Patterns.pdf">PDF ডাউনলোড করুন</button></span></span>';
-      grid.appendChild(spReal);
-      var idiomReal = document.createElement("div");
-      idiomReal.className = "slot-card real";
-      idiomReal.innerHTML =
-        '<span class="slot-icon" aria-hidden="true">' + ICONS.pdf + '</span>' +
-        '<span><h3>Idioms &amp; Phrases — বাংলা অর্থ ও উদাহরণসহ</h3>' +
-        '<p>English PDF নোট · ১৪৪টি গুরুত্বপূর্ণ idiom · ২১ পৃষ্ঠা · প্রতিটির English meaning, বাংলা অর্থ ও সহজ উদাহরণ বাক্য।</p>' +
-        '<span class="pdf-btn-row"><button type="button" class="btn btn-primary" data-pdf-read data-pdf-var="IDIOMS_PDF_B64" data-pdf-src="pdf/idioms-and-phrases.js">এখানেই পড়ুন</button>' +
-        '<button type="button" class="btn btn-ghost" data-pdf-dl data-pdf-var="IDIOMS_PDF_B64" data-pdf-src="pdf/idioms-and-phrases.js" data-pdf-name="Idioms-and-Phrases-with-Examples.pdf">PDF ডাউনলোড করুন</button></span></span>';
-      grid.appendChild(idiomReal);
     }
     PDF_SLOTS[state.pdf].forEach(function(title){
       var card = document.createElement("div");
@@ -5359,7 +5392,7 @@
   var SHELL_IDS = Object.keys(TEST_SUBJECT).concat(["modelTest1", "unionSamajkormiExam1"]);
   var VIEW_IDS = ["view-home", "view-nursing", "view-course", "view-subject", "view-test",
     "view-marks", "view-exam-overview", "view-pdf", "view-posts", "view-faq",
-    "view-soon-ssc", "view-soon-hsc", "view-soon-university", "view-govt-job"];
+    "view-soon-ssc", "view-soon-hsc", "view-soon-university", "view-govt-job", "view-learn-english"];
   var SOON_CATS = { "ssc": 1, "hsc": 1, "university": 1 };
   var BASE_TITLE = "Learn English with Biplob — ভর্তি ও বোর্ড পরীক্ষার প্রস্তুতি";
 
@@ -5509,6 +5542,11 @@
         return;
       }
       showView("view-govt-job", "সরকারি জব প্রস্তুতি");
+      return;
+    }
+    if (parts[0] === "learn-english"){
+      setNavActive("learn-english");
+      showView("view-learn-english", "Learn English");
       return;
     }
     if (parts[0] !== "nursing"){
